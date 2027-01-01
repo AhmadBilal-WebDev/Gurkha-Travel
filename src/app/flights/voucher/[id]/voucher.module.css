@@ -1,0 +1,1953 @@
+/* ─────────────────────────────────────────
+   ROOT WRAPPER
+───────────────────────────────────────── */
+.pageWrapper {
+  background: #efefef;
+  min-height: 100vh;
+  padding: 2.5rem 0;
+}
+
+.confirmationWrapper {
+  max-width: 860px;
+  margin: auto;
+  font-family: "Helvetica", Arial, sans-serif;
+}
+
+/* ─────────────────────────────────────────
+   VOUCHER CARD SHELL
+───────────────────────────────────────── */
+.voucherCard {
+  background: #ffffff;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+  position: relative;
+}
+
+.watermark {
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.12;
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  rotate: -10deg;
+}
+
+/* ─────────────────────────────────────────
+   TITLE BAND
+───────────────────────────────────────── */
+.titleBand {
+  padding: .5rem 2rem .6rem;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.titleLeft {
+  flex: 1;
+}
+
+.mainTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.15;
+  margin-bottom: 0.45rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.mainSubtitle {
+  font-size: 0.92rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.titleRight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.qrWrapper {
+  background: #ffffff;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.qrLabel {
+  font-size: 0.62rem;
+  color: #555;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ─────────────────────────────────────────
+   GOLD DIVIDER
+───────────────────────────────────────── */
+.goldDivider {
+  height: 3px;
+  background: linear-gradient(90deg, #c49a2a 0%, #e8c55a 50%, #c49a2a 100%);
+}
+
+/* ─────────────────────────────────────────
+   VOUCHER DETAILS BAND
+───────────────────────────────────────── */
+.voucherDetailsBand {
+  background: #f9f6f1;
+  border-bottom: 1px solid #e6ddd0;
+}
+
+.voucherBandInner {
+  padding: 1.2rem 2rem;
+}
+
+.voucherSectionLabel {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #000;
+  margin-bottom: 0.85rem;
+}
+
+.voucherDetailsRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 2.5rem;
+}
+
+.voucherDetailsLeft {
+  flex: 0 1 50%;
+  max-width: 50%;
+  min-width: 0;
+}
+
+.voucherNoLabel {
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 0.2rem;
+}
+
+.voucherNumber {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.45rem;
+  letter-spacing: 0.02em;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.voucherMetaGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
+}
+
+.voucherMetaItem {
+  min-width: 0;
+}
+
+.statusBadgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.confirmedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: #28a745;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.22rem 0.8rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.voucherDetailsDivider {
+  width: 1px;
+  background: #d4c9b4;
+  align-self: stretch;
+  min-height: 70px;
+}
+
+.voucherDetailsRight {
+  flex: 1;
+  min-width: 0;
+}
+
+.bookingDetailsTitle {
+  font-size: 0.88rem;
+  color: #777;
+  margin-bottom: 0.55rem;
+}
+
+.bookingDetailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.bookingDetailLine {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  margin-bottom: 0;
+  font-size: 0.88rem;
+}
+
+.bookingDetailLabel {
+  font-weight: 700;
+  color: #1a1a1a;
+  font-size: 0.82rem;
+}
+
+.bookingDetailLabel::after {
+  content: ':';
+}
+
+.bookingDetailValue {
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.bookingDetailSmallLabel {
+  font-size: 0.72rem;
+  color: #666;
+  margin-bottom: 0.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+}
+
+.bookingDateValue {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+  word-break: break-word;
+}
+
+/* ─────────────────────────────────────────
+   SECTION BLOCKS
+───────────────────────────────────────── */
+.sectionBlock {
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.sectionHeader {
+  background: #1a7a3c;
+  color: #ffffff;
+  padding: 0.65rem 1.5rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.sectionHeader::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0));
+  min-width: 12px;
+}
+
+.sectionHeaderRoute {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  white-space: nowrap;
+  opacity: 0.95;
+  flex-shrink: 0;
+}
+
+.sectionIconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  background: #c49a2a;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+/* ─────────────────────────────────────────
+   HOTEL INFO GRID
+───────────────────────────────────────── */
+.hotelInfoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  padding: 1.3rem 1.5rem;
+}
+
+.hotelInfoLeft {
+  padding-right: 2rem;
+  border-right: 1px solid #e8e8e8;
+}
+
+.hotelTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.hotelAddressLine {
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 0.28rem;
+  line-height: 1.5;
+}
+
+.hotelInfoRight {
+  padding-left: 2rem;
+}
+
+.hotelDateRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.38rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.82rem;
+}
+
+.hotelDateRow:last-child {
+  border-bottom: none;
+}
+
+.hotelDateLabel {
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.hotelDateValue {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.boldValue {
+  font-weight: 800 !important;
+}
+
+.cityDot {
+  width: 10px;
+  height: 10px;
+  background: #c49a2a;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* ─────────────────────────────────────────
+   TABLES
+───────────────────────────────────────── */
+.premiumTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.82rem;
+}
+
+.premiumTable thead tr {
+  background: #d4a84b;
+
+  color: #1a1a1a;
+}
+
+.premiumTable thead th {
+  padding: 0.65rem 1rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  border: none;
+}
+
+.premiumTable thead th:first-child {
+  border-radius: 10px 0 0 0;
+}
+
+.premiumTable thead th:last-child {
+  border-radius: 0 10px 0 0;
+}
+
+.premiumTable tbody tr {
+  border-bottom: 1px solid #ececec;
+}
+
+.premiumTable tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.premiumTable tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.premiumTable tbody td {
+  padding: 0.7rem 1rem;
+  color: #333;
+  vertical-align: middle;
+  border: none;
+}
+
+.srCell {
+  width: 40px;
+  text-align: center;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* ─────────────────────────────────────────
+   IMPORTANT INFORMATION
+───────────────────────────────────────── */
+.importantSection {
+  padding: 1.2rem 1.5rem 1.4rem;
+}
+
+.importantTitle {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.importantDivider {
+  height: 1px;
+  background: #ddd;
+  margin-bottom: 0.85rem;
+}
+
+.importantList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.importantList li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.8rem;
+  color: #444;
+  line-height: 1.75;
+}
+
+.importantList li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #444;
+}
+
+/* ─────────────────────────────────────────
+   FLIGHT SEGMENTS
+───────────────────────────────────────── */
+.segmentsWrapper {
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.legGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.legHeaderBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 6px;
+  color: #fff;
+}
+
+.legHeaderDeparture {
+  background: #1a7a3c;
+}
+
+.legHeaderReturn {
+  background: #8a6d1d;
+}
+
+.legHeaderMulti {
+  background: #1e3a5f;
+}
+
+.legHeaderLabel {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.legHeaderRoute {
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+.scheduleUpdateBanner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.9rem 1.5rem;
+  background: #fff8e8;
+  border-bottom: 1px solid #ead7a4;
+  color: #6b4e16;
+}
+
+.scheduleUpdateTitle {
+  margin: 0 0 0.2rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.scheduleUpdateText {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.updatedBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  background: #c49a2a;
+  color: #1a1a1a;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.previousScheduleBox {
+  margin-top: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px dashed #d7c08a;
+  border-radius: 8px;
+  background: #fffdf7;
+}
+
+.previousScheduleTitle {
+  margin: 0 0 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7a6230;
+}
+
+.previousScheduleRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: #6b6b6b;
+  text-decoration: line-through;
+}
+
+.previousScheduleRow + .previousScheduleRow {
+  margin-top: 0.35rem;
+}
+
+.cancelledJourneyBox {
+  margin-bottom: 0.75rem;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid #e0b4b4;
+  border-radius: 8px;
+  background: #fff5f5;
+  color: #8a1f1f;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.flightSegmentCard {
+  border: 1px solid #e4e4e4;
+  border-radius: 1px;
+  border: 1px solid #c49a2a;
+  overflow: hidden;
+}
+
+.airlineRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 1rem;
+  background: #f9f9f9;
+  border-bottom: 1px solid #ececec;
+}
+
+.airlineLogo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.airlineMeta {
+  flex: 1;
+  min-width: 0;
+}
+
+.airlineNameText {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.flightNumberText {
+  font-size: 0.74rem;
+  color: #666;
+  margin: 0;
+}
+
+.pnrBadgeWrap {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.pnrBadge {
+  background: #1a7a3c;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.pnrBadgeSecondary {
+  background: #e8f4f4;
+  color: #1a7a3c;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.18rem 0.55rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.stopsLabel {
+  font-size: 0.68rem;
+  color: #999;
+  font-weight: 600;
+}
+
+.segmentMetaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  background: #f7faf9;
+  border-top: 1px solid #eef2f1;
+}
+
+.segmentMetaChip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  background: #fff;
+  border: 1px solid #e0e8e6;
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.72rem;
+}
+
+.segmentMetaName {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.segmentMetaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #555;
+}
+
+.layoverBanner {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  margin: -0.35rem 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #8a6d1d;
+  background: #fff8e8;
+  border: 1px dashed #e0c56a;
+  border-radius: 6px;
+}
+
+.layoverDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c49a2a;
+  flex-shrink: 0;
+}
+
+/* ── Passenger Cards ── */
+.passengerList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0.75rem 1.25rem 1rem;
+  margin: 5px;
+}
+
+.passengerCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.passengerCardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 12px;
+  background: linear-gradient(135deg, #f4faf9 0%, #f8fafc 100%);
+  border-bottom: 1px solid #eef1f4;
+}
+
+.passengerIdentity {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.passengerIndex {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #1a7a3c;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.passengerNameBlock {
+  min-width: 0;
+}
+
+.passengerName {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.passengerTicket {
+  margin: 4px 0 0;
+  font-size: 0.78rem;
+  color: #64748b;
+  word-break: break-all;
+}
+
+.passengerChipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+}
+
+.passengerChip {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 0.18rem 0.5rem;
+  border-radius: 4px;
+  background: #eef6f5;
+  border: 1px solid #d5e7e5;
+  color: #1a7a3c;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.typeBadge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #e8f3f2;
+  color: #1a7a3c;
+  border: 1px solid #cfe3e1;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.passengerMetaCompact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  padding: 0.4rem 12px 0.5rem;
+}
+
+.passengerMetaCompactItem {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.passengerMetaCompactLabel {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+/* ── Ancillaries ── */
+.ancillaryWrapper {
+  padding: 1rem 1.5rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.ancillaryGroup {
+  width: 100%;
+}
+
+.ancillaryGroupTitle {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1a7a3c;
+  margin: 0 0 0.55rem;
+}
+
+.ancillaryGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.ancillaryCard {
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  padding: 0.75rem 0.9rem;
+  background: #fafafa;
+  min-width: 0;
+  height: 100%;
+}
+
+.ancillaryCardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.ancillaryName {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  word-break: break-word;
+}
+
+.ancillaryPrice {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #1a7a3c;
+  white-space: nowrap;
+}
+
+.ancillaryDesc {
+  font-size: 0.78rem;
+  color: #444;
+  margin: 0 0 0.2rem;
+}
+
+.ancillaryMeta {
+  font-size: 0.72rem;
+  color: #777;
+  margin: 0;
+  word-break: break-word;
+}
+
+.ancillaryTotal {
+  margin: 0.25rem 0 0;
+  text-align: right;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+/* ── Check-in ── */
+.checkInWrapper {
+  padding: 1rem 1.5rem 1.25rem;
+}
+
+.checkInCard {
+  border: 1px solid #e4e4e4;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.75rem;
+  background: #fafafa;
+}
+
+.checkInPassenger {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 0.65rem;
+}
+
+.checkInGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem 1.25rem;
+}
+
+.checkInItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.checkInLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.checkInValue {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  word-break: break-all;
+}
+
+.checkInLink {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1a7a3c;
+  word-break: break-all;
+}
+
+.checkInNote {
+  font-size: 0.75rem;
+  color: #777;
+  margin: 0.25rem 0 0;
+  font-style: italic;
+}
+
+.segmentStatus {
+  margin-left: auto;
+  background: #28a745;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: 4px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.segmentStatusCancelled {
+  background: #dc3545 !important;
+}
+
+.routeGrid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 1.2rem 1rem 1rem;
+  gap: 0.5rem;
+}
+
+.routeStation {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.routeStationRight {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.routeStationIcon {
+  font-size: 1.15rem;
+  color: #1a7a3c;
+  margin-bottom: 0.3rem;
+}
+
+.routeCity {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.routeAirport {
+  font-size: 0.78rem;
+  color: #444;
+  margin: 0;
+}
+
+.routeCode {
+  font-size: 0.72rem;
+  color: #999;
+  margin: 0;
+}
+
+.routeTime {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #1a7a3c;
+  margin: 0;
+  margin-top: 0.25rem;
+}
+
+.routeArrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0 1.2rem;
+}
+
+.durationLabel {
+  font-size: 0.9rem;
+  color: #888;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.arrowLine {
+  width: 90px;
+  height: 2px;
+  background: linear-gradient(90deg, #c49a2a, #e8c55a, #c49a2a);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.planeIcon {
+  font-size: 1.5rem;
+  color: #c49a2a;
+  background: #fff;
+  padding: 0 3px;
+}
+
+.baggageRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  background: #fafafa;
+  border-top: 1px solid #f0f0f0;
+}
+
+.baggageTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.baggageChip {
+  font-size: 0.72rem;
+  color: #555;
+  background: #f0f0f0;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 0.15rem 0.55rem;
+}
+
+.cancelledBadge {
+  background: #dc3545 !important;
+}
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: transparent;
+  color: #1a7a3c;
+  border: 2px solid #1a7a3c;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+}
+
+.btnOutline:hover {
+  background: #1a7a3c;
+  color: #ffffff;
+}
+
+/* ─────────────────────────────────────────
+   ACTION BUTTONS
+───────────────────────────────────────── */
+.actionRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #1a7a3c, #036666);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 76, 76, 0.35);
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 76, 76, 0.45);
+  background: linear-gradient(135deg, #067575, #037272);
+  color: #ffffff;
+}
+
+.btnGold {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #c49a2a, #e8c55a);
+  color: #1a7a3c;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(196, 154, 42, 0.35);
+}
+
+.btnGold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(196, 154, 42, 0.45);
+  color: #1e2d45;
+}
+
+/* ─────────────────────────────────────────
+   PRINT STYLES
+───────────────────────────────────────── */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm 12mm;
+  }
+
+  .pageWrapper {
+    background: #fff !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .confirmationWrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .voucherCard {
+    box-shadow: none !important;
+    width: 100% !important;
+    overflow: visible !important;
+  }
+
+  .goldDivider {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sectionHeader {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #1a7a3c !important;
+    color: #ffffff !important;
+  }
+
+  .sectionIconWrap {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #c49a2a !important;
+  }
+
+  .premiumTable thead th {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #d4a84b !important;
+    color: #1a1a1a !important;
+  }
+
+  .premiumTable thead tr {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #d4a84b !important;
+  }
+
+  .confirmedBadge {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #28a745 !important;
+    color: #ffffff !important;
+  }
+
+  /* .sectionBlock {
+    page-break-inside: avoid;
+  } */
+
+  .actionRow {
+    display: none !important;
+  }
+
+  .segmentStatus,
+  .cancelledBadge {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* .flightSegmentCard {
+    page-break-inside: avoid;
+  } */
+
+  .arrowLine {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .watermark {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    rotate: -10deg !important;
+    width: 300px !important;
+    height: 300px !important;
+    opacity: 0.12 !important;
+    z-index: 1 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .pnrBadge,
+  .pnrBadgeSecondary,
+  .passengerChip,
+  .layoverBanner,
+  .ancillaryCard,
+  .checkInCard,
+  .passengerCard,
+  .passengerIndex,
+  .typeBadge,
+  .legHeaderBanner,
+  .statusBadgeRow {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Keep desktop layout in print (ignore mobile stacking) */
+  .titleBand {
+    flex-direction: row !important;
+    text-align: left !important;
+    padding: 0.5rem 2rem 0.6rem !important;
+    align-items: center !important;
+    gap: 1rem !important;
+  }
+
+  .mainTitle {
+    font-size: 1.75rem !important;
+  }
+
+  .voucherBandInner {
+    padding: 1.2rem 2rem !important;
+  }
+
+  .voucherDetailsRow {
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 2.5rem !important;
+  }
+
+  .voucherDetailsLeft {
+    flex: 0 1 50% !important;
+    max-width: 50% !important;
+    min-width: 0 !important;
+    width: auto !important;
+  }
+
+  .voucherDetailsRight {
+    flex: 1 !important;
+    width: auto !important;
+    padding-top: 0 !important;
+    border-top: none !important;
+  }
+
+  .voucherDetailsDivider {
+    display: block !important;
+    width: 1px !important;
+    background: #d4c9b4 !important;
+    align-self: stretch !important;
+    min-height: 70px !important;
+  }
+
+  .voucherMetaGrid {
+    grid-template-columns: 1fr !important;
+    gap: 0.55rem !important;
+  }
+
+  .voucherNumber {
+    font-size: 1.55rem !important;
+  }
+
+  .bookingDetailsTitle {
+    font-size: 0.88rem !important;
+    letter-spacing: normal !important;
+    color: #777 !important;
+    margin-bottom: 0.55rem !important;
+  }
+
+  .bookingDetailsList {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.35rem !important;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  .bookingDetailLine {
+    display: flex !important;
+    grid-template-columns: none !important;
+    align-items: baseline !important;
+    gap: 0.25rem !important;
+    padding: 0 !important;
+    border-bottom: none !important;
+    font-size: 0.88rem !important;
+  }
+
+  .bookingDetailLabel {
+    font-size: 0.82rem !important;
+    font-weight: 700 !important;
+    letter-spacing: normal !important;
+    text-transform: none !important;
+    color: #1a1a1a !important;
+    padding-top: 0 !important;
+  }
+
+  .bookingDetailLabel::after {
+    content: ':' !important;
+  }
+
+  .bookingDetailValue {
+    font-size: 0.88rem !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+  }
+
+  .sectionHeader {
+    padding: 0.65rem 1.5rem !important;
+    flex-wrap: wrap !important;
+    letter-spacing: 0.08em !important;
+    font-size: 0.74rem !important;
+  }
+
+  .sectionHeaderRoute {
+    width: auto !important;
+    white-space: nowrap !important;
+    font-size: 0.78rem !important;
+    order: 0 !important;
+  }
+
+  .sectionHeader::after {
+    display: block !important;
+  }
+
+  .segmentsWrapper {
+    padding: 1rem 1.5rem !important;
+  }
+
+  .airlineRow {
+    flex-wrap: nowrap !important;
+    padding: 0.7rem 1rem !important;
+  }
+
+  .pnrBadgeWrap {
+    margin-left: auto !important;
+    width: auto !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+  }
+
+  .routeGrid {
+    grid-template-columns: 1fr auto 1fr !important;
+    padding: 1.2rem 1rem 1rem !important;
+    gap: 0.5rem !important;
+    align-items: center !important;
+  }
+
+  .routeStationRight {
+    text-align: right !important;
+    align-items: flex-end !important;
+  }
+
+  .routeArrow {
+    flex-direction: column !important;
+    padding: 0 1.2rem !important;
+  }
+
+  .arrowLine {
+    width: 90px !important;
+  }
+
+  .durationLabel {
+    font-size: 0.9rem !important;
+  }
+
+  .planeIcon {
+    font-size: 1.5rem !important;
+  }
+
+  .routeCity {
+    font-size: 1.1rem !important;
+  }
+
+  .passengerList {
+    padding: 0.75rem 1.25rem 1rem !important;
+  }
+
+  .passengerCardHeader {
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+  }
+
+  .importantSection {
+    padding: 1.2rem 1.5rem 1.4rem !important;
+  }
+}
+
+/* ─────────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────────── */
+@media screen and (max-width: 768px) {
+  .pageWrapper {
+    padding: 1rem 0.65rem 1.5rem;
+    overflow-x: hidden;
+  }
+
+  .confirmationWrapper {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .voucherCard {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .titleBand {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.1rem 0.9rem;
+    gap: 0.85rem;
+  }
+
+  .mainTitle {
+    font-size: 1.25rem;
+  }
+
+  .mainSubtitle {
+    font-size: 0.85rem;
+  }
+
+  .voucherDetailsRow {
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .voucherDetailsLeft,
+  .voucherDetailsRight {
+    flex: none;
+    min-width: 0;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .voucherDetailsDivider {
+    display: none;
+  }
+
+  .voucherDetailsRight {
+    padding-top: 0.85rem;
+    border-top: 1px solid #e6ddd0;
+  }
+
+  .voucherNumber {
+    font-size: 1.3rem;
+    word-break: break-word;
+    margin-bottom: 0.7rem;
+  }
+
+  .voucherMetaGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .statusBadgeRow {
+    gap: 0.45rem;
+  }
+
+  .bookingDetailsTitle {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #000;
+    margin-bottom: 0.65rem;
+  }
+
+  .bookingDetailsList {
+    gap: 0;
+    background: #fff;
+    border: 1px solid #ece4d6;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .bookingDetailLine {
+    display: grid;
+    grid-template-columns: minmax(95px, 38%) minmax(0, 1fr);
+    align-items: start;
+    gap: 0.5rem 0.75rem;
+    margin: 0;
+    padding: 0.65rem 0.75rem;
+    border-bottom: 1px solid #f0ebe3;
+    font-size: 0.84rem;
+  }
+
+  .bookingDetailLine:last-child {
+    border-bottom: none;
+  }
+
+  .bookingDetailLabel {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #8a8070;
+    padding-top: 0.1rem;
+  }
+
+  .bookingDetailLabel::after {
+    content: none;
+  }
+
+  .bookingDetailValue {
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-align: right;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .hotelInfoGrid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .hotelInfoLeft {
+    padding-right: 0;
+    border-right: none;
+    border-bottom: 1px solid #e8e8e8;
+    padding-bottom: 1rem;
+  }
+
+  .hotelInfoRight {
+    padding-left: 0;
+  }
+
+  .voucherBandInner {
+    padding: 1rem 0.9rem;
+  }
+
+  .sectionHeader {
+    padding: 0.65rem 0.85rem;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.75rem;
+    letter-spacing: 0.12em;
+    font-size: 0.68rem;
+  }
+
+  .sectionHeaderRoute {
+    width: 100%;
+    white-space: normal;
+    word-break: break-word;
+    font-size: 0.72rem;
+    order: 3;
+    line-height: 1.35;
+  }
+
+  .sectionHeader::after {
+    display: none;
+  }
+
+  .segmentsWrapper {
+    padding: 0.7rem;
+    gap: 0.85rem;
+  }
+
+  .flightSegmentCard {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .airlineRow {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 0.65rem 0.75rem;
+    gap: 0.5rem 0.65rem;
+  }
+
+  .airlineMeta {
+    flex: 1 1 140px;
+  }
+
+  .flightNumberText {
+    white-space: normal;
+    word-break: break-word;
+    line-height: 1.4;
+  }
+
+  .pnrBadgeWrap {
+    margin-left: 0;
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .routeGrid {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    padding: 0.85rem 0.65rem 0.75rem;
+    gap: 0.35rem;
+    align-items: start;
+  }
+
+  .routeStation,
+  .routeStationRight {
+    min-width: 0;
+  }
+
+  .routeStationRight {
+    text-align: right;
+    align-items: flex-end;
+  }
+
+  .routeCity {
+    font-size: 0.92rem;
+    word-break: break-word;
+  }
+
+  .routeAirport,
+  .routeCode {
+    font-size: 0.68rem;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .routeTime {
+    font-size: 0.72rem;
+    word-break: break-word;
+  }
+
+  .routeArrow {
+    padding: 0.15rem 0.1rem 0;
+    gap: 0.2rem;
+    min-width: 0;
+  }
+
+  .durationLabel {
+    font-size: 0.68rem;
+    white-space: nowrap;
+  }
+
+  .arrowLine {
+    width: 36px;
+  }
+
+  .planeIcon {
+    font-size: 1.05rem;
+  }
+
+  .segmentMetaRow {
+    padding: 0.5rem 0.65rem;
+  }
+
+  .segmentMetaChip {
+    width: 100%;
+  }
+
+  .baggageRow {
+    padding: 0.5rem 0.65rem;
+    align-items: flex-start;
+  }
+
+  .baggageChip {
+    max-width: 100%;
+    white-space: normal;
+    word-break: break-word;
+    line-height: 1.35;
+  }
+
+  .layoverBanner {
+    flex-wrap: wrap;
+    padding: 0.5rem 0.65rem;
+    font-size: 0.72rem;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+
+  .checkInGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .passengerList {
+    padding: 0.7rem;
+  }
+
+  .passengerCardHeader {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.75rem 0.85rem;
+  }
+
+  .passengerName {
+    font-size: 0.9rem;
+  }
+
+  .passengerMetaCompact {
+    padding: 0.4rem 0.85rem 0.5rem;
+  }
+
+  .passengerMetaCompactItem {
+    white-space: normal;
+  }
+
+  .ancillaryWrapper {
+    padding: 0.7rem;
+  }
+
+  .ancillaryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .importantSection {
+    padding: 1rem 0.9rem 1.2rem;
+  }
+
+  .actionRow {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 0.25rem;
+    gap: 0.6rem;
+  }
+
+  .btnPrimary,
+  .btnGold,
+  .btnOutline {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .pageWrapper {
+    padding: 0.75rem 0.45rem 1.25rem;
+  }
+
+  .titleBand {
+    padding: 1rem 0.75rem;
+  }
+
+  .mainTitle {
+    font-size: 1.15rem;
+  }
+
+  .voucherBandInner {
+    padding: 0.85rem 0.75rem;
+  }
+
+  .voucherNumber {
+    font-size: 1.1rem;
+  }
+
+  .segmentsWrapper {
+    padding: 0.55rem;
+  }
+
+  .airlineLogo {
+    width: 30px;
+    height: 30px;
+  }
+
+  .airlineNameText {
+    font-size: 0.82rem;
+  }
+
+  .flightNumberText {
+    font-size: 0.68rem;
+  }
+
+  .routeGrid {
+    padding: 0.7rem 0.5rem 0.65rem;
+    gap: 0.2rem;
+  }
+
+  .routeCity {
+    font-size: 0.84rem;
+  }
+
+  .routeAirport,
+  .routeCode {
+    font-size: 0.64rem;
+  }
+
+  .routeTime {
+    font-size: 0.68rem;
+  }
+
+  .arrowLine {
+    width: 28px;
+  }
+
+  .durationLabel {
+    font-size: 0.62rem;
+  }
+
+  .planeIcon {
+    font-size: 0.95rem;
+  }
+
+  .voucherMetaGrid {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  .bookingDetailLine {
+    grid-template-columns: minmax(88px, 36%) minmax(0, 1fr);
+    padding: 0.6rem 0.65rem;
+  }
+
+  .passengerMetaCompact {
+    gap: 0.2rem 0.7rem;
+    padding: 0.35rem 0.7rem 0.45rem;
+  }
+
+  .passengerCardHeader {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .passengerList {
+    padding: 0.55rem;
+  }
+
+  .passengerChip {
+    font-size: 0.64rem;
+  }
+}

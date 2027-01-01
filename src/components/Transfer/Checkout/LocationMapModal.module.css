@@ -1,0 +1,226 @@
+.modalContent {
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100dvh - 32px);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.modalHeader {
+    flex-shrink: 0;
+    padding: 18px 20px 8px;
+    background: #fff;
+}
+
+.modalTitle {
+    color: #1f2933;
+    font-size: 1.15rem;
+    font-weight: 750;
+}
+
+.modalClose {
+    color: #6b7280;
+}
+
+.modalBody {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    padding: 8px 20px 16px;
+    overflow: hidden;
+}
+
+.modalInner {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: calc(100dvh - 96px);
+}
+
+.modalScroll {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    padding-right: 2px;
+}
+
+.modalHint {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.86rem;
+    line-height: 1.45;
+}
+
+.searchRow {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.searchInput {
+    flex: 1;
+    min-width: 0;
+    min-height: 48px;
+    padding: 10px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    color: #111827;
+    font-size: 16px;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #1f8a4c;
+}
+
+.searchBtn {
+    flex-shrink: 0;
+    min-height: 48px;
+    padding: 0 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    color: #1f8a4c;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.searchBtn:hover {
+    border-color: #1f8a4c;
+    background: #f8faf8;
+}
+
+.mapWrap {
+    position: relative;
+    height: min(360px, 42dvh);
+    min-height: 220px;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #f3f4f6;
+    flex-shrink: 0;
+}
+
+.mapLoader {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.7);
+    pointer-events: none;
+}
+
+.selectedBox {
+    padding: 12px 14px;
+    border: 1px solid #dceee3;
+    border-radius: 12px;
+    background: #f4faf6;
+}
+
+.selectedLabel {
+    margin-bottom: 4px;
+    color: #6b7280;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.selectedAddress {
+    color: #1f2933;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.modalActions {
+    display: grid;
+    grid-template-columns: minmax(110px, 0.4fr) minmax(0, 1fr);
+    gap: 12px;
+    flex-shrink: 0;
+    margin-top: 14px;
+    padding-top: 12px;
+    background: #fff;
+    border-top: 1px solid #eef1f3;
+}
+
+.cancelBtn,
+.confirmBtn {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 750;
+    cursor: pointer;
+}
+
+.cancelBtn {
+    border: 1px solid #d9dde3;
+    background: #fff;
+    color: #1f2933;
+}
+
+.cancelBtn:hover {
+    border-color: #1f2933;
+}
+
+.confirmBtn {
+    border: none;
+    background: #e8a317;
+    color: #111827;
+}
+
+.confirmBtn:hover:not(:disabled) {
+    background: #d49410;
+}
+
+.confirmBtn:disabled {
+    background: #b0b0b0;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+@media (max-width: 767px) {
+    .modalContent {
+        max-height: calc(100dvh - 16px);
+        border-radius: 16px;
+    }
+
+    .modalHeader,
+    .modalBody {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .modalInner {
+        max-height: calc(100dvh - 80px);
+    }
+
+    .searchRow {
+        flex-direction: column;
+    }
+
+    .searchBtn {
+        width: 100%;
+    }
+
+    .mapWrap {
+        height: min(240px, 36dvh);
+        min-height: 200px;
+    }
+
+    .modalActions {
+        grid-template-columns: 1fr;
+    }
+}

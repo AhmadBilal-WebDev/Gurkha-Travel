@@ -1,0 +1,641 @@
+.page {
+    /* background: linear-gradient(180deg, #f3f7f5 0%, #eef2f0 100%); */
+    min-height: 100vh;
+    padding: 0 0 48px;
+}
+
+.container {
+    width: 100%;
+    padding-top: 22px;
+}
+
+.passengerHead {
+    margin: 0 0 22px;
+}
+
+.pageTitle {
+    margin: 0 0 8px;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #111827;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.pageSubtitle {
+    margin: 0 0 16px;
+    font-size: 0.95rem;
+    color: #9ca3af;
+    line-height: 1.45;
+}
+
+.passportNotice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #fff8e8;
+}
+
+.passportNoticeIcon {
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: #c4922a;
+    font-size: 1.15rem;
+}
+
+.passportNoticeText {
+    margin: 0;
+    color: #8a6a22;
+    font-size: 0.88rem;
+    line-height: 1.45;
+}
+
+.passportNoticeText strong {
+    font-weight: 800;
+    color: #6f5418;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+    gap: 20px;
+    align-items: start;
+}
+
+.mainCol {
+    min-width: 0;
+}
+
+.sideCol {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.summaryCard,
+.trustCard,
+.sideCard {
+    background: #fff;
+    border: 1px solid #eceff3;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.summaryMedia {
+    width: 100%;
+    background: #fff;
+    padding: 0;
+    line-height: 0;
+}
+
+.vehicleImage {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 0;
+}
+
+.summaryBody {
+    padding: 16px 18px 18px;
+}
+
+.summaryEyebrow {
+    margin: 0 0 4px;
+    color: #c4a35a;
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.summaryTitle {
+    margin: 0 0 12px;
+    color: #111827;
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+}
+
+.summaryMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0 0 14px;
+    list-style: none;
+    border-bottom: 1px solid #eceff3;
+}
+
+.summaryMetaItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #4b5563;
+    font-size: 0.88rem;
+    line-height: 1.4;
+}
+
+.summaryMetaIcon {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: #2f9e6b;
+    font-size: 1rem;
+}
+
+.priceBreak {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 0 12px;
+}
+
+.priceRow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    color: #4b5563;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.priceRow span {
+    min-width: 0;
+}
+
+.priceRow strong {
+    flex-shrink: 0;
+    color: #111827;
+    font-weight: 700;
+    text-align: right;
+}
+
+.payRow {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed #d7dbe2;
+}
+
+.payLabel {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.86rem;
+    font-weight: 500;
+}
+
+.payNote {
+    margin: 2px 0 0;
+    color: #9ca3af;
+    font-size: 0.78rem;
+    line-height: 1.35;
+}
+
+.payAmount {
+    margin: 0;
+    color: #111827;
+    font-size: 1.45rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    text-align: right;
+}
+
+.supportNote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 14px 0 0;
+    color: #2f9e6b;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.supportNote svg {
+    flex-shrink: 0;
+    font-size: 1rem;
+}
+
+.trustCard {
+    padding: 18px;
+}
+
+.trustHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.trustHeaderIcon {
+    color: #d4a017;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.trustTitle {
+    margin: 0;
+    color: #111827;
+    font-size: 1.05rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.trustList {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    padding: 0 0 16px;
+    list-style: none;
+    border-bottom: 1px dashed #d7dbe2;
+}
+
+.trustItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.trustIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #eef8f2;
+    color: #2f9e6b;
+    font-size: 1.05rem;
+    flex-shrink: 0;
+}
+
+.trustItemTitle {
+    margin: 0;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.trustItemText {
+    margin: 2px 0 0;
+    color: #6b7280;
+    font-size: 0.82rem;
+    line-height: 1.4;
+}
+
+.trustHelp {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.trustHelpIcon {
+    margin-top: 2px;
+    color: #d4a017;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.trustHelpTitle {
+    margin: 0;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.trustHelpText {
+    margin: 3px 0 0;
+    color: #6b7280;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+.trustHelpText a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.trustHelpText a:hover {
+    color: #1f8a4c;
+    text-decoration: underline;
+}
+
+.sideCard {
+    background: #fff;
+    border: 1px solid #e2ebe7;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(15, 47, 40, 0.05);
+}
+
+.sideCardHeader {
+    padding: 14px 16px;
+    border-bottom: 1px solid #eef3f1;
+    background: linear-gradient(180deg, #f8fbfa 0%, #fff 100%);
+}
+
+.sideCardTitle {
+    margin: 0;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #0f2f28;
+}
+
+.sideCardBody {
+    padding: 16px;
+}
+
+.routeList {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.routeItem {
+    display: grid;
+    grid-template-columns: 16px 1fr;
+    gap: 10px;
+    position: relative;
+}
+
+.routeItem + .routeItem {
+    margin-top: 14px;
+}
+
+.routeDot {
+    width: 12px;
+    height: 12px;
+    margin-top: 4px;
+    border-radius: 50%;
+    background: #003e29;
+    box-shadow: 0 0 0 4px rgba(0, 62, 41, 0.12);
+}
+
+.routeItem:last-child .routeDot {
+    background: #c9a84c;
+    box-shadow: 0 0 0 4px rgba(201, 168, 76, 0.16);
+}
+
+.routeItem:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 20px;
+    bottom: -14px;
+    width: 2px;
+    background: #d7e5df;
+}
+
+.routeLabel {
+    margin: 0 0 2px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #7a9089;
+}
+
+.routeValue {
+    margin: 0;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: #1a2e29;
+    line-height: 1.35;
+}
+
+.metaRow {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed #e4ece9;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.metaText {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #5f736c;
+}
+
+.vehicleMedia {
+    position: relative;
+    padding: 14px 14px 0;
+    background: #f7faf9;
+}
+
+.vehicleImage {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    object-fit: contain;
+}
+
+.tripBadge {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #003e29;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.vehicleBody {
+    padding: 14px 16px 16px;
+}
+
+.vehicleName {
+    margin: 0 0 4px;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #0f2f28;
+}
+
+.vehicleDesc {
+    margin: -4px 0 12px;
+    font-size: 0.8rem;
+    color: #6b7280;
+    line-height: 1.45;
+}
+
+.serviceRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 7px 0;
+    border-bottom: 1px solid #f0f4f2;
+    font-size: 0.8rem;
+}
+
+.serviceRow:last-of-type {
+    border-bottom: none;
+}
+
+.serviceLabel {
+    color: #678079;
+}
+
+.serviceValue {
+    color: #1a2e29;
+    font-weight: 600;
+    text-align: right;
+}
+
+.detailsLink {
+    margin: 10px 0 0;
+    padding: 0;
+    border: none;
+    background: none;
+    color: #1f8a4c;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.policyBox {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #fff8e8;
+    border: 1px solid #f0e0b8;
+    font-size: 0.78rem;
+    color: #6b5a2a;
+    line-height: 1.45;
+}
+
+.policyBoxDanger {
+    background: #fff1f1;
+    border-color: #f0c7c7;
+    color: #8a2f2f;
+}
+
+.priceBlock {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e8efec;
+}
+
+.priceRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 0.84rem;
+    color: #5f736c;
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding-top: 12px;
+    border-top: 1px dashed #d9e5e0;
+}
+
+.totalLabel {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #0f2f28;
+}
+
+.totalValue {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #003e29;
+}
+
+.taxNote {
+    margin: 6px 0 0;
+    font-size: 0.72rem;
+    color: #8a9b95;
+    text-align: right;
+}
+
+.emptyState {
+    background: #fff;
+    border: 1px solid #e2ebe7;
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+}
+
+@media (max-width: 991px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sideCol {
+        order: -1;
+    }
+}
+
+@media (max-width: 575px) {
+    .summaryBody,
+    .trustCard {
+        padding: 14px;
+    }
+
+    .summaryTitle {
+        font-size: 1.05rem;
+    }
+
+    .summaryMetaItem,
+    .priceRow {
+        font-size: 0.84rem;
+    }
+
+    .payAmount {
+        font-size: 1.28rem;
+    }
+
+    .page {
+        padding: 0 0 36px;
+    }
+
+    .container {
+        padding-top: 16px;
+    }
+
+    .pageTitle {
+        font-size: 1.4rem;
+    }
+
+    .pageSubtitle {
+        font-size: 0.88rem;
+        margin-bottom: 14px;
+    }
+
+    .passportNotice {
+        padding: 11px 12px;
+        gap: 8px;
+    }
+
+    .passportNoticeText {
+        font-size: 0.82rem;
+    }
+}

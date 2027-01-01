@@ -1,0 +1,694 @@
+.hotel-modify {
+    width: 100%;
+}
+
+.hotel-modify-summary {
+    display: flex;
+    align-items: stretch;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.55rem 0.55rem 0.55rem 0.35rem;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.hotel-modify-summary__fields {
+    display: flex;
+    align-items: stretch;
+    flex: 1;
+    min-width: 0;
+}
+
+.hotel-modify-summary__field {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-width: 0;
+    flex: 1 1 0;
+    padding: 0.45rem 0.9rem;
+}
+
+.hotel-modify-summary__field + .hotel-modify-summary__field {
+    border-left: 1px solid #ecefec;
+}
+
+.hotel-modify-summary__icon {
+    flex-shrink: 0;
+    color: #6b7280;
+    font-size: 1.05rem;
+}
+
+.hotel-modify-summary__text {
+    min-width: 0;
+}
+
+.hotel-modify-summary__label {
+    display: block;
+    margin: 0;
+    color: #9ca3af;
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.hotel-modify-summary__value {
+    display: block;
+    margin: 0.12rem 0 0;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.hotel-modify-summary__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    flex-shrink: 0;
+    min-width: 148px;
+    padding: 0.7rem 1.05rem;
+    border: none;
+    border-radius: 12px;
+    background: #1a7a3c;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.hotel-modify-summary__btn:hover {
+    background: #156833;
+    color: #fff;
+}
+
+.hotel-modify-summary__btn:disabled {
+    opacity: 0.75;
+}
+
+.hotel-modify-summary--search {
+    align-items: center;
+}
+
+.hotel-modify-summary__field--control,
+.hotel-modify-summary__field--guests {
+    padding: 0.2rem 0.45rem;
+}
+
+.hotel-modify-summary__field--control .form-floating,
+.hotel-modify-summary__field--control .form-control {
+    min-height: 52px;
+}
+
+.hotel-modify-summary__field--control .form-control {
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.hotel-modify-summary__field--control .form-floating > label {
+    color: #9ca3af;
+    font-size: 0.72rem;
+    font-weight: 500;
+}
+
+.hotel-modify-summary__dates {
+    position: relative;
+    display: flex;
+    flex: 1.35 1 0;
+    min-width: 0;
+    cursor: pointer;
+    border-left: 1px solid #ecefec;
+}
+
+.hotel-modify-summary__dates .hotel-modify-summary__field {
+    flex: 1 1 auto;
+    width: 100%;
+}
+
+.hotel-modify-summary__field--guests {
+    border-left: 1px solid #ecefec;
+}
+
+.hotel-modify-summary__dates .hotel-modify-summary__field {
+    pointer-events: none;
+}
+
+.hotel-modify-summary__dates-picker {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: 0;
+}
+
+.hotel-modify-summary__dates-picker .mantine-DatePickerInput-root,
+.hotel-modify-summary__dates-picker .mantine-Input-wrapper,
+.hotel-modify-summary__dates-picker .mantine-DatePickerInput-input,
+.hotel-modify-summary__dates-picker button {
+    width: 100%;
+    height: 100%;
+    min-height: 52px;
+    cursor: pointer;
+}
+
+.hotel-modify-summary__guest-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    width: 100%;
+    min-width: 0;
+    padding: 0.45rem 0.45rem;
+    border: none;
+    background: transparent;
+    text-align: left;
+}
+
+.hotel-modify-summary__field--guests .mantine-Popover-target,
+.hotel-modify-summary__field--guests > div {
+    width: 100%;
+}
+
+.hotel-modify-form {
+    margin-top: 0.85rem;
+    padding: 0.9rem;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.05);
+}
+
+@media (max-width: 1199.98px) {
+    .hotel-modify-summary__field {
+        padding: 0.4rem 0.65rem;
+    }
+
+    .hotel-modify-summary__value {
+        font-size: 0.84rem;
+    }
+
+    .hotel-modify-summary__btn {
+        min-width: 132px;
+        padding: 0.62rem 0.85rem;
+        font-size: 0.84rem;
+    }
+
+}
+
+@media (max-width: 991.98px) {
+    .hotel-modify-summary {
+        flex-wrap: wrap;
+        padding: 0.7rem;
+    }
+
+    .hotel-modify-summary__fields {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .hotel-modify-summary__field,
+    .hotel-modify-summary__dates,
+    .hotel-modify-summary__field--guests {
+        flex: 1 1 46%;
+        border-left: none !important;
+        padding: 0.45rem 0.4rem;
+    }
+
+    .hotel-modify-summary__dates .hotel-modify-summary__field {
+        flex: 1 1 auto;
+        width: 100%;
+        padding: 0.35rem 0.3rem;
+    }
+
+    .hotel-modify-summary__btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hotel-modify-summary__field,
+    .hotel-modify-summary__dates {
+        flex: 1 1 100%;
+    }
+
+    .hotel-modify-summary__dates {
+        flex-wrap: wrap;
+    }
+
+    .hotel-modify-summary__field--control .form-control {
+        font-size: 16px;
+    }
+}
+
+.hotel-mobile-search {
+    padding: 0.85rem 0 0.35rem;
+    background-color: #eef3ee;
+    background-image:
+        radial-gradient(circle at 12px 12px, rgba(26, 122, 60, 0.05) 1.4px, transparent 1.6px);
+    background-size: 24px 24px;
+}
+
+.hotel-mobile-search__card {
+    display: block;
+    width: 100%;
+    padding: 0.95rem 0.95rem 0.9rem;
+    border: 1px solid #e4ece6;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 22px rgba(17, 24, 39, 0.06);
+    text-align: left;
+}
+
+.hotel-mobile-search__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.95rem;
+}
+
+.hotel-mobile-search__kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: #1a7a3c;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.hotel-mobile-search__calendar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: #eef8f1;
+    color: #1a7a3c;
+}
+
+.hotel-mobile-search__timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+    padding-left: 0.15rem;
+}
+
+.hotel-mobile-search__timeline::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 10px;
+    bottom: 18px;
+    width: 1.5px;
+    background: #d7e5db;
+}
+
+.hotel-mobile-search__stop {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    position: relative;
+}
+
+.hotel-mobile-search__dot {
+    width: 13px;
+    height: 13px;
+    margin-top: 0.2rem;
+    border: 2px solid #c5d5cb;
+    border-radius: 999px;
+    background: #fff;
+    flex-shrink: 0;
+    z-index: 1;
+}
+
+.hotel-mobile-search__dot--filled {
+    border-color: #1a7a3c;
+    background: #1a7a3c;
+}
+
+.hotel-mobile-search__label {
+    margin: 0;
+    color: #1a7a3c;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.hotel-mobile-search__value {
+    margin: 0.12rem 0 0;
+    color: #111827;
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.hotel-mobile-search__pax {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 0.95rem;
+    padding: 0.7rem 0.85rem;
+    border-radius: 12px;
+    background: #eef8f1;
+    color: #1a7a3c;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.hotel-search-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10020;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hotel-search-modal__mask {
+    position: absolute;
+    inset: 0;
+    border: none;
+    background: rgba(15, 23, 42, 0.45);
+}
+
+.hotel-search-modal__sheet {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-height: min(92vh, 760px);
+    overflow-y: auto;
+    padding: 0.9rem 0.9rem calc(1rem + env(safe-area-inset-bottom));
+    background: #eef3ee;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -12px 32px rgba(15, 23, 42, 0.16);
+}
+
+.hotel-search-modal__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+.hotel-search-modal__header h3 {
+    margin: 0;
+    color: #111827;
+    font-size: 1.02rem;
+    font-weight: 700;
+}
+
+.hotel-search-modal__close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    color: #111827;
+}
+
+.hotel-modify-modal-form {
+    width: 100%;
+}
+
+.hotel-modify-modal-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.35rem;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.hotel-modify-modal-bar__field {
+    min-width: 0;
+    padding: 0.15rem 0.35rem;
+}
+
+.hotel-modify-modal-bar__field + .hotel-modify-modal-bar__field {
+    border-top: 1px solid #ecefec;
+}
+
+.hotel-modify-modal-dates {
+    position: relative;
+    width: 100%;
+}
+
+.hotel-modify-modal-dates__icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    z-index: 1;
+    display: inline-flex;
+    color: #6b7280;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.hotel-modify-modal-dates .form-control {
+    padding-left: 40px !important;
+    padding-right: 12px !important;
+    cursor: pointer;
+    text-align: left;
+}
+
+.hotel-modify-modal-dates > label {
+    padding-left: 40px !important;
+}
+
+.hotel-modify-modal-dates__picker {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: 0;
+}
+
+.hotel-modify-modal-dates__picker .mantine-DatePickerInput-root,
+.hotel-modify-modal-dates__picker .mantine-Input-wrapper,
+.hotel-modify-modal-dates__picker .mantine-DatePickerInput-input,
+.hotel-modify-modal-dates__picker button {
+    width: 100%;
+    height: 100%;
+    min-height: 58px;
+    cursor: pointer;
+}
+
+.hotel-modify-date-dropdown {
+    z-index: 10050 !important;
+    max-width: calc(100vw - 16px) !important;
+    overflow: auto;
+}
+
+.hotel-modify-date-dropdown .mantine-DatePicker-levelsGroup {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hotel-modify-modal-bar .form-floating > .form-control,
+.hotel-modify-modal-bar .form-control,
+.hotel-modify-modal-bar .person-selection {
+    min-height: 58px;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    color: #111827;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.hotel-modify-modal-bar .form-floating > label {
+    color: #9ca3af;
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+.hotel-modify-modal-bar__action {
+    padding: 0.45rem 0.35rem 0.25rem;
+}
+
+.hotel-modify-modal-bar__btn {
+    width: 100%;
+    min-height: 46px;
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .hotel-search-modal {
+        align-items: center;
+        padding: 1rem;
+    }
+
+    .hotel-search-modal__sheet {
+        max-width: 560px;
+        border-radius: 18px;
+    }
+}
+
+.hotel-mobile-compact {
+    width: 100%;
+    padding: 1rem 1rem 0.95rem;
+    border: 1px solid #e4ece6;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.hotel-mobile-compact__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.95rem;
+}
+
+.hotel-mobile-compact__kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    color: #1a7a3c;
+    font-size: 0.74rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.hotel-mobile-compact__modify {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #eef8f1;
+    color: #1a7a3c;
+    font-size: 1rem;
+}
+
+.hotel-mobile-compact__timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    text-align: left;
+}
+
+.hotel-mobile-compact__timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 12px;
+    bottom: 22px;
+    width: 1.5px;
+    background: #d7e5db;
+}
+
+.hotel-mobile-compact__stop {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+}
+
+.hotel-mobile-compact__dot {
+    width: 12px;
+    height: 12px;
+    margin-top: 0.22rem;
+    border: 2px solid #c5d5cb;
+    border-radius: 50%;
+    background: #fff;
+    flex-shrink: 0;
+    z-index: 1;
+}
+
+.hotel-mobile-compact__dot--filled {
+    border-color: #1a7a3c;
+    background: #1a7a3c;
+}
+
+.hotel-mobile-compact__label {
+    display: block;
+    color: #1a7a3c;
+    font-size: 0.7rem;
+    font-weight: 750;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.hotel-mobile-compact__value {
+    display: block;
+    margin-top: 0.18rem;
+    color: #111827;
+    font-size: 1.02rem;
+    font-weight: 750;
+    line-height: 1.25;
+    word-break: break-word;
+}
+
+.hotel-mobile-compact__pax {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    width: 100%;
+    margin-top: 0.95rem;
+    padding: 0.72rem 0.85rem;
+    border: none;
+    border-radius: 12px;
+    background: #eef8f1;
+    color: #1a7a3c;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+.hotel-search-modal .hotel-modify-summary {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.45rem;
+}
+
+.hotel-search-modal .hotel-modify-summary__fields {
+    width: 100%;
+    flex-direction: column;
+}
+
+.hotel-search-modal .hotel-modify-summary__field,
+.hotel-search-modal .hotel-modify-summary__dates,
+.hotel-search-modal .hotel-modify-summary__field--guests {
+    width: 100%;
+    flex: 1 1 auto;
+    border-left: none !important;
+    border-top: 1px solid #ecefec;
+}
+
+.hotel-search-modal .hotel-modify-summary__field--control,
+.hotel-search-modal .hotel-modify-summary__dates {
+    border-top: none;
+}
+
+.hotel-search-modal .hotel-modify-summary__btn {
+    width: 100%;
+}
+

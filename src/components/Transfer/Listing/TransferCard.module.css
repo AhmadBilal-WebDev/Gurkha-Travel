@@ -1,0 +1,415 @@
+.transferGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.transferCard {
+    display: flex;
+    align-items: stretch;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(17, 24, 39, 0.04);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.transferCard:hover {
+    border-color: #c5d8cc;
+    box-shadow: 0 10px 28px rgba(26, 122, 60, 0.08);
+}
+
+.includedCard {
+    border: 2px solid #1a7a3c;
+    box-shadow: 0 8px 28px rgba(26, 122, 60, 0.12);
+}
+
+.cardImageWrap {
+    position: relative;
+    flex: 0 0 280px;
+    width: 280px;
+    min-height: 196px;
+    padding: 0.55rem;
+    background: #fff;
+    border-right: 1px solid #e6ebe7;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.tripBadge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 3;
+    padding: 0.32rem 0.72rem;
+    border-radius: 999px;
+    background: #e0a100;
+    color: #1a1a1a;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: capitalize;
+    line-height: 1.2;
+    box-shadow: 0 2px 8px rgba(224, 161, 0, 0.28);
+}
+
+.includedBadge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    padding: 0.32rem 0.7rem;
+    border-radius: 999px;
+    background: #e0a100;
+    color: #1a1a1a;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.includedBadgeBelow {
+    top: 42px;
+}
+
+.alBadge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.32rem 0.7rem;
+    border-radius: 999px;
+    line-height: 1.2;
+    white-space: nowrap;
+    background: #1a7a3c;
+    color: #fff;
+    letter-spacing: 0.04em;
+}
+
+.alBadgeEnd {
+    left: auto;
+    right: 12px;
+}
+
+.cardImage {
+    object-fit: contain !important;
+    object-position: center;
+    inset: 10px !important;
+    width: calc(100% - 20px) !important;
+    height: calc(100% - 20px) !important;
+}
+
+.cardImagePlaceholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    min-height: 196px;
+    color: #8aa89c;
+    font-size: 2.4rem;
+}
+
+.cardBody {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 0;
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+}
+
+.cardMain {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+    padding: 1.05rem 1.15rem 1.1rem;
+}
+
+.cardVehicleMeta {
+    margin: 0 0 0.28rem;
+    color: #1a7a3c;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.cardVehicleName {
+    margin: 0 0 0.45rem;
+    color: #111827;
+    font-size: 1.18rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.routeRow {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-bottom: 0.55rem;
+    font-size: 0.86rem;
+    font-weight: 500;
+    color: #4b5563;
+    line-height: 1.4;
+    min-width: 0;
+    cursor: help;
+}
+
+.routeIcon {
+    flex-shrink: 0;
+    color: #1a7a3c;
+    font-size: 0.9rem;
+}
+
+.routeText {
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cardDescription {
+    margin: 0 0 0.6rem;
+    font-size: 0.8rem;
+    color: #6b7280;
+    line-height: 1.45;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.featureTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem 1.1rem;
+    margin-top: 0.1rem;
+    margin-bottom: 0.55rem;
+}
+
+.featureTag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: #374151;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.featureTag svg {
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    color: #1a7a3c;
+}
+
+.pickupDateRow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    width: fit-content;
+    max-width: 100%;
+    margin-top: auto;
+    padding: 0.38rem 0.7rem;
+    border-radius: 999px;
+    background: #eef8f1;
+    color: #1a7a3c;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.pickupDateIcon {
+    flex-shrink: 0;
+    font-size: 0.95rem;
+    color: #1a7a3c;
+}
+
+.cardAside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex: 0 0 auto;
+    min-width: 210px;
+    padding: 1.05rem 1.15rem;
+    border-left: 1px solid #e6ebe7;
+    text-align: center;
+}
+
+.priceLabel {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.priceValue {
+    margin: 0;
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.15;
+}
+
+.priceNote {
+    display: block;
+    margin: 0;
+    font-size: 0.78rem;
+    color: #1a7a3c;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.cancelNote {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    margin: 0;
+    padding: 0.32rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.cancelNoteRefundable {
+    background: #eef8f1;
+    color: #1a7a3c;
+    border: 1px solid #cfe8d6;
+}
+
+.cancelNoteDanger {
+    background: #fef3f2;
+    color: #b42318;
+    border: 1px solid #f3d0cc;
+}
+
+.selectBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    flex-shrink: 0;
+    min-width: 148px;
+    padding: 0.7rem 1.15rem;
+    border: none;
+    border-radius: 10px;
+    background: #1a7a3c;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.selectBtn:hover {
+    background: #156833;
+    color: #fff;
+}
+
+.selectBtn svg {
+    font-size: 1rem;
+}
+
+@media (max-width: 1199.98px) {
+    .cardImageWrap {
+        flex-basis: 230px;
+        width: 230px;
+    }
+
+    .cardVehicleName {
+        font-size: 1.08rem;
+    }
+
+    .priceValue {
+        font-size: 1.28rem;
+    }
+
+    .cardAside {
+        min-width: 190px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .transferCard {
+        flex-direction: column;
+    }
+
+    .cardImageWrap {
+        flex: none;
+        width: 100%;
+        height: 200px;
+        min-height: 200px;
+        border-right: none;
+        border-bottom: 1px solid #e6ebe7;
+    }
+
+    .cardBody {
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+    }
+
+    .cardMain {
+        padding: 0.95rem 1rem 0.85rem;
+    }
+
+    .cardAside {
+        width: 100%;
+        min-width: 0;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0.95rem 1rem 1.05rem;
+        border-left: none;
+        border-top: 1px solid #e6ebe7;
+        text-align: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .cardImageWrap {
+        height: 180px;
+        min-height: 180px;
+    }
+
+    .cardVehicleName {
+        font-size: 1.02rem;
+    }
+
+    .featureTags {
+        gap: 0.55rem 0.85rem;
+    }
+
+    .featureTag {
+        font-size: 0.78rem;
+    }
+
+    .cardAside {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .priceValue {
+        font-size: 1.25rem;
+    }
+
+    .selectBtn {
+        width: 100%;
+    }
+}

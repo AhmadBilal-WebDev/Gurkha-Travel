@@ -1,0 +1,481 @@
+.loaderWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 2.5rem 1rem;
+}
+
+.loaderText {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
+}
+
+.errorBanner {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.successBanner {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #047857;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.metaBar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.metaItem {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+  padding: 0.7rem 0.85rem;
+}
+
+.metaLabel {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.2rem;
+}
+
+.metaValue {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.apiMessage {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 2rem 1rem;
+  color: #64748b;
+  text-align: center;
+}
+
+.emptyState p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.changeItem {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #fff;
+}
+
+.changeHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.userMessage {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.messageTime {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #64748b;
+}
+
+.badgeRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.actionBadge,
+.appliedBadge,
+.acceptBadge,
+.cancelBadge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.actionBadge {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.cancelBadge {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.appliedBadge {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.acceptBadge {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.itemMetaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 0.85rem;
+}
+
+.itemMeta {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  padding: 0.55rem 0.7rem;
+}
+
+.itemMetaValue {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #0f172a;
+  word-break: break-all;
+}
+
+.noticeBox {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin-bottom: 0.85rem;
+}
+
+.acceptNotice {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #9a3412;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  margin-bottom: 0.85rem;
+}
+
+.protectBadge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #0f766e;
+  background: #ccfbf1;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+}
+
+.journeyBlock {
+  margin-top: 0.75rem;
+}
+
+.journeyTitle {
+  margin: 0 0 0.55rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #1a7a3c;
+}
+
+.compareRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  align-items: stretch;
+}
+
+.compareCol {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.compareLabel {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #64748b;
+}
+
+.segmentCard {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: #f8fafc;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.segmentOriginal {
+  border-color: #e2e8f0;
+}
+
+.segmentUpdated {
+  border-color: #99f6e4;
+  background: #f0fdfa;
+}
+
+.segmentCanceled {
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+.segmentTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.segmentMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  justify-content: flex-end;
+}
+
+.flightCode {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cabinBadge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #475569;
+  background: #e2e8f0;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+}
+
+.routeRow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.5rem;
+  align-items: start;
+}
+
+.routePoint {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.routePointEnd {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.airport {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.datetime {
+  font-size: 0.78rem;
+  color: #475569;
+}
+
+.terminal {
+  font-size: 0.72rem;
+  color: #64748b;
+}
+
+.changed {
+  color: #b45309 !important;
+  font-weight: 700;
+}
+
+.routeMid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  color: #94a3b8;
+  padding-top: 0.2rem;
+}
+
+.duration {
+  font-size: 0.68rem;
+  color: #64748b;
+}
+
+.canceledBody {
+  padding: 0.35rem 0 0.15rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.canceledRoute {
+  margin: 0 0 0.35rem;
+  font-size: 0.82rem;
+  color: #475569;
+}
+
+.canceledStatus {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #b91c1c;
+}
+
+.canceledHint {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #991b1b;
+}
+
+.emptySegment {
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  padding: 1rem;
+  font-size: 0.82rem;
+  color: #94a3b8;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.passengerBlock {
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.passengerList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.passengerList li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.75rem;
+  align-items: baseline;
+  font-size: 0.85rem;
+}
+
+.paxName {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.paxMeta {
+  color: #64748b;
+  font-size: 0.78rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.btnSecondary {
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #334155;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btnPrimary {
+  border: none;
+  background: #1a7a3c;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.5rem 1.15rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btnPrimary:disabled,
+.btnSecondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .metaBar,
+  .compareRow,
+  .itemMetaGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .routePointEnd {
+    text-align: left;
+    align-items: flex-start;
+  }
+}

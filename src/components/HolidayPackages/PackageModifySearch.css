@@ -1,0 +1,246 @@
+.package-modify {
+    width: 100%;
+}
+
+.package-modify .package-modify-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    margin: 0 0 0.85rem;
+}
+
+.package-modify .package-modify-services {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.package-modify .package-modify-services .mantine-Switch-root {
+    padding: 0.38rem 0.75rem 0.38rem 0.55rem;
+    border: 1px solid #d7e5db;
+    border-radius: 999px;
+    background: #fff;
+}
+
+.package-modify .package-modify-services .mantine-Switch-label {
+    color: #1a7a3c;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.package-modify .package-modify-toolbar-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.package-modify .package-modify-cabin {
+    min-width: 148px;
+}
+
+.package-modify .package-modify-cabin .form-select {
+    min-height: 38px;
+    border-radius: 10px;
+    border-color: #d7e5db;
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.package-modify .package-modify-flex-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.42rem 0.8rem;
+    border: 1px solid #d7e5db;
+    border-radius: 999px;
+    background: #fff;
+}
+
+.package-modify .package-modify-flex-toggle.is-active {
+    border-color: #1a7a3c;
+    background: #eef8f1;
+}
+
+.package-modify .package-modify-flex-toggle p {
+    margin: 0;
+    color: #1a7a3c;
+    font-size: 0.8rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.package-modify-summary .hotel-modify-summary__field--control {
+    min-width: 0;
+}
+
+.package-modify-summary .form-floating > .form-control,
+.package-modify-summary .form-control,
+.package-modify-summary .person-selection,
+.package-modify-summary .hotel-date-range {
+    min-height: 52px;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.package-modify-summary .form-floating > label {
+    color: #9ca3af;
+    font-size: 0.72rem;
+    font-weight: 500;
+}
+
+.package-modify-summary .package-modify-dates,
+.package-modify-summary .package-modify-guests {
+    position: relative;
+    display: flex;
+    flex: 1.15 1 0;
+    min-width: 0;
+    border-left: 1px solid #ecefec;
+}
+
+.package-modify-summary .package-modify-dates {
+    cursor: pointer;
+}
+
+.package-modify-summary .package-modify-guests {
+    flex: 1 1 0;
+}
+
+.package-modify-summary .package-modify-dates > *,
+.package-modify-summary .package-modify-guests > * {
+    width: 100%;
+}
+
+.package-modify-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.package-modify-flex > div {
+    margin-top: 0;
+}
+
+.package-modify-alert {
+    margin: 0 0 0.85rem;
+    border-radius: 12px;
+}
+
+.package-booking-steps {
+    margin-top: 1rem;
+}
+
+.hotel-booking-steps-band .package-booking-steps {
+    margin-top: 0;
+}
+
+.package-booking-steps .hotel-booking-steps__line {
+    width: 28px;
+    margin: 0 10px;
+}
+
+.hotel-search-modal .package-modify {
+    background: transparent;
+}
+
+.hotel-search-modal .package-modify-summary {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.45rem;
+}
+
+.hotel-search-modal .package-modify-summary .hotel-modify-summary__fields {
+    width: 100%;
+    flex-direction: column;
+}
+
+.hotel-search-modal .package-modify-summary .hotel-modify-summary__field,
+.hotel-search-modal .package-modify-summary .package-modify-dates,
+.hotel-search-modal .package-modify-summary .package-modify-guests {
+    width: 100%;
+    flex: 1 1 auto;
+    border-left: none !important;
+    border-top: 1px solid #ecefec;
+}
+
+.hotel-search-modal .package-modify-summary .hotel-modify-summary__btn {
+    width: 100%;
+}
+
+.hotel-search-modal .package-booking-steps {
+    display: none;
+}
+
+@media (max-width: 1199.98px) {
+    .package-booking-steps .hotel-booking-steps__line {
+        width: 18px;
+        margin: 0 8px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .package-modify-summary {
+        flex-wrap: wrap;
+        padding: 0.7rem;
+    }
+
+    .package-modify-summary .hotel-modify-summary__fields {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .package-modify-summary .hotel-modify-summary__field,
+    .package-modify-summary .package-modify-dates,
+    .package-modify-summary .package-modify-guests {
+        flex: 1 1 46%;
+        border-left: none !important;
+        border-top: 1px solid #f1f3f2;
+    }
+
+    .package-modify-summary .hotel-modify-summary__btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .package-modify .package-modify-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .package-modify .package-modify-toolbar-right,
+    .package-modify .package-modify-flex-toggle,
+    .package-modify .package-modify-cabin {
+        width: 100%;
+    }
+
+    .package-modify .package-modify-flex-toggle {
+        justify-content: space-between;
+    }
+
+    .package-modify .package-modify-flex-toggle p {
+        white-space: normal;
+    }
+
+    .package-modify-summary .hotel-modify-summary__field,
+    .package-modify-summary .package-modify-dates,
+    .package-modify-summary .package-modify-guests {
+        flex: 1 1 100%;
+    }
+
+    .package-modify-summary .form-control,
+    .package-modify-summary .form-select {
+        font-size: 16px;
+    }
+
+    .package-booking-steps {
+        margin-top: 0.85rem;
+    }
+}

@@ -1,0 +1,711 @@
+.fareModalContent {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    max-height: min(92vh, 860px);
+    border-radius: 22px !important;
+}
+
+.fareModalContentMobile {
+    max-height: 100dvh !important;
+    height: 100dvh !important;
+    border-radius: 0 !important;
+}
+
+.fareModalInnerMobile {
+    padding: 0 !important;
+}
+
+.fareModalBody {
+    padding: 0 !important;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+    height: 100%;
+}
+
+.fareModal {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: min(92vh, 860px);
+    height: 100%;
+    background: #fff;
+}
+
+.fareModalHeader {
+    position: relative;
+    flex-shrink: 0;
+    padding: 22px 64px 20px 24px;
+    background: #1a7a3c;
+    color: #fff;
+}
+
+.fareModalEyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 4px;
+    color: #f0b429;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.fareModalTitle {
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: 800;
+    line-height: 1.15;
+    color: #fff;
+}
+
+.fareModalSubtitle {
+    margin: 6px 0 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.fareModalClose {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+    cursor: pointer;
+}
+
+.fareModalClose:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.26);
+}
+
+.fareModalClose:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.fareModalScroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    background: #f7f8f7;
+}
+
+.fareSummaryWrap {
+    padding: 16px 18px 0;
+}
+
+.fareSummaryCard {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 8px 22px rgba(17, 24, 39, 0.05);
+}
+
+.fareSummaryTripChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #eef8f1;
+    color: #1a7a3c;
+    font-size: 0.72rem;
+    font-weight: 800;
+}
+
+.fareSummaryLeg {
+    display: grid;
+    grid-template-columns: minmax(150px, 1.1fr) minmax(0, 1.6fr) auto auto;
+    gap: 12px 16px;
+    align-items: center;
+}
+
+.fareSummaryLeg + .fareSummaryLeg {
+    padding-top: 12px;
+    border-top: 1px dashed #e2e8e4;
+}
+
+.fareSummaryAirline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.fareSummaryAirlineLogo,
+.fareSummaryAirlineFallback {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    object-fit: contain;
+    background: #f4f7f5;
+    flex-shrink: 0;
+}
+
+.fareSummaryAirlineFallback {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a7a3c;
+}
+
+.fareSummaryAirlineText {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.fareSummaryAirlineText strong {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #111827;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.fareSummaryAirlineText span {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.fareSummaryRoute {
+    display: grid;
+    grid-template-columns: auto minmax(70px, 1fr) auto;
+    gap: 10px;
+    align-items: center;
+    min-width: 0;
+}
+
+.fareSummaryTime {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.fareSummaryTime strong {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.15;
+}
+
+.fareSummaryTime em {
+    font-style: normal;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.fareSummaryMid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+}
+
+.fareSummaryDuration {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.fareSummaryLine {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 6px;
+    color: #1a7a3c;
+}
+
+.fareSummaryLine i {
+    flex: 1;
+    height: 0;
+    border-top: 1.5px dashed #d6c27a;
+}
+
+.fareSummaryStops {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #6b7280;
+}
+
+.fareSummaryMeta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    text-align: right;
+}
+
+.fareSummaryMeta span {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.fareSummaryMeta strong {
+    font-size: 0.86rem;
+    font-weight: 800;
+    color: #111827;
+}
+
+.fareSummaryDetailsBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border: 1px solid #d7e5db;
+    border-radius: 999px;
+    background: #fff;
+    color: #1a7a3c;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.fareSummaryDetailsBtn:hover {
+    background: #f4faf6;
+}
+
+.dayOffset {
+    margin-left: 1px;
+    font-size: 0.62em;
+    font-weight: 800;
+    color: #dc2626;
+    vertical-align: super;
+}
+
+.fareOptionsSection {
+    padding: 16px 18px 18px;
+}
+
+.fareOptionsHeadingRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.fareOptionsHeadingMain {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    min-width: 0;
+}
+
+.fareOptionsHeading {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #111827;
+}
+
+.fareOptionsCount {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #9ca3af;
+}
+
+.fareCarouselNav {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.fareCarouselBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid #d7e5db;
+    border-radius: 999px;
+    background: #fff;
+    color: #1a7a3c;
+    cursor: pointer;
+}
+
+.fareCarouselBtn:hover:not(:disabled) {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+    color: #fff;
+}
+
+.fareCarouselBtn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.fareCarouselWrap {
+    position: relative;
+}
+
+.fareCarousel {
+    width: 100%;
+    overflow: hidden;
+    padding: 4px 2px 6px;
+}
+
+.fareCarousel :global(.swiper-wrapper) {
+    align-items: stretch;
+}
+
+.fareCarouselSlide {
+    height: auto !important;
+    display: flex;
+    box-sizing: border-box;
+}
+
+.fareOptionCard {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 16px 16px 14px;
+    border: 1.5px solid #e6ebe7;
+    border-radius: 16px;
+    background: #fff;
+    text-align: left;
+    cursor: pointer;
+}
+
+.fareOptionCard:hover {
+    border-color: #b7d4c0;
+}
+
+.fareOptionCardSelected {
+    border-color: #1a7a3c;
+    box-shadow: 0 0 0 1px #1a7a3c;
+}
+
+.fareOptionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.fareOptionTag {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #111827;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.fareOptionSelectedMark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background: #1a7a3c;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.fareOptionRadio {
+    width: 20px;
+    height: 20px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 999px;
+    background: #fff;
+    flex-shrink: 0;
+}
+
+.fareOptionPriceBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 12px;
+}
+
+.fareOptionAvgLabel {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.fareOptionPrice {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.15;
+}
+
+.fareOptionPriceNote {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.fareOptionBaggage {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.fareOptionBagRow {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #374151;
+    line-height: 1.35;
+}
+
+.fareBagYes {
+    color: #1a7a3c;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.fareBagNo {
+    color: #dc2626;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.fareBagWarn {
+    color: #d97706;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.fareOptionMoreInfo {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #6b7280;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+}
+
+.fareOptionMoreInfo:hover {
+    color: #1a7a3c;
+}
+
+.fareModalFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 18px calc(14px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid #e8edf0;
+    background: #fff;
+    flex-shrink: 0;
+}
+
+.fareFooterMeta {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.fareFooterBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    padding: 0 16px;
+}
+
+.fareFooterBlock:first-child {
+    padding-left: 0;
+}
+
+.fareFooterBlock + .fareFooterBlock {
+    border-left: 1px solid #e8edf0;
+}
+
+.fareFooterLabel {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #6b7280;
+}
+
+.fareFooterFareName {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #111827;
+    text-transform: capitalize;
+}
+
+.fareFooterPrice {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.15;
+}
+
+.fareModalVatNote {
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #9ca3af;
+}
+
+.fareFooterPassenger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #374151;
+    white-space: nowrap;
+}
+
+.fareFooterPassenger svg {
+    color: #6b7280;
+    flex-shrink: 0;
+}
+
+.fareConfirmBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    min-width: 150px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 12px;
+    background: #f0b429;
+    color: #1f2937;
+    font-size: 0.95rem;
+    font-weight: 800;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.fareConfirmBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+@media (max-width: 991px) {
+    .fareModal,
+    .fareModalContent {
+        max-height: 100dvh;
+    }
+
+    .fareSummaryLeg {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .fareSummaryMeta {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .fareSummaryDetailsBtn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .fareModalHeader {
+        padding: 18px 56px 16px 16px;
+    }
+
+    .fareModalTitle {
+        font-size: 1.35rem;
+    }
+
+    .fareModalSubtitle {
+        font-size: 0.82rem;
+    }
+
+    .fareSummaryWrap,
+    .fareOptionsSection {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .fareModalFooter {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 12px calc(12px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .fareFooterHideMobile {
+        display: none !important;
+    }
+
+    .fareFooterBlock {
+        padding: 0;
+    }
+
+    .fareFooterBlock + .fareFooterBlock {
+        border-left: none;
+    }
+
+    .fareConfirmBtn {
+        min-width: 132px;
+    }
+}
+
+@media (max-width: 575px) {
+    .fareModalClose {
+        top: 14px;
+        right: 12px;
+        width: 32px;
+        height: 32px;
+    }
+
+    .fareSummaryRoute {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .fareSummaryMid {
+        align-items: flex-start;
+    }
+
+    .fareOptionPrice {
+        font-size: 1.3rem;
+    }
+
+    .fareConfirmBtn {
+        width: 100%;
+    }
+
+    .fareFooterMeta {
+        width: 100%;
+    }
+}

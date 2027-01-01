@@ -1,0 +1,307 @@
+.mask {
+  position: fixed;
+  inset: 0;
+  z-index: 10040;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  touch-action: none;
+  overscroll-behavior: none;
+}
+
+.sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10050;
+  display: flex;
+  flex-direction: column;
+  max-height: min(92vh, 760px);
+  max-height: min(92dvh, 760px);
+  background: #fff;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 -12px 32px rgba(15, 23, 42, 0.16);
+  animation: sheetIn 0.24s ease;
+  overscroll-behavior: contain;
+  /* Allow taps + vertical scroll inside sheet on iOS */
+  touch-action: manipulation;
+  -webkit-overflow-scrolling: touch;
+}
+
+@keyframes sheetIn {
+  from {
+    transform: translateY(28px);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.handle {
+  width: 42px;
+  height: 4px;
+  border-radius: 999px;
+  background: #d7e2e2;
+  margin: 0.55rem auto 0.35rem;
+  flex-shrink: 0;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.35rem 1rem 0.85rem;
+  border-bottom: 1px solid #eef2f2;
+  flex-shrink: 0;
+}
+
+.headerText {
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.subtitle {
+  margin: 0.2rem 0 0;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.closeBtn {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e5eeee;
+  border-radius: 10px;
+  background: #fff;
+  color: #334155;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  /* Do NOT use pan-y here — it cancels day taps on iOS Safari */
+  touch-action: manipulation;
+  padding: 0.9rem 1rem 1rem;
+}
+
+.summaryRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+  margin-bottom: 0.9rem;
+}
+
+.summaryRowSingle {
+  grid-template-columns: 1fr;
+}
+
+.summaryCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  width: 100%;
+  text-align: left;
+  border: 1.5px solid #e5eeee;
+  border-radius: 14px;
+  background: #fff;
+  padding: 0.7rem 0.75rem;
+  color: #0f172a;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.summaryCardActive {
+  border-color: #1a7a3c;
+  background: #f3fafa;
+}
+
+.summaryIcon {
+  color: #1a7a3c;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.summaryLabel {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 0.15rem;
+}
+
+.summaryValue {
+  display: block;
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.calendarWrap {
+  display: flex;
+  justify-content: center;
+  padding: 0.25rem 0 0.5rem;
+  width: 100%;
+  /* Keep calendar itself non-scrolling so day taps register cleanly on iOS */
+  overflow: visible;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.calendarWrap :global(.mantine-DatePicker-root),
+.calendarWrap :global(.mantine-DatePicker-levelsGroup),
+.calendarWrap :global(.mantine-DatePicker-month) {
+  width: 100%;
+  max-width: 360px;
+}
+
+.calendarWrap :global(.mantine-DatePicker-calendarHeader) {
+  max-width: 100%;
+}
+
+.calendarWrap :global(.mantine-DatePicker-calendarHeaderControl),
+.calendarWrap :global(.mantine-DatePicker-calendarHeaderLevel) {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 44px;
+}
+
+.calendarWrap :global(.mantine-DatePicker-monthCell),
+.calendarWrap :global(.mantine-DatePicker-weekday) {
+  text-align: center;
+}
+
+.calendarWrap :global(.mantine-DatePicker-day) {
+  border-radius: 10px;
+  font-weight: 600;
+  width: 100%;
+  max-width: 44px;
+  min-width: 40px;
+  height: 44px;
+  margin: 0 auto;
+  touch-action: manipulation !important;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+/* Expand hit area slightly for fat-finger taps on iOS */
+.calendarWrap :global(.mantine-DatePicker-day)::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  z-index: -1;
+}
+
+.calendarWrap :global(.mantine-DatePicker-day[data-selected]),
+.calendarWrap :global(.mantine-DatePicker-day[data-first-in-range]),
+.calendarWrap :global(.mantine-DatePicker-day[data-last-in-range]) {
+  background: #1a7a3c !important;
+  color: #fff !important;
+}
+
+.calendarWrap :global(.mantine-DatePicker-day[data-in-range]) {
+  background: rgba(0, 76, 76, 0.14);
+  color: #1a7a3c;
+  border-radius: 0;
+}
+
+.calendarWrap :global(.mantine-DatePicker-day[data-weekend]:not([data-selected]):not([data-in-range]):not([data-first-in-range]):not([data-last-in-range]):not([data-disabled])) {
+  color: #c24141;
+}
+
+@media (max-width: 360px) {
+  .body {
+    padding: 0.75rem 0.7rem 0.85rem;
+  }
+
+  .summaryCard {
+    padding: 0.6rem 0.55rem;
+  }
+
+  .calendarWrap :global(.mantine-DatePicker-day) {
+    height: 40px;
+    font-size: 0.85rem;
+  }
+}
+
+.timeRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+  padding: 0.75rem 0.85rem;
+  border: 1.5px solid #e5eeee;
+  border-radius: 14px;
+  background: #f8fbfb;
+}
+
+.timeLabel {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.timeInput {
+  min-height: 44px;
+  min-width: 128px;
+  border: 1px solid #d7e2e2;
+  border-radius: 10px;
+  padding: 0.45rem 0.65rem;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  background: #fff;
+  touch-action: manipulation;
+}
+
+.footer {
+  display: flex;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem calc(1.1rem + env(safe-area-inset-bottom));
+  border-top: 1px solid #eef2f2;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.applyBtn {
+  flex: 1;
+  min-height: 48px;
+  border: none;
+  border-radius: 12px;
+  background: #1a7a3c;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.applyBtn:disabled {
+  opacity: 0.55;
+}

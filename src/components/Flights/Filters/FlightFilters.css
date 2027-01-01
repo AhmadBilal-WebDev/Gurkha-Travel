@@ -1,0 +1,183 @@
+.filter_box.flight-filter-sidebar,
+.flight-listing-page .filter_box.flight-filter-sidebar {
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 16px;
+    box-shadow: none;
+    padding: 1.15rem 1.2rem 0.35rem;
+    overflow: visible;
+    margin-bottom: 0;
+}
+
+.flight-filter-sidebar__header {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0 0 1.05rem;
+}
+
+.flight-filter-sidebar__title {
+    margin: 0;
+    color: #111827;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.flight-filter-sidebar__icon {
+    color: #111827;
+    flex-shrink: 0;
+}
+
+.flight-filter-sidebar__section {
+    padding: 0 0 1.2rem;
+}
+
+.flight-filter-sidebar__footer {
+    padding: 0.15rem 0 1.05rem;
+}
+
+.flight-filter-section__label {
+    margin: 0 0 0.7rem;
+    color: #111827;
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.flight-filter-section__hint {
+    margin: 0.15rem 0 0.55rem;
+    color: #9ca3af;
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+.flight-filter-checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.72rem;
+}
+
+.flight-filter-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-width: 0;
+}
+
+.flight-filter-option .mantine-Checkbox-root {
+    flex: 1;
+    min-width: 0;
+}
+
+.flight-filter-option__count {
+    flex-shrink: 0;
+    min-width: 1.25rem;
+    color: #9ca3af;
+    font-size: 0.84rem;
+    font-weight: 500;
+    line-height: 1;
+    text-align: right;
+}
+
+.flight-filter .mantine-Checkbox-body,
+.flight-filter-option .mantine-Checkbox-body,
+.flight-filter-sidebar .mantine-Checkbox-body {
+    align-items: center;
+}
+
+.flight-filter .mantine-Checkbox-label,
+.flight-filter-option .mantine-Checkbox-label,
+.flight-filter-sidebar .mantine-Checkbox-label {
+    padding-left: 0.65rem;
+    color: #4b5563;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.3;
+    cursor: pointer;
+    white-space: normal;
+}
+
+.flight-filter .mantine-Checkbox-input,
+.flight-filter-option .mantine-Checkbox-input,
+.flight-filter-sidebar .mantine-Checkbox-input {
+    width: 18px;
+    height: 18px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+    --checkbox-color: #1a7a3c;
+    --checkbox-icon-color: #fff;
+}
+
+.flight-filter .mantine-Checkbox-input:checked,
+.flight-filter-option .mantine-Checkbox-input:checked,
+.flight-filter-sidebar .mantine-Checkbox-input:checked {
+    background-color: #1a7a3c;
+    border-color: #1a7a3c;
+}
+
+.flight-filter-slider {
+    margin: 0.2rem 0.2rem 0.65rem;
+    --slider-color: #1a7a3c;
+    --slider-size: 4px;
+}
+
+.flight-filter-slider [role="slider"] {
+    width: 16px !important;
+    height: 16px !important;
+    border: none !important;
+    background: #1a7a3c !important;
+    box-shadow: none !important;
+}
+
+.flight-filter-range-ends {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    color: #9ca3af;
+    font-size: 0.84rem;
+    font-weight: 500;
+}
+
+.flight-filter-more {
+    margin-top: 0.7rem;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #1a7a3c;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.flight-filter-reset__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 42px;
+    padding: 0.55rem 1rem;
+    border: 1px solid #d7e5db;
+    border-radius: 10px;
+    background: #fff;
+    color: #1a7a3c;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.flight-filter-reset__btn:hover {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+    color: #fff;
+}
+
+@media (max-width: 1199.98px) {
+    .filter_box.flight-filter-sidebar {
+        padding: 1rem 0.95rem 0.25rem;
+    }
+}

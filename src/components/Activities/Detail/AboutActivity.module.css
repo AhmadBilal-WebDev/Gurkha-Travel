@@ -1,0 +1,297 @@
+.about {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 1.15rem;
+  padding: 6px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.55rem 0.7rem;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #6b7280;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.tab span {
+  min-width: 0;
+}
+
+.tabActive {
+  background: #1a7a3c;
+  color: #fff;
+}
+
+.panel {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.overviewText {
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.overviewText p {
+  margin: 0 0 0.9rem;
+}
+
+.overviewText p:last-child {
+  margin-bottom: 0;
+}
+
+.overviewCollapsed {
+  display: block;
+  max-height: calc(1.7em * 10);
+  overflow: hidden;
+}
+
+.viewMore {
+  display: inline-flex;
+  margin-top: 0.55rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1a7a3c;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.videoWrap {
+  position: relative;
+  width: 100%;
+  margin-top: 1.25rem;
+  padding-top: 56.25%;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #111827;
+}
+
+.videoWrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.facilities {
+  margin-top: 1.35rem;
+}
+
+.facilityGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.facilityItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-width: 0;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.facilityIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-top: 0.05rem;
+  border-radius: 50%;
+  background: #eef6f0;
+  color: #1a7a3c;
+  flex-shrink: 0;
+}
+
+.facilityText {
+  min-width: 0;
+  color: #111827;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.subHeading {
+  margin: 0 0 0.35rem;
+  color: #111827;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.subText {
+  margin: 0 0 0.75rem;
+  color: #6b7280;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 0.85rem;
+  position: relative;
+  padding-bottom: 1.15rem;
+}
+
+.timelineItem:last-child {
+  padding-bottom: 0;
+}
+
+.timelineItem:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 30px;
+  bottom: 0;
+  border-left: 1.5px dashed #d1d5db;
+}
+
+.timelineIndex {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #eef6f0;
+  color: #1a7a3c;
+  font-size: 0.82rem;
+  font-weight: 800;
+  position: relative;
+  z-index: 1;
+}
+
+.timelineTitle {
+  margin: 0.15rem 0 0.2rem;
+  color: #111827;
+  font-size: 0.98rem;
+  font-weight: 800;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.timelineText {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.timelineText p {
+  margin: 0;
+}
+
+.includeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem 1.5rem;
+}
+
+.includeList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.includeItem,
+.excludeItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-bottom: 0.7rem;
+  color: #374151;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.includeItem span,
+.excludeItem span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.includeIcon {
+  margin-top: 0.15rem;
+  color: #1a7a3c;
+  flex-shrink: 0;
+  font-size: 1.05rem;
+}
+
+.excludeIcon {
+  margin-top: 0.12rem;
+  color: #ef4444;
+  flex-shrink: 0;
+  font-size: 1.15rem;
+}
+
+.emptyText {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 767.98px) {
+  .tab {
+    flex-direction: column;
+    gap: 0.2rem;
+    min-height: 52px;
+    padding: 0.45rem 0.35rem;
+    font-size: 0.74rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .facilityGrid,
+  .includeGrid {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .facilityGrid {
+    gap: 0.6rem;
+  }
+
+  .tabs {
+    gap: 4px;
+    padding: 5px;
+  }
+}

@@ -1,0 +1,1529 @@
+/* Hero Section */
+.heroSection {
+  background: url('/images/hero-activities-bg.jpg');
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  z-index: 3;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.534);
+}
+
+.heroContent {
+  z-index: 1;
+  position: relative;
+}
+
+.heroContent h1 {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.heroContent p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  margin-bottom: 32px;
+}
+
+.searchContainer {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px;
+  padding-right: 45px;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.searchInputWrapper {
+  flex: 1;
+  position: relative;
+}
+
+.clearButton {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: #e5e7eb;
+  color: #6b7280;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  z-index: 10;
+}
+
+.clearButton:hover {
+  background: #d1d5db;
+  color: #374151;
+}
+
+/* Search Dropdown */
+.searchDropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  max-height: 400px;
+  animation: slideDown 0.2s ease-out;
+}
+
+/* Portaled to body so hero overflow / steps cards cannot cover it */
+.searchDropdownPortal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  z-index: 10050;
+  max-height: min(400px, calc(100vh - 24px));
+  /* no top/left transition — scroll sync must be instant */
+  transition: none;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes filterSheetUp {
+  from {
+    transform: translate3d(0, 100%, 0);
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes filterBackdropIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.searchDropdownHeader {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f3f4f6;
+  background: linear-gradient(to bottom, #fafafa, #f9fafb);
+  border-radius: 12px 12px 0 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.searchDropdownHeader span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.suggestionsList {
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+}
+
+.suggestionItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+  animation: fadeIn 0.3s ease-out backwards;
+}
+
+.suggestionItem:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.suggestionItem:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.suggestionItem:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+.suggestionItem:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+.suggestionItem:nth-child(5) {
+  animation-delay: 0.25s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.suggestionItem:hover {
+  background: #f9fafb;
+  border-left-color: #1a7a3c;
+}
+
+.selectedItem {
+  background: #eff6ff !important;
+  border-left-color: #1a7a3c !important;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  margin: 0 8px 8px 8px;
+  padding: 12px !important;
+  box-shadow: 0 1px 3px rgba(30, 58, 138, 0.1);
+}
+
+.selectedItem:hover {
+  background: #dbeafe !important;
+  border-color: #93c5fd;
+  box-shadow: 0 2px 4px rgba(30, 58, 138, 0.15);
+}
+
+.selectedBadge {
+  background: #1a7a3c;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.divider {
+  padding: 12px 16px;
+  margin: 8px 0;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.divider span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.suggestionThumbnail {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: #f3f4f6;
+}
+
+.suggestionThumbnailFallback {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, #1a7a3c 0%, #006666 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.searchSectionLabel {
+  padding: 10px 16px 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.loadingSuggestions {
+  padding: 12px 16px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+.suggestionThumbnailWrap {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.suggestionThumbnailWrap .suggestionThumbnailFallback {
+  position: absolute;
+  inset: 0;
+}
+
+.suggestionThumbnailLoaded {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.suggestionThumbnailLoaded.suggestionThumbnailVisible {
+  opacity: 1;
+}
+
+.suggestionContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+}
+
+.suggestionTitle {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.suggestionCategory {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.noResults {
+  padding: 32px 16px;
+  text-align: center;
+}
+
+.noResults p {
+  margin: 0 0 8px 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.noResults small {
+  color: #9ca3af;
+  font-size: 0.85rem;
+}
+
+.searchDropdown::-webkit-scrollbar {
+  width: 6px;
+}
+
+.searchDropdown::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 0 12px 12px 0;
+}
+
+.searchDropdown::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+.searchDropdown::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+.searchContainer select {
+  border: none;
+  outline: none;
+  padding: 8px 12px;
+  background: transparent;
+  cursor: pointer;
+  color: #1a7a3c;
+  font-weight: 500;
+}
+
+.filterIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #666;
+}
+
+/* Date Picker */
+.datePickerWrapper {
+  position: relative;
+}
+
+.datePickerButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #1a7a3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.datePickerButton:hover {
+  background: #1a7a3c;
+}
+
+.datePickerButton svg {
+  font-size: 1.1rem;
+}
+
+.calendarPopup {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  z-index: 1000;
+  min-width: 352px; /* ~10% wider than 320px */
+  width: 352px;
+}
+
+.calendarHeader {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.calendarLabel {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.calendarSelectedDate {
+  margin: 8px 0 0 0;
+  font-size: 1rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.calendarActions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+
+/* Mantine DatePicker Custom Styles */
+.calendarPopup :global(.mantine-DatePicker-root),
+.calendarPopup :global(.mantine-DatePicker-levelsGroup),
+.calendarPopup :global(.mantine-DatePicker-month),
+.calendarPopup :global(.mantine-DatePicker-calendarHeader) {
+  width: 100%;
+  max-width: 100%;
+}
+
+.calendarPopup :global(.mantine-DatePicker-calendarHeader) {
+  margin-bottom: 16px;
+}
+
+.calendarPopup :global(.mantine-DatePicker-day) {
+  color: #374151;
+  font-weight: 500;
+  width: 100%;
+  max-width: 44px;
+  margin: 0 auto;
+}
+
+.calendarPopup :global(.mantine-DatePicker-day:hover) {
+  background: #f3f4f6;
+}
+
+.calendarPopup :global(.mantine-DatePicker-day[data-selected]) {
+  background: #1a7a3c !important;
+  color: white !important;
+  border-radius: 5px !important;
+}
+
+
+.calendarPopup :global(.mantine-DatePicker-day[data-weekend]) {
+  color: #374151;
+}
+
+.calendarPopup :global(.mantine-DatePicker-day[data-outside]) {
+  color: #d1d5db;
+}
+
+.calendarPopup :global(.mantine-DatePicker-monthCell) {
+  font-size: 0.875rem;
+  width: calc(100% / 7);
+}
+
+.calendarPopup :global(.mantine-DatePicker-calendarHeaderControl) {
+  color: #1f2937;
+}
+
+.calendarPopup :global(.mantine-DatePicker-calendarHeaderControl:hover) {
+  background: #f3f4f6;
+}
+
+.calendarPopup :global(.mantine-DatePicker-calendarHeaderLevel) {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 1rem;
+}
+
+.calendarPopup :global(.mantine-DatePicker-weekday) {
+  color: #9ca3af;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+
+/* Filter Section */
+.filterSection {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px 0;
+  position: relative;
+  top: auto;
+  z-index: 2;
+  overflow: visible;
+}
+
+.mobileResultCount {
+  margin: 0 0 0.15rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.filterBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  overflow: visible;
+}
+
+.filterScrollBtn {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.filterScrollBtn:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.filterBarTrack {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  min-width: 0;
+  padding: 4px 0;
+}
+
+.filterBarTrack::-webkit-scrollbar {
+  display: none;
+}
+
+.filterPillWrap {
+  position: relative;
+  flex-shrink: 0;
+  z-index: 30;
+}
+
+.filterPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #111827;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.filterPill:hover {
+  border-color: #9ca3af;
+  background: #f9fafb;
+}
+
+.filterPillActive {
+  border-color: #1a7a3c;
+  color: #1a7a3c;
+}
+
+.filterPillSelected {
+  border-color: #1a7a3c;
+  background: #1a7a3c;
+  color: #fff;
+}
+
+.filterPillSelected:hover {
+  background: #003838;
+  border-color: #003838;
+}
+
+.filterPillChevron {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.filterPillIcon {
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.filterPillCount {
+  font-size: 0.78rem;
+  opacity: 0.65;
+  font-weight: 600;
+}
+
+.filterPillRemove {
+  margin-left: 2px;
+  font-size: 1rem;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+.filterDropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 320px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  padding: 18px;
+  z-index: 100;
+}
+
+.filterDropdownTitle {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.priceHistogram {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 48px;
+  margin-bottom: 12px;
+}
+
+.priceHistogramBar {
+  flex: 1;
+  min-width: 0;
+  background: #d1d5db;
+  border-radius: 2px 2px 0 0;
+  transition: height 0.2s ease;
+}
+
+.budgetSlider {
+  margin: 8px 4px 16px;
+}
+
+.priceInputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.priceInputBox {
+  flex: 1;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.priceInputBox span {
+  display: block;
+  font-size: 0.68rem;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+}
+
+.priceInputBox strong {
+  display: block;
+  font-size: 0.9rem;
+  color: #111827;
+  font-weight: 600;
+}
+
+.priceInputDash {
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+.filterDropdownActions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+}
+
+.filterClearBtn {
+  border: none;
+  background: none;
+  color: #1a7a3c;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 8px;
+}
+
+.filterClearBtn:hover {
+  opacity: 0.8;
+}
+
+.filterApplyBtn {
+  border: none;
+  background: #1a7a3c;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.filterApplyBtn:hover {
+  background: #003838;
+}
+
+.sortOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sortOption {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #374151;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sortOption:hover {
+  border-color: #1a7a3c;
+  background: #f9fafb;
+}
+
+.sortOptionActive {
+  border-color: #1a7a3c;
+  background: #e8f5f1;
+  color: #1a7a3c;
+  font-weight: 600;
+}
+
+.filterDropdownBackdrop {
+  display: block;
+  position: fixed;
+  inset: 0;
+  border: none;
+  padding: 0;
+  margin: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 10050;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: none;
+  overscroll-behavior: none;
+  animation: filterBackdropIn 0.2s ease-out both;
+}
+
+.filterDropdownFixed {
+  position: fixed;
+  width: 320px;
+  z-index: 10040;
+}
+
+/* Portaled to document.body so iOS Safari doesn't clip fixed sheets inside overflow-x track */
+.filterDropdownSheet {
+  position: fixed !important;
+  top: auto !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  max-height: min(85vh, 85dvh);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  border-radius: 16px 16px 0 0;
+  padding: 20px 16px calc(24px + env(safe-area-inset-bottom, 0px));
+  z-index: 10060;
+  box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.18);
+  animation: filterSheetUp 0.28s cubic-bezier(0.32, 0.72, 0, 1) both;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.filterDropdownSheet .filterDropdownTitle {
+  font-size: 1rem;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Results Section */
+.resultsSection {
+  padding: 20px 0 40px;
+}
+
+.resultsSection :global(.hotel-results-head) .d-md-none {
+  width: 100%;
+}
+
+@media (max-width: 767.98px) {
+  .resultsSection :global(.hotel-results-head__actions) {
+    padding-bottom: 0.15rem;
+  }
+
+  .resultsSection :global(.hotel-results-head__tabs) {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 0.45rem;
+  }
+
+  .resultsSection :global(.hotel-results-head__tab) {
+    padding-bottom: 0.7rem;
+  }
+
+  .resultsSection :global(.hotel-results-head__tab.is-active::after) {
+    left: 8%;
+    right: 8%;
+    bottom: 0;
+    height: 3px;
+    background: #e0a100;
+  }
+}
+
+.activityFilterSidebar {
+  margin-bottom: 1rem;
+}
+
+.resultsHeaderActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.sortSelectWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.sortSelectLabel {
+  color: #6b7280;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.sortSelect {
+  min-height: 38px;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+  color: #111827;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.resultsHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.resultsCount {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.25;
+}
+
+.verifiedBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #059669;
+  font-size: 0.85rem;
+}
+
+/* Activity Cards */
+.activitiesGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.activityCard {
+  display: flex;
+  align-items: stretch;
+  background: #fff;
+  border: 1px solid #e8eaed;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  animation: activityCardFadeIn 0.45s ease both;
+}
+
+@keyframes activityCardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loadMoreSentinel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 2rem 1rem 0.5rem;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.loadMoreSpinner {
+  width: 28px;
+  height: 28px;
+  border: 2.5px solid #d1e5df;
+  border-top-color: #1a7a3c;
+  border-radius: 50%;
+  animation: loadMoreSpin 0.7s linear infinite;
+}
+
+@keyframes loadMoreSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.activityCard:hover {
+  border-color: #cfd8d3;
+  box-shadow: 0 8px 22px rgba(17, 24, 39, 0.08);
+}
+
+.cardImageLink {
+  display: flex;
+  flex: 0 0 248px;
+  width: 248px;
+  align-self: stretch;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cardImageWrap {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  min-height: 196px;
+  overflow: hidden;
+  background: #eef2f0;
+}
+
+.alBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  line-height: 1.2;
+  white-space: nowrap;
+  background: #1a7a3c;
+  color: #c9a227;
+  letter-spacing: 0.04em;
+}
+
+.cardImage {
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.activityCard:hover .cardImage {
+  transform: scale(1.03);
+}
+
+.cardTitleLink {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardCategory {
+  margin: 0 0 0.28rem;
+  color: #1a7a3c;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.cardActivityTitle {
+  margin: 0 0 0.5rem;
+  color: #111827;
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cardActivityMeta {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.92;
+}
+
+.wishlistBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s;
+  z-index: 2;
+}
+
+.wishlistBtn:hover {
+  transform: scale(1.08);
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: 1.05rem 1.15rem 1.05rem;
+}
+
+.locationRow {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #6b7280;
+  line-height: 1.45;
+  min-width: 0;
+}
+
+.locationIcon {
+  flex-shrink: 0;
+  color: #9ca3af;
+  font-size: 0.82rem;
+}
+
+.locationText {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cardDescription {
+  margin: 0 0 0.55rem;
+  font-size: 0.78rem;
+  color: #6b7280;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.featureTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.05rem;
+  margin-bottom: 0.75rem;
+}
+
+.featureMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  max-width: 100%;
+  color: #6b7280;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.featureMeta svg {
+  color: #9ca3af;
+  font-size: 0.92rem;
+  flex-shrink: 0;
+}
+
+.cardPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: auto;
+}
+
+.featureTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.34rem 0.7rem;
+  border-radius: 999px;
+  background: #e8f6ee;
+  color: #15803d;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.featureTag svg {
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.freeCancelTag {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.cardAside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex: 0 0 196px;
+  width: 196px;
+  padding: 1.05rem 1.1rem;
+  border-left: 1px solid #e5e7eb;
+}
+
+.priceBlock {
+  min-width: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.priceItems {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.7rem;
+  width: 100%;
+}
+
+.priceItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  width: 100%;
+}
+
+.cardPriceLabel {
+  display: block;
+  margin: 0 0 0.18rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #6b7280;
+  line-height: 1.2;
+}
+
+.cardPriceValue {
+  margin: 0;
+  font-size: 1.28rem;
+  font-weight: 800;
+  color: #1a7a3c;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.cardChildPrice {
+  color: #1a7a3c;
+}
+
+.cardOriginalPrice {
+  display: block;
+  font-size: 0.72rem;
+  color: #9ca3af;
+  text-decoration: line-through;
+  margin-top: 0.1rem;
+}
+
+.cardPriceNote {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.68rem;
+  color: #9ca3af;
+  font-weight: 500;
+  text-align: center;
+}
+
+.selectBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  min-width: 148px;
+  min-height: 42px;
+  padding: 0.62rem 1.05rem;
+  border: none;
+  border-radius: 12px;
+  background: #1a7a3c;
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.selectBtn svg {
+  font-size: 1rem;
+}
+
+.selectBtn:hover {
+  background: #156833;
+  color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .heroContent h1 {
+    font-size: 2rem;
+  }
+
+  .cardImageLink {
+    flex-basis: 210px;
+    width: 210px;
+  }
+
+  .cardAside {
+    flex-basis: 176px;
+    width: 176px;
+    padding: 1rem 0.85rem;
+  }
+
+  .cardPriceValue {
+    font-size: 1.12rem;
+  }
+
+  .selectBtn {
+    min-width: 136px;
+  }
+
+  .filterDropdown {
+    width: min(320px, calc(100vw - 48px));
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 60px 16px;
+  }
+
+  .heroContent h1 {
+    font-size: 1.75rem;
+  }
+
+  .heroContent p {
+    font-size: 0.9rem;
+  }
+
+  .searchContainer {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .searchInputWrapper {
+    width: 100%;
+  }
+
+  /* iOS Safari zooms inputs under 16px — keep viewport static on focus */
+  .searchInput {
+    font-size: 16px;
+  }
+
+  .searchDropdown {
+    max-height: 300px;
+  }
+
+  .datePickerButton {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .datePickerWrapper {
+    width: 100%;
+  }
+
+  .calendarPopup {
+    right: 50%;
+    transform: translateX(50%);
+    left: auto;
+    width: calc(100vw - 32px);
+    max-width: 374px; /* ~10% wider than previous 340px */
+  }
+
+  .filterSection {
+    padding: 12px 0;
+  }
+
+  .filterBar {
+    gap: 6px;
+    width: 100%;
+  }
+
+  .filterBarTrack {
+    width: 100%;
+    flex: 1;
+  }
+
+  .filterScrollBtn {
+    display: none;
+  }
+
+  .sortOptions {
+    gap: 8px;
+  }
+
+  .sortOption {
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    border-radius: 10px;
+  }
+
+  .activitiesGrid {
+    gap: 0.85rem;
+  }
+
+  .activityCard {
+    flex-direction: column;
+  }
+
+  .cardImageLink,
+  .cardAside {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .cardImageLink {
+    display: block;
+  }
+
+  .cardImageWrap {
+    height: 188px;
+    min-height: 188px;
+  }
+
+  .cardBody {
+    padding: 0.95rem 1rem 0.85rem;
+  }
+
+  .cardActivityTitle {
+    font-size: 1.02rem;
+  }
+
+  .cardAside {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    border-left: none;
+    border-top: 1px solid #e5e7eb;
+    padding: 0.9rem 1rem;
+  }
+
+  .priceItems {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .priceBlock {
+    text-align: center;
+  }
+
+  .resultsSection {
+    padding: 24px 2px;
+  }
+
+  .cardPriceValue {
+    font-size: 1.15rem;
+  }
+
+  .selectBtn {
+    min-width: 132px;
+    padding: 0.55rem 0.9rem;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .heroContent h1 {
+    font-size: 1.5rem;
+  }
+
+  .cardImageWrap {
+    height: 168px;
+    min-height: 168px;
+  }
+
+  .cardAside {
+    flex-wrap: nowrap;
+  }
+
+  .priceItems {
+    gap: 0.55rem;
+  }
+
+  .cardPriceValue {
+    font-size: 1.12rem;
+  }
+
+  .selectBtn {
+    width: 100%;
+  }
+
+  .filterPill {
+    padding: 8px 14px;
+    font-size: 0.82rem;
+  }
+}

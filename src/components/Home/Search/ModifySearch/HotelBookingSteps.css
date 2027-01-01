@@ -1,0 +1,163 @@
+.hotel-booking-steps-band {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    background-color: #eef3ee;
+    background-image:
+        radial-gradient(circle at 12px 12px, rgba(26, 122, 60, 0.05) 1.4px, transparent 1.6px);
+    background-size: 24px 24px;
+    border-bottom: 1px solid #e3ebe4;
+    padding: 1.45rem 0 1.5rem;
+}
+
+.hotel-booking-steps {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 0;
+    margin: 0.95rem 0 0;
+    padding: 0;
+    list-style: none;
+    pointer-events: none;
+    user-select: none;
+    cursor: default;
+}
+
+.hotel-booking-steps-band .hotel-booking-steps {
+    margin: 0;
+}
+
+.hotel-booking-steps__item {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    color: #9aa3ad;
+}
+
+.hotel-booking-steps__num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: #e6e8eb;
+    color: #8b939c;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.hotel-booking-steps__num svg {
+    width: 13px;
+    height: 13px;
+}
+
+.hotel-booking-steps__label {
+    margin-left: 9px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.hotel-booking-steps__line {
+    width: 40px;
+    height: 2px;
+    margin: 0 16px;
+    background: #d5dbe0;
+    flex-shrink: 0;
+    border-radius: 2px;
+}
+
+.hotel-booking-steps__item.is-done {
+    color: #1f7a3a;
+}
+
+.hotel-booking-steps__item.is-done .hotel-booking-steps__num {
+    background: #1f7a3a;
+    color: #fff;
+}
+
+.hotel-booking-steps__item.is-done .hotel-booking-steps__label {
+    font-weight: 600;
+}
+
+.hotel-booking-steps__line.is-done {
+    background: #1f7a3a;
+}
+
+.hotel-booking-steps__item.is-active {
+    color: #1a1a1a;
+}
+
+.hotel-booking-steps__item.is-active .hotel-booking-steps__num {
+    background: #e0a100;
+    color: #fff;
+}
+
+.hotel-booking-steps__item.is-active .hotel-booking-steps__label {
+    font-weight: 700;
+}
+
+@media (max-width: 1199.98px) {
+    .hotel-booking-steps__line {
+        width: 24px;
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hotel-booking-steps-band {
+        padding: 1.1rem 0 1.15rem;
+    }
+
+    .hotel-booking-steps {
+        margin-top: 0.75rem;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .hotel-booking-steps-band .hotel-booking-steps {
+        margin-top: 0;
+    }
+
+    .hotel-booking-steps::-webkit-scrollbar {
+        display: none;
+    }
+
+    .hotel-booking-steps__num {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+    }
+
+    .hotel-booking-steps__label {
+        margin-left: 7px;
+        font-size: 14px;
+    }
+
+    .hotel-booking-steps__item:not(.is-active) .hotel-booking-steps__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .hotel-booking-steps__item {
+        position: relative;
+    }
+
+    .hotel-booking-steps__line {
+        width: 18px;
+        margin: 0 10px;
+    }
+}

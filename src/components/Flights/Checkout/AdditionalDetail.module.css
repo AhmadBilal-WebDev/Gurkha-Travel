@@ -1,0 +1,2126 @@
+.wrapper {
+    width: 100%;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.cardFixed {
+    display: flex;
+    flex-direction: column;
+    max-height: 80em;
+}
+
+.header {
+    padding: 16px 20px 14px;
+    border-bottom: 1px solid #eee;
+    background: #fff;
+    flex-shrink: 0;
+}
+
+.sectionHeaderBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bagSaveTip {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: #eef8f4;
+    border: 1px solid #d1ebe0;
+}
+
+.bagSaveTipIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #10b981;
+    color: #fff;
+    font-size: 0.55rem;
+}
+
+.bagSaveTipText {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #059669;
+    line-height: 1.45;
+}
+
+.sectionIconWrap {
+    position: relative;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sectionIcon {
+    display: inline-flex;
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+.sectionIcon_baggage {
+    background: #e8f4f4;
+    color: #1a7a3c;
+    border: 1px solid #cfe3e3;
+}
+
+.sectionIcon_seat {
+    background: #fff6e8;
+    color: #1a7a3c;
+    border: 1px solid #f0e0c0;
+}
+
+.sectionIconBadge {
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #dfa00e;
+    color: #1a7a3c;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.45rem;
+    border: 1.5px solid #fff;
+}
+
+.sectionHeaderText {
+    min-width: 0;
+    flex: 1;
+}
+
+.sectionHeading {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a7a3c;
+    line-height: 1.3;
+}
+
+.sectionDescription {
+    margin: 3px 0 0;
+    font-size: 0.8rem;
+    color: #6b7280;
+    line-height: 1.4;
+}
+
+.title {
+    margin: 0 0 6px;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1a7a3c;
+    line-height: 1.3;
+}
+
+.subtitle {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+.steps {
+    display: flex;
+    gap: 10px;
+    padding: 16px 24px 0;
+    flex-wrap: wrap;
+}
+
+.stepTab {
+    flex: 1;
+    min-width: 140px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.stepTab:hover:not(:disabled) {
+    border-color: #1a7a3c66;
+}
+
+.stepTabActive {
+    border-color: #1a7a3c;
+    background: #1a7a3c0d;
+    box-shadow: 0 0 0 1px #1a7a3c33;
+}
+
+.stepTabDone {
+    border-color: #0f766e55;
+}
+
+.stepTab:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.stepIndex {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: #f3f4f6;
+    color: #4b5563;
+    flex-shrink: 0;
+}
+
+.stepTabActive .stepIndex {
+    background: #1a7a3c;
+    color: #fff;
+}
+
+.stepTabDone .stepIndex {
+    background: #0f766e;
+    color: #fff;
+}
+
+.stepLabel {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.stepName {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.stepHint {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.body {
+    padding: 20px 24px 24px;
+}
+
+.bodyFixed {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding-bottom: 0;
+}
+
+.loadingBox,
+.errorBox,
+.emptyBox {
+    padding: 28px 16px;
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.errorBox {
+    color: #b91c1c;
+    background: #fef2f2;
+    border-radius: 10px;
+}
+
+.segmentBar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.segmentChip {
+    border: 1px solid #e5e7eb;
+    background: #fff;
+    color: #374151;
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.segmentChipActive {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+    color: #fff;
+}
+
+.pickerBar {
+    display: flex;
+    align-items: stretch;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    margin-bottom: 16px;
+    position: relative;
+    z-index: 2;
+}
+
+.pickerHalf {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    position: relative;
+}
+
+.pickerDivider {
+    width: 1px;
+    background: #e5e7eb;
+    flex-shrink: 0;
+}
+
+.pickerTrigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-align: left;
+}
+
+.pickerTrigger:hover {
+    background: #f8fafc;
+}
+
+.pickerMain {
+    flex: 1;
+    min-width: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1f2937;
+    line-height: 1.3;
+}
+
+.pickerTextStack {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+}
+
+.pickerSub {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #6b7280;
+}
+
+.pickerMeta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #9ca3af;
+    flex-shrink: 0;
+}
+
+.pickerChevron {
+    font-size: 1rem;
+    color: #6b7280;
+}
+
+.pickerMenu {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    z-index: 5;
+}
+
+.pickerMenuItem {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    border: none;
+    border-bottom: 1px solid #f3f4f6;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+}
+
+.pickerMenuItem:last-child {
+    border-bottom: none;
+}
+
+.pickerMenuItem:hover {
+    background: #f8fafc;
+}
+
+.pickerMenuItemActive {
+    background: #1a7a3c0d;
+}
+
+.pickerMenuItemActive .pickerMain,
+.pickerMenuItemActive span:first-child {
+    color: #1a7a3c;
+}
+
+.pickerMenuCount {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #9ca3af;
+    flex-shrink: 0;
+}
+
+.routeLine {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+    color: #374151;
+    font-weight: 600;
+}
+
+.routeDash {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, #1a7a3c33, #dfa00e88, #1a7a3c33);
+}
+
+.bagGrid {
+    display: none;
+}
+
+.bagOptionList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    border: none;
+    border-radius: 0;
+    overflow: visible;
+    background: transparent;
+}
+
+.bagOptionRow {
+    display: grid;
+    grid-template-columns: 18px minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 10px;
+    row-gap: 4px;
+    width: 100%;
+    margin: 0;
+    padding: 12px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    min-height: 84px;
+}
+
+.bagOptionRow:last-child {
+    border-bottom: 1.5px solid #e5e7eb;
+}
+
+.bagOptionRow:hover {
+    background: #f8fafc;
+    border-color: #1a7a3c66;
+}
+
+.bagOptionRowSelected {
+    background: #ecf7f5;
+    border-color: #1a7a3c;
+    box-shadow: 0 0 0 1px #1a7a3c33;
+}
+
+.bagOptionRowSelected:hover {
+    background: #e5f3ef;
+}
+
+.bagOptionRadio {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid #cbd5e1;
+    background: #fff;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    grid-row: 1 / span 2;
+    grid-column: 1;
+    align-self: center;
+}
+
+.bagOptionRadioOn {
+    border-color: #1a7a3c;
+    background: radial-gradient(circle, #1a7a3c 0 42%, #fff 46%);
+}
+
+.bagOptionMain {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    grid-row: 1 / span 2;
+    grid-column: 2;
+}
+
+.bagOptionTitleRow {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.bagOptionTitle {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.25;
+}
+
+.bagOptionTag {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.bagOptionTagCabin {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.bagOptionTagChecked {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+.bagOptionSub {
+    font-size: 0.72rem;
+    color: #64748b;
+    line-height: 1.35;
+}
+
+.bagOptionPrice {
+    grid-row: 1 / span 2;
+    grid-column: 3;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #1a7a3c;
+    white-space: nowrap;
+    text-align: right;
+    align-self: center;
+    padding-left: 0;
+}
+
+.bagOptionPriceFree {
+    color: #047857;
+}
+
+@media (max-width: 575px) {
+    .bagOptionList {
+        grid-template-columns: 1fr;
+    }
+}
+
+.bagStep {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.bagLegTabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.bagLegTab {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px 14px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    text-align: left;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bagLegTab:hover {
+    border-color: #1a7a3c88;
+}
+
+.bagLegTabActive {
+    border-color: #1a7a3c;
+    background: #ecf7f5;
+    box-shadow: 0 0 0 1px #1a7a3c33;
+}
+
+.bagLegTabTop {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.bagLegLabel {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #1a7a3c;
+}
+
+.bagLegCount {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #047857;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 999px;
+    padding: 2px 8px;
+    white-space: nowrap;
+}
+
+.bagLegRoute {
+    font-size: 0.78rem;
+    color: #6b7280;
+    line-height: 1.35;
+}
+
+.bagLegHint {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.bagPassengerList {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.bagPassengerBlock {
+    padding: 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #fafbfc;
+    overflow: hidden;
+}
+
+.bagPassengerBlockOpen {
+    background: #fff;
+    border-color: #c5ddd8;
+    box-shadow: 0 2px 12px rgba(0, 76, 76, 0.06);
+}
+
+.bagPassengerHeader {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 14px 16px;
+    border: none;
+    background: transparent;
+    text-align: left;
+}
+
+.bagPassengerHeaderText {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.bagPassengerName {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.bagPassengerMeta {
+    margin: 0;
+    font-size: 0.78rem;
+    color: #6b7280;
+}
+
+.bagPassengerHeaderRight {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.bagSelectedPill {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #1a7a3c;
+    background: #ecf7f5;
+    border: 1px solid #b7d4ce;
+    border-radius: 999px;
+    padding: 3px 9px;
+    white-space: nowrap;
+}
+
+.bagNonePill {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #64748b;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    padding: 3px 9px;
+    white-space: nowrap;
+}
+
+.bagPassengerBody {
+    padding: 0 16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.includedBox {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #f0fdf4 0%, #f8fffb 100%);
+    border: 1px solid #bbf7d0;
+}
+
+.includedHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.includedHeaderLeft {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.includedTitle {
+    margin: 0;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #065f46;
+}
+
+.includedEmpty {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #4b5563;
+    line-height: 1.45;
+}
+
+.includedItems {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+}
+
+.includedItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #fff;
+    border: 1px solid #d1fae5;
+    border-radius: 10px;
+}
+
+.includedIcon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.includedIconCabin {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.includedIconChecked {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.includedIconMuted {
+    background: #f1f5f9;
+    color: #94a3b8;
+}
+
+.includedLabel {
+    margin: 0 0 2px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #6b7280;
+}
+
+.includedValue {
+    margin: 0;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #111827;
+    line-height: 1.35;
+}
+
+.bagExtraHeader {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.bagExtraActions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.bagAddMoreBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: auto;
+    margin: 0;
+    padding: 6px 10px;
+    border: 1.5px solid #1a7a3c55;
+    border-radius: 999px;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.15s ease, border-color 0.15s ease;
+    flex-shrink: 0;
+}
+
+.bagAddMoreBtn:hover {
+    background: #ecf7f5;
+    border-color: #1a7a3c;
+}
+
+.bagAddMoreIcon {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #1a7a3c;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.bagAddMoreText {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    min-width: 0;
+}
+
+.bagAddMoreText strong {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #1a7a3c;
+}
+
+.bagAddMoreText span {
+    display: none;
+}
+
+.bagHideBtn {
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.bagHideBtn:hover {
+    border-color: #1a7a3c66;
+    color: #1a7a3c;
+}
+
+.bagExtraTitle {
+    margin: 0 0 2px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.bagExtraHint {
+    margin: 0;
+    font-size: 0.76rem;
+    color: #6b7280;
+    line-height: 1.4;
+}
+
+.bagFilterTabs {
+    display: inline-flex;
+    gap: 4px;
+    padding: 3px;
+    background: #f1f5f9;
+    border-radius: 999px;
+}
+
+.bagFilterTab {
+    border: none;
+    background: transparent;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.bagFilterTabActive {
+    background: #fff;
+    color: #1a7a3c;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.bagCard {
+    position: relative;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px 12px 12px;
+    background: #fff;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    min-height: 148px;
+    display: flex;
+    flex-direction: column;
+}
+
+.bagCard:hover {
+    border-color: #1a7a3c88;
+    transform: translateY(-1px);
+}
+
+.bagCardSelected {
+    border-color: #1a7a3c;
+    background: linear-gradient(180deg, #ecf7f5 0%, #fff 72%);
+    box-shadow: 0 0 0 1px #1a7a3c44;
+}
+
+.bagCardNone {
+    border-style: dashed;
+    background: #fafbfc;
+}
+
+.bagType {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 3px 8px;
+    border-radius: 999px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    background: #f3f4f6;
+    color: #4b5563;
+    margin-bottom: 10px;
+}
+
+.bagTypeCabin {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.bagTypeChecked {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+.bagWeight {
+    margin: 0 0 4px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.2;
+}
+
+.bagDesc {
+    margin: 0 0 12px;
+    font-size: 0.76rem;
+    color: #6b7280;
+    line-height: 1.4;
+    flex: 1;
+}
+
+.bagPrice {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1a7a3c;
+}
+
+.bagRadio {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid #cbd5e1;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.bagRadioSelected,
+.bagCardSelected .bagRadio {
+    border-color: #1a7a3c;
+    background: radial-gradient(circle, #1a7a3c 0 45%, #fff 48%);
+}
+
+.seatLayout {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+    min-height: 0;
+}
+
+.seatStickyTop {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #fff;
+    z-index: 2;
+}
+
+.seatScrollArea {
+    flex: 1;
+    min-height: 180px;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 4px;
+}
+
+.seatStickyBottom {
+    flex-shrink: 0;
+    background: #fff;
+    padding-top: 4px;
+    z-index: 2;
+}
+
+.seatLegend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    padding: 12px 14px;
+    background: #f9fafb;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+
+.legendItem {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.78rem;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+.legendSwatch {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+    border: 1px solid #d1d5db;
+}
+
+.legendAvailable {
+    background: #fff;
+}
+
+.legendSelected {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+}
+
+.legendUnavailable {
+    background: #e5e7eb;
+    border-color: #d1d5db;
+    color: #9ca3af;
+    font-size: 0.7rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.legendExit {
+    background: #fff7ed;
+    border-color: #fdba74;
+}
+
+.seatMapShell {
+    overflow-x: auto;
+    padding: 8px 4px 12px;
+    width: 100%;
+}
+
+.seatMap {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    min-width: max-content;
+    align-items: center;
+}
+
+.colHeaders {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 4px;
+    align-items: center;
+}
+
+.colHeader {
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #9ca3af;
+}
+
+.seatRow {
+    display: grid;
+    gap: 8px;
+    align-items: center;
+}
+
+.seatRowExit {
+    position: relative;
+}
+
+.exitMark {
+    width: 22px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exitBadge {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 58px;
+    width: 18px;
+    padding: 4px 0;
+    border: 1px solid #8b4545;
+    border-radius: 2px;
+    background: #fff;
+    color: #8b4545;
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    line-height: 1;
+}
+
+.rowLabel {
+    width: 36px;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #9ca3af;
+}
+
+.aisle {
+    width: 28px;
+}
+
+.seatBtn {
+    width: 72px;
+    height: 64px;
+    border-radius: 10px 10px 5px 5px;
+    border: 1.5px solid #cbd5e1;
+    background: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #334155;
+    padding: 0 3px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+}
+
+.seatCell {
+    position: relative;
+    width: 72px;
+    height: 64px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.seatTooltip {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 8px);
+    transform: translateX(-50%);
+    z-index: 20;
+    min-width: 170px;
+    padding: 10px 12px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.seatTooltipTitle {
+    margin: 0 0 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.seatTooltipRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 0.8rem;
+    color: #4b5563;
+}
+
+.seatTooltipRow span:last-child {
+    font-weight: 700;
+    color: #111827;
+}
+
+.seatPassengerTag {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #1a7a3c;
+}
+
+.seatBtn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    border-color: #1a7a3c;
+}
+
+.seatPrice {
+    font-size: 0.68rem;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    text-align: center;
+    padding: 0 2px;
+    word-break: break-word;
+}
+
+.seatCross {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #9ca3af;
+}
+
+.seatBtnSelected {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+    color: #fff;
+    box-shadow: none;
+}
+
+.seatBtnSelected .seatPrice,
+.seatBtnSelected .seatPassengerTag {
+    color: #fff;
+}
+
+.seatBtnUnavailable {
+    background: #e5e7eb;
+    border-color: #d1d5db;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.seatBtnExit:not(.seatBtnUnavailable):not(.seatBtnSelected) {
+    background: #fff3e8;
+    border-color: #e53935;
+    color: #7f1d1d;
+}
+
+.seatEmpty {
+    width: 72px;
+    height: 64px;
+}
+
+.selectionSummary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 14px;
+    border: 1px dashed #1a7a3c55;
+    border-radius: 10px;
+    background: #1a7a3c08;
+}
+
+.summaryText {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #374151;
+}
+
+.summaryText strong {
+    color: #1a7a3c;
+}
+
+.summaryPrice {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 800;
+    color: #1a7a3c;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid #eee;
+}
+
+.footerFixed {
+    flex-shrink: 0;
+    margin-top: 12px;
+    padding-bottom: 20px;
+    background: #fff;
+}
+
+.btn {
+    min-height: 44px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btnGhost {
+    background: #fff;
+    border-color: #d1d5db;
+    color: #374151;
+}
+
+.btnGhost:hover:not(:disabled) {
+    background: #f9fafb;
+}
+
+.btnPrimary {
+    background: #1a7a3c;
+    color: #fff;
+    margin-left: auto;
+}
+
+.btnPrimaryFull {
+    width: 100%;
+}
+
+.btnPrimary:hover:not(:disabled) {
+    background: #003838;
+}
+
+.btnGold {
+    background: linear-gradient(120deg, #1a7a3c, #0a6363 55%, #dfa00e);
+    color: #fff;
+    margin-left: auto;
+}
+
+@media (max-width: 575px) {
+    .header,
+    .body {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .steps {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .pickerBar {
+        flex-direction: column;
+    }
+
+    .pickerHalf {
+        width: 100%;
+        margin: 0;
+        align-self: stretch;
+    }
+
+    .pickerTrigger {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .pickerDivider {
+        width: 100%;
+        height: 1px;
+    }
+
+    .seatBtn,
+    .seatEmpty {
+        width: 58px;
+        height: 52px;
+    }
+
+    .seatPrice {
+        font-size: 0.58rem;
+    }
+
+    .seatCross {
+        font-size: 1.15rem;
+    }
+
+    .aisle {
+        width: 16px;
+    }
+}
+
+.cardBag {
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    overflow: visible;
+}
+
+.headerBag {
+    padding: 0 0 8px;
+    border-bottom: none;
+    background: transparent;
+}
+
+.bodyBag {
+    padding: 8px 0 0;
+}
+
+.bagPageHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.bagPageTitle {
+    margin: 0;
+    color: #111827;
+    font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+}
+
+.bagPageSubtitle {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.bagPassengerStack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.bagIncludedCard,
+.bagChoiceCard {
+    background: #fff;
+    border: 1px solid #e6e8eb;
+    border-radius: 18px;
+    padding: 20px 22px;
+}
+
+.bagIncludedHead {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.bagIncludedIcon {
+    color: #1a7a3c;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.bagIncludedTitle {
+    margin: 0;
+    color: #111827;
+    font-size: 1.02rem;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.bagIncludedList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bagIncludedItem,
+.bagIncludedItemMuted {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #374151;
+    font-size: 0.92rem;
+    line-height: 1.4;
+}
+
+.bagIncludedItem svg {
+    color: #1a7a3c;
+    margin-top: 3px;
+    flex-shrink: 0;
+    font-size: 0.78rem;
+}
+
+.bagIncludedItemMuted {
+    color: #6b7280;
+    padding-left: 22px;
+}
+
+.bagIncludedEmpty {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+.bagChoiceHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.bagChoiceTitleWrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.bagChoiceUserIcon {
+    color: #1a7a3c;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.bagChoiceTitle {
+    margin: 0;
+    color: #111827;
+    font-size: 1.02rem;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.bagRoutePill {
+    flex-shrink: 0;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #e8f7ee;
+    color: #1a7a3c;
+    font-size: 0.78rem;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.bagChoiceGrid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.bagChoice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 118px;
+    padding: 14px 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #fff;
+    color: #111827;
+    cursor: pointer;
+    text-align: center;
+    transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.bagChoice:hover {
+    border-color: #1a7a3c;
+}
+
+.bagChoiceSelected,
+.bagChoiceSelected:hover {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+    color: #fff;
+}
+
+.bagChoiceIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a7a3c;
+    font-size: 1.15rem;
+    line-height: 1;
+}
+
+.bagChoiceSelected .bagChoiceIcon,
+.bagChoiceSelected .bagChoiceName,
+.bagChoiceSelected .bagChoicePrice,
+.bagChoiceSelected .bagChoiceMeta {
+    color: #fff;
+}
+
+.bagChoiceName {
+    font-size: 0.95rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.bagChoiceMeta {
+    color: #6b7280;
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.bagChoicePrice {
+    color: #6b7280;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.cardBag .bagLegTabActive {
+    border-color: #1a7a3c;
+    background: #e8f7ee;
+    box-shadow: none;
+}
+
+.cardBag .bagLegLabel {
+    color: #1a7a3c;
+}
+
+.cardBag .bagFilterTabs {
+    margin-bottom: 14px;
+}
+
+.footerBag {
+    margin-top: 18px;
+    padding-top: 0;
+    border-top: none;
+    align-items: center;
+}
+
+.btnBagBack {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 10px 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    color: #1a7a3c;
+    font-weight: 700;
+}
+
+.btnBagBack:hover:not(:disabled) {
+    background: #f8faf8;
+    border-color: #1a7a3c;
+}
+
+.btnBagContinue {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 52px;
+    min-width: 210px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 12px;
+    background: #e8a317;
+    color: #111827;
+    font-size: 1rem;
+    font-weight: 750;
+    margin-left: auto;
+}
+
+.btnBagContinue:hover:not(:disabled) {
+    background: #d49410;
+}
+
+.cardBag .selectionSummary {
+    margin-top: 16px;
+    border-color: #d7eadc;
+    background: #f4fbf6;
+}
+
+@media (max-width: 991px) {
+    .bagChoiceGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .bagIncludedCard,
+    .bagChoiceCard {
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    .bagChoiceHeader {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bagChoiceGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .bagChoice {
+        min-height: 108px;
+        padding: 12px 8px;
+    }
+
+    .footerBag {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .btnBagBack,
+    .btnBagContinue {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .bagRoutePill {
+        white-space: normal;
+    }
+}
+
+@media (max-width: 400px) {
+    .bagChoiceGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bagChoiceName {
+        font-size: 0.88rem;
+    }
+}
+
+.seatLayout {
+    gap: 0;
+}
+
+.seatStickyBottom {
+    margin-top: 14px;
+}
+
+.seatStickyTop {
+    background: transparent;
+    gap: 0;
+}
+
+.seatFlightBar {
+    background: #f4faf6;
+    border: 1px solid #e3ece6;
+    border-bottom: none;
+    border-radius: 18px 18px 0 0;
+    padding: 16px 18px 12px;
+    position: relative;
+    z-index: 3;
+}
+
+.seatFlightTop {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.seatFlightInfo {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+}
+
+.seatFlightIcon {
+    color: #d4a017;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.seatFlightTitle {
+    margin: 0;
+    color: #111827;
+    font-size: 0.95rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.seatFlightStatus {
+    margin: 2px 0 0;
+    color: #9ca3af;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.seatSkipBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    color: #1a7a3c;
+    font-size: 0.82rem;
+    font-weight: 650;
+    cursor: pointer;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.seatSkipBtn:hover {
+    text-decoration: underline;
+}
+
+.seatSwitchRow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.seatSwitchBtn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #dce8e0;
+    border-radius: 10px;
+    background: #fff;
+    color: #1f2933;
+    font-size: 0.82rem;
+    font-weight: 650;
+    cursor: pointer;
+    text-align: left;
+}
+
+.seatLegend {
+    margin: 0;
+    padding: 0 18px 14px;
+    background: #f4faf6;
+    border: 1px solid #e3ece6;
+    border-top: none;
+    border-radius: 0;
+    gap: 10px 16px;
+}
+
+.legendAvailable {
+    background: #fff;
+    border: 1.5px solid #1a7a3c;
+    border-radius: 6px;
+}
+
+.legendExit {
+    background: #fff;
+    border: 1.5px solid #e0a100;
+    border-radius: 6px;
+}
+
+.legendUnavailable {
+    background: #e5e7eb;
+    border-color: #e5e7eb;
+    border-radius: 6px;
+}
+
+.legendSelected {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+    border-radius: 6px;
+}
+
+.seatScrollArea {
+    overflow: visible;
+    min-height: 0;
+    padding: 8px 12px 18px;
+    background: #fff;
+    border: 1px solid #e6e8eb;
+    border-top: none;
+    border-radius: 0 0 18px 18px;
+}
+
+.seatMapShell {
+    overflow-x: auto;
+    padding: 8px 4px 4px;
+}
+
+.cabinShell {
+    width: max-content;
+    min-width: min(100%, 420px);
+    margin: 0 auto;
+    padding: 28px 18px 22px;
+    border: 1.5px solid #d7e3db;
+    border-radius: 48% 48% 22px 22px / 90px 90px 22px 22px;
+    background: #fff;
+}
+
+.cabinFront {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 12px;
+    color: #9ca3af;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.cabinFrontMark {
+    color: #d4a017;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.seatMap {
+    gap: 7px;
+}
+
+.colHeaders,
+.seatRow {
+    gap: 7px;
+}
+
+.colHeader,
+.rowLabel {
+    color: #9ca3af;
+    font-size: 0.72rem;
+}
+
+.exitMark {
+    width: 34px;
+    height: 42px;
+}
+
+.exitBadge {
+    writing-mode: horizontal-tb;
+    transform: none;
+    height: auto;
+    width: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #d4a017;
+    font-size: 0.58rem;
+    letter-spacing: 0.04em;
+}
+
+.aisle {
+    width: 28px;
+}
+
+.seatBtn,
+.seatCell,
+.seatEmpty {
+    width: 42px;
+    height: 42px;
+}
+
+.seatBtn {
+    border-radius: 10px;
+    border: 1.5px solid #1a7a3c;
+    background: #fff;
+    color: #1a7a3c;
+}
+
+.seatBtn:hover:not(:disabled) {
+    border-color: #146332;
+    background: #f4fbf6;
+}
+
+.seatLetter {
+    font-size: 0.82rem;
+    font-weight: 750;
+    line-height: 1;
+}
+
+.seatBtnExit:not(.seatBtnUnavailable):not(.seatBtnSelected) {
+    background: #fff;
+    border-color: #e0a100;
+    color: #c4920a;
+}
+
+.seatBtnSelected {
+    background: #1a7a3c;
+    border-color: #1a7a3c;
+    color: #fff;
+}
+
+.seatBtnSelected .seatLetter,
+.seatBtnSelected .seatPassengerTag {
+    color: #fff;
+}
+
+.seatBtnUnavailable {
+    background: #e5e7eb;
+    border-color: #e5e7eb;
+    cursor: not-allowed;
+}
+
+.seatPassengerTag {
+    color: #fff;
+    font-size: 0.72rem;
+}
+
+.seatStickyBottom {
+    background: transparent;
+}
+
+@media (max-width: 767px) {
+    .seatFlightTop {
+        flex-direction: column;
+    }
+
+    .seatSkipBtn {
+        white-space: normal;
+        text-align: left;
+    }
+
+    .seatSwitchRow {
+        grid-template-columns: 1fr;
+    }
+
+    .seatLegend {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .cabinShell {
+        min-width: 0;
+        padding: 22px 10px 16px;
+        border-radius: 36% 36% 18px 18px / 64px 64px 18px 18px;
+    }
+}
+
+@media (max-width: 575px) {
+    .seatBtn,
+    .seatCell,
+    .seatEmpty {
+        width: 42px;
+        height: 42px;
+    }
+}

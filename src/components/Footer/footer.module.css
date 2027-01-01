@@ -1,0 +1,336 @@
+.footerWrapper {
+    position: relative;
+    padding: 48px 0 28px;
+    background-image: url("/images/footerbg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+.footerWrapper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #063232;
+    opacity: 0.92;
+}
+
+.footerContent {
+    position: relative;
+    z-index: 1;
+}
+
+.topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footerLogo {
+    display: block;
+    flex: 0 0 auto;
+    line-height: 0;
+}
+
+.footerLogo img {
+    width: 258px;
+    height: auto;
+}
+
+.connect {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.connectLabel {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.socialIcons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.socialIcons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: 1.5px solid #f7c948;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 14px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.socialIcons a:hover {
+    background-color: #f7c948;
+    color: #063232;
+}
+
+.contactButton {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: #f7c948;
+    color: #1a1a1a;
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.contactButton:hover {
+    background: #ffd866;
+    color: #1a1a1a;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1.25fr 1.15fr 0.75fr 1.15fr;
+    gap: 36px;
+    padding: 32px 0 8px;
+}
+
+.heading {
+    position: relative;
+    margin: 0 0 16px;
+    padding-bottom: 10px;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fff;
+}
+
+.heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 36px;
+    height: 2px;
+    background: #f7c948;
+    border-radius: 2px;
+}
+
+.text {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 14.5px;
+    line-height: 1.7;
+}
+
+.reviewBadges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.trustpilot,
+.googleReview {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 0;
+    padding: 12px 16px 11px;
+    border-radius: 12px;
+    background: #fff;
+    color: #191919;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+}
+
+.trustpilot:hover,
+.googleReview:hover {
+    color: #191919;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
+}
+
+.trustpilotMark,
+.googleReviewMark {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+}
+
+.trustpilotMark svg {
+    width: 22px;
+    height: 22px;
+    fill: #00b67a;
+}
+
+.googleReviewMark svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+.trustpilotHint {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #00b67a;
+}
+
+.quickLinks {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quickLinks a {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 14.5px;
+    line-height: 1.4;
+    transition: color 0.2s ease;
+}
+
+.quickLinks a:hover {
+    color: #f7c948;
+}
+
+.contactList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contactList li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.iconCircle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(247, 201, 72, 0.14);
+    color: #f7c948;
+    font-size: 13px;
+}
+
+.contactList div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.contactLabel {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #f7c948;
+}
+
+.contactList a {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 14.5px;
+    line-height: 1.45;
+    word-break: break-word;
+}
+
+.contactList a:hover {
+    color: #fff;
+}
+
+.bottomBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 13.5px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.bottomBar p {
+    margin: 0;
+}
+
+.bottomLinks {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.bottomLinks a {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.bottomLinks a:hover {
+    color: #f7c948;
+}
+
+@media (max-width: 1199px) {
+    .columns {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 40px;
+    }
+}
+
+@media (max-width: 991px) {
+    .topBar {
+        flex-direction: column;
+        text-align: center;
+        gap: 22px;
+    }
+
+    .contactButton {
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    .footerWrapper {
+        padding: 36px 0 22px;
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .bottomBar {
+        flex-direction: column;
+        text-align: center;
+    }
+}

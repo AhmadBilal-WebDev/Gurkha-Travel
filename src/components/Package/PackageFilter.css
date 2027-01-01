@@ -1,0 +1,43 @@
+.package-filter-ui .package-date-filter,
+.package-filter-sheet .package-date-filter {
+    width: 100%;
+}
+
+.package-filter-ui .package-date-filter .mantine-DatePicker-levelsGroup,
+.package-filter-sheet .package-date-filter .mantine-DatePicker-levelsGroup {
+    width: 100%;
+    justify-content: center;
+}
+
+.package-filter-ui .package-date-filter .mantine-DatePicker-month,
+.package-filter-sheet .package-date-filter .mantine-DatePicker-month,
+.package-filter-ui .package-date-filter table,
+.package-filter-sheet .package-date-filter table {
+    width: 100%;
+}
+
+.package-filter-ui .mantine-Select-input,
+.package-filter-sheet .mantine-Select-input,
+.package-filter-ui .hotel-filter-sidebar .mantine-Input-input,
+.package-filter-sheet .hotel-filter .mantine-Input-input {
+    padding-left: 0.9rem !important;
+}
+
+.package-filter-sheet .hotel-filter-sidebar__section {
+    padding: 0 0 1.2rem;
+}
+
+.package-filter-sheet .hotel-filter-sidebar__section:last-child {
+    padding-bottom: 0;
+}
+
+.package-filter-ui .hotel-filter-sidebar .mantine-DatePicker-day[data-selected],
+.package-filter-sheet .mantine-DatePicker-day[data-selected] {
+    background-color: #1a7a3c;
+}
+
+@media (max-width: 767.98px) {
+    .package-filter-ui {
+        margin-bottom: 0.15rem;
+    }
+}

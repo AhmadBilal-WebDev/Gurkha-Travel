@@ -1,0 +1,909 @@
+.roomsSection {
+  margin-top: 0.35rem;
+  align-items: flex-start;
+}
+
+.summaryCol {
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .summaryCol {
+    position: sticky;
+    top: calc(var(--hotel-tabs-height, 48px) + 12px);
+  }
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+
+.roomsAnchor {
+  scroll-margin-top: calc(var(--hotel-tabs-height, 48px) + 12px);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 750;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+}
+
+.sectionTitleIcon {
+  flex-shrink: 0;
+  color: #e0a100;
+  font-size: 1.45rem;
+}
+
+.sectionMeta {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: #5f7272;
+}
+
+.roomCount {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #eef6f6;
+  color: #1a7a3c;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.filterBar {
+  margin-bottom: 1.15rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filterPill {
+  appearance: none;
+  border: 1px solid #d5e3e3;
+  background: #fff;
+  color: #234040;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.82rem;
+  font-weight: 650;
+  line-height: 1.2;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.filterPill:hover {
+  border-color: #1a7a3c;
+  color: #1a7a3c;
+}
+
+.filterPillActive,
+.filterPillActiveGreen {
+  background: #1f7a3a;
+  border-color: #1f7a3a;
+  color: #fff;
+}
+
+.filterPillActive:hover,
+.filterPillActiveGreen:hover {
+  background: #176330;
+  border-color: #176330;
+  color: #fff;
+}
+
+.filterStatus {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.filterStatusText {
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: #5f7272;
+}
+
+.clearAllBtn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: #1a7a3c;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.emptyState {
+  padding: 22px 18px;
+  border: 1px dashed #c9dada;
+  border-radius: 16px;
+  background: #f8fbfb;
+  color: #3d5555;
+  text-align: center;
+}
+
+.roomCard {
+  margin-bottom: 18px;
+  overflow: hidden;
+  border: 1px solid #d7e6db;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: none;
+}
+
+.roomLayout {
+  display: flex;
+  flex-direction: column;
+}
+
+.roomAside {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  padding: 16px 16px 8px;
+  background: #fff;
+  border-right: 0;
+}
+
+.roomHead {
+  min-width: 0;
+  padding-top: 4px;
+}
+
+.roomName {
+  margin: 0 0 8px;
+  font-size: 1.12rem;
+  font-weight: 750;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+.roomMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-bottom: 10px;
+  color: #6b7280;
+  font-size: 0.86rem;
+}
+
+.roomMeta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.roomMetaOptions {
+  color: #1f7a3a;
+  font-weight: 700;
+}
+
+.roomImageWrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 0;
+}
+
+.roomImage {
+  display: block;
+  width: 100%;
+  height: 96px;
+  object-fit: cover;
+}
+
+.guestBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(0, 76, 76, 0.9);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.amenitiesBtn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: #1a7a3c;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.amenityList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 0;
+}
+
+.amenityItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #314848;
+}
+
+.amenityIcon {
+  margin-top: 3px;
+  color: #0f8a62;
+  flex-shrink: 0;
+}
+
+.ratesPane {
+  padding: 8px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ratesList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ratesSwiperWrap {
+  position: relative;
+}
+
+.ratesSwiper {
+  overflow: hidden;
+}
+
+.ratesSwiperSlide {
+  height: auto;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.ratesSwiperSlide .rateRow {
+  height: 100%;
+}
+
+.rateRow {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #fff;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.rateRow:hover {
+  border-color: #b7d7c2;
+}
+
+.rateRowSelected {
+  border-color: #c5ddcc;
+  background: #f3faf5;
+  box-shadow: none;
+}
+
+.rateRowInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas:
+    "title price action"
+    "guests price action"
+    "pernight price action"
+    "cancel price action"
+    "onrequest price action";
+  gap: 4px 18px;
+  align-items: center;
+}
+
+.rateDetailsTitle {
+  grid-area: title;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.rateTitleRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.rateBoardIcon {
+  display: inline-flex;
+  color: #1f7a3a;
+  font-size: 1.05rem;
+}
+
+.rateBoardTitle {
+  margin: 0;
+  min-width: 0;
+  font-size: 0.98rem;
+  font-weight: 750;
+  color: #1a1a1a;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+}
+
+.rateDetailsGuests {
+  grid-area: guests;
+}
+
+.guestsText {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #5f7272;
+}
+
+.ratePerNight {
+  grid-area: pernight;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  color: #1a7a3c;
+  font-size: 0.95rem;
+  font-weight: 750;
+}
+
+.ratePerNightUnit {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #6b7c7c;
+}
+
+.rateDetailsCancel {
+  grid-area: cancel;
+}
+
+.cancelText {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+}
+
+.cancelFree {
+  color: #0f8a62;
+  font-weight: 700;
+}
+
+.cancelFee {
+  color: #6b7280;
+}
+
+.cancelDanger {
+  color: #c0392b;
+  font-weight: 650;
+}
+
+.infoBtn {
+  display: inline-flex;
+  color: #7a8b8b;
+  cursor: pointer;
+}
+
+.rateDetailsOnrequest {
+  grid-area: onrequest;
+}
+
+.onRequestBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #fdecec;
+  color: #b42318;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.rateRowPrice {
+  grid-area: price;
+  text-align: right;
+  align-self: center;
+}
+
+.nightsLabel {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 0.75rem;
+  color: #6b7c7c;
+}
+
+.priceMobile {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #123333;
+  line-height: 1.15;
+}
+
+.priceStrike {
+  display: block;
+  margin-top: 2px;
+  color: #9aa6a6;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: line-through;
+}
+
+.vatText {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  color: #6b7c7c;
+}
+
+.rateRowAction {
+  grid-area: action;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  align-self: center;
+}
+
+.selectedActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.qtySelect {
+  width: 72px;
+  height: 38px;
+  border: 1px solid #cfe0e0;
+  border-radius: 10px;
+  background: #fff;
+  color: #163333;
+  font-weight: 700;
+}
+
+.reserveBtn,
+.removeBtn,
+.selectedBtn {
+  min-width: 112px;
+  height: 42px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 750;
+}
+
+.reserveBtn,
+.selectedBtn {
+  border: 0;
+  background: #1f7a3a;
+  color: #fff;
+}
+
+.selectedBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.reserveBtn:hover:not(:disabled),
+.selectedBtn:hover {
+  background: #176330;
+}
+
+.reserveBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.removeBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #f0c7c7;
+  background: #fff;
+  color: #b42318;
+}
+
+.allotmentText {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 6px;
+  color: #c0392b;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.discountBadge {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #0f8a62;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.breakfastBadge {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #fff4e6;
+  color: #c56a12;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.viewMoreBtn {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid #d5e3e3;
+  border-radius: 12px;
+  background: #fff;
+  color: #1a7a3c;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.viewMoreBtn:hover {
+  background: #f4fafa;
+}
+
+.loadMoreWrap {
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.loadMoreMeta {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #6b7c7c;
+}
+
+.modalOverlay {
+  display: block;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1050;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.policyDialog {
+  width: calc(100% - 24px);
+  max-width: 520px;
+  margin: 12px auto;
+}
+
+.modalContent {
+  overflow: hidden;
+  border-radius: 18px;
+  border: none;
+  box-shadow: 0 18px 40px rgba(0, 40, 40, 0.18);
+}
+
+.policyHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 12px;
+}
+
+.policyKicker {
+  margin: 0 0 4px;
+  color: #1f7a3a;
+  font-size: 0.74rem;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.policyTitle {
+  margin: 0;
+  color: #1a1a1a;
+  font-size: 1.2rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.policyClose {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: #f3f6f6;
+  color: #334444;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.policyBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: min(68vh, 560px);
+  padding: 4px 20px 20px;
+  overflow-y: auto;
+}
+
+.policyCard {
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #e6eeee;
+  background: #fff;
+}
+
+.policyCardFree {
+  border-color: #cfe6d6;
+  background: #f4faf6;
+}
+
+.policyCardFee {
+  border-color: #f0d9d9;
+  background: #fffafa;
+}
+
+.policyCardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.policyLabel {
+  display: block;
+  margin-bottom: 2px;
+  color: #6b7280;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.modalDate {
+  color: #163333;
+  font-size: 1.05rem;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.refundBadge {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #1f7a3a;
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 750;
+}
+
+.modalFeeAmount {
+  flex-shrink: 0;
+  color: #c0392b;
+  font-size: 1.02rem;
+  font-weight: 750;
+  text-align: right;
+}
+
+.policyText {
+  margin: 10px 0 0;
+  color: #5b6767;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.policyText strong {
+  color: #1a1a1a;
+}
+
+@media (max-width: 991.98px) {
+  .rateRowInner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "title price"
+      "guests price"
+      "pernight price"
+      "cancel action"
+      "onrequest action";
+  }
+
+  .rateRowAction {
+    align-self: end;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .sectionHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sectionTitle {
+    font-size: 1.4rem;
+  }
+
+  .roomAside {
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px 14px 6px;
+  }
+
+  .roomImage {
+    height: 84px;
+  }
+
+  .roomName {
+    font-size: 1rem;
+  }
+
+  .ratesPane {
+    padding: 6px 12px 12px;
+  }
+
+  .rateRow {
+    padding: 12px;
+  }
+
+  .rateRowInner {
+    min-width: 0;
+    max-width: 100%;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "title"
+      "guests"
+      "pernight"
+      "cancel"
+      "onrequest"
+      "price"
+      "action";
+  }
+
+  .rateTitleRow {
+    gap: 6px;
+  }
+
+  .rateBoardTitle {
+    flex: 1 1 auto;
+  }
+
+  .rateRowPrice {
+    text-align: left;
+    padding-top: 4px;
+  }
+
+  .rateRowAction,
+  .selectedActions {
+    width: 100%;
+  }
+
+  .reserveBtn {
+    width: 100%;
+  }
+
+  .selectedActions {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: stretch;
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .selectedBtn,
+  .removeBtn {
+    width: auto;
+    min-width: 0;
+    flex: 1 1 0;
+    padding: 0 8px;
+    font-size: 0.8rem;
+  }
+
+  .qtySelect {
+    width: 58px;
+    min-width: 58px;
+    height: 42px;
+    flex: 0 0 58px;
+  }
+
+  .ratesPane {
+    overflow: hidden;
+  }
+
+  .ratesSwiperWrap {
+    overflow: hidden;
+  }
+
+  .ratesSwiper {
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .policyDialog {
+    width: calc(100% - 16px);
+    margin: 8px auto;
+  }
+
+  .policyHeader,
+  .policyBody {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .policyTitle {
+    font-size: 1.08rem;
+  }
+
+  .policyCardTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .modalFeeAmount {
+    text-align: left;
+  }
+
+  .policyBody {
+    max-height: min(72vh, 520px);
+  }
+
+  .roomAside {
+    grid-template-columns: 1fr;
+  }
+
+  .roomImage {
+    height: 160px;
+  }
+
+  .filterRow {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .filterRow::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filterPill {
+    flex-shrink: 0;
+  }
+}

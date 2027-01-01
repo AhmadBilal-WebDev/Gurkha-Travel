@@ -1,0 +1,194 @@
+/* ============================================================
+   Package Detail FAQs – Premium Redesign
+   ============================================================ */
+
+.faqsSection {
+  margin: 3rem 0 2rem;
+}
+
+/* ── Header ── */
+.header {
+  text-align: center;
+  margin-bottom: 2.2rem;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #c9a227;
+  margin-bottom: 0.6rem;
+}
+
+.title {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 700;
+  color: #003535;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.4px;
+}
+
+.titleUnderline {
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #1a7a3c 0%, #c9a227 100%);
+  border-radius: 50px;
+  margin: 0.6rem auto 0;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.7rem;
+}
+
+/* ── Accordion overrides ── */
+.accordionWrap :global(.mantine-Accordion-item) {
+  border: 1px solid #e4eded;
+  border-radius: 14px !important;
+  overflow: hidden;
+  margin-bottom: 0.7rem;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 76, 76, 0.06);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.accordionWrap :global(.mantine-Accordion-item:hover) {
+  border-color: #b2d8d0;
+  box-shadow: 0 6px 22px rgba(0, 76, 76, 0.11);
+}
+
+.accordionWrap :global(.mantine-Accordion-item[data-active]) {
+  border-color: #1a7a3c;
+  box-shadow: 0 6px 24px rgba(0, 76, 76, 0.14);
+}
+
+.accordionWrap :global(.mantine-Accordion-control) {
+  padding: 1.1rem 1.4rem;
+  background: transparent !important;
+  transition: background 0.2s ease;
+}
+
+.accordionWrap :global(.mantine-Accordion-control:hover) {
+  background: #f0faf7 !important;
+}
+
+.accordionWrap :global(.mantine-Accordion-item[data-active] .mantine-Accordion-control) {
+  background: linear-gradient(90deg, #f0faf7 0%, #fdf6e3 100%) !important;
+}
+
+.accordionWrap :global(.mantine-Accordion-label) {
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: #003535;
+  line-height: 1.4;
+}
+
+.accordionWrap :global(.mantine-Accordion-item[data-active] .mantine-Accordion-label) {
+  color: #1a7a3c;
+}
+
+.accordionWrap :global(.mantine-Accordion-chevron) {
+  color: #1a7a3c;
+  width: 22px;
+  height: 22px;
+  background: #e6f4f1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.2s ease, transform 0.3s ease;
+}
+
+.accordionWrap :global(.mantine-Accordion-item[data-active] .mantine-Accordion-chevron) {
+  background: #1a7a3c;
+  color: #fff;
+}
+
+.accordionWrap :global(.mantine-Accordion-panel) {
+  padding: 0 1.4rem 1.2rem;
+}
+
+.accordionWrap :global(.mantine-Accordion-content) {
+  font-size: 0.9rem;
+  color: #4a5568;
+  line-height: 1.7;
+  border-top: 1px solid #e4eded;
+  padding-top: 0.9rem;
+}
+
+/* ── Number badge beside each question ── */
+.questionBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1a7a3c 0%, #0d6e6e 100%);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-right: 0.65rem;
+}
+
+.questionLabel {
+  display: flex;
+  align-items: center;
+}
+
+/* ── Bottom CTA ── */
+.ctaBanner {
+  margin-top: 2rem;
+  background: linear-gradient(135deg, #1a7a3c 0%, #0d6e6e 100%);
+  border-radius: 16px;
+  padding: 1.6rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: 0 8px 28px rgba(0, 76, 76, 0.2);
+}
+
+.ctaText {
+  color: #fff;
+}
+
+.ctaTitle {
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 0 0 0.2rem;
+}
+
+.ctaSub {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.ctaBtn {
+  background: #c9a227;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 0.6rem 1.6rem;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  display: inline-block;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.ctaBtn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+  color: #fff;
+}

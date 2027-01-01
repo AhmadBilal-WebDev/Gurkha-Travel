@@ -1,0 +1,386 @@
+/* ===================================
+   HERO WRAPPER WITH CAROUSEL BACKGROUND
+   =================================== */
+.heroWrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* visible so search dropdowns can overlay the steps section below */
+  overflow: visible;
+}
+
+.mobilesearch {
+  display: none;
+}
+
+/* Carousel Background - Fixed position */
+.heroCarouselBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* Overlay between carousel and content */
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.493);
+  z-index: 1;
+}
+
+/* Content layer on top */
+.heroContent {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding: 180px 20px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hero Title */
+.heroTitle {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.4);
+  margin-bottom: 15px;
+}
+
+.heroSubtitle {
+  font-size: 1.3rem;
+  color: #ffffff;
+  opacity: 0.95;
+  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Search Tabs Wrapper */
+.searchTabsWrapper {
+  margin-bottom: 25px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Tab icons styling */
+.searchTabsWrapper :global(.nav-link svg) {
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+.searchdivider {
+  display: none;
+}
+
+/* Search Box Wrapper */
+.searchBoxWrapper {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  max-width: 1200px;
+  margin: 0 auto;
+  /* Keep location/date dropdowns above the steps section below */
+  position: relative;
+  z-index: 20;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+/* Large Desktop (1400px+) */
+@media (min-width: 1400px) {
+  .heroContent {
+    padding: 200px 40px 100px;
+  }
+
+  .heroTitle {
+    font-size: 4rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.5rem;
+  }
+
+  .searchBoxWrapper {
+    padding: 10px;
+    max-width: 1400px;
+  }
+}
+
+/* Desktop (1200px - 1399px) */
+@media (max-width: 1399px) {
+  .heroTitle {
+    font-size: 3.2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.25rem;
+  }
+}
+
+/* Laptop/Tablet Large (992px - 1199px) */
+@media (max-width: 1199px) {
+  .heroContent {
+    padding: 160px 20px 70px;
+  }
+
+  .heroTitle {
+    font-size: 2.8rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.15rem;
+  }
+
+  .searchBoxWrapper {
+    padding: 10px;
+  }
+}
+
+/* Tablet (768px - 991px) */
+@media (max-width: 991px) {
+  .heroWrapper {
+    min-height: auto;
+  }
+
+  .heroContent {
+    padding: 140px 15px 60px;
+  }
+
+  .heroTitle {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+  }
+
+  .heroSubtitle {
+    font-size: 1.1rem;
+  }
+
+  .searchTabsWrapper {
+    margin-bottom: 20px;
+  }
+
+  .searchBoxWrapper {
+    padding: 10px;
+    border-radius: 10px;
+  }
+}
+
+/* Mobile Large (576px - 767px) */
+@media (max-width: 767px) {
+  .heroContent {
+    padding: 50px 15px 50px;
+  }
+
+  .searchBoxWrapper {
+    max-width: 100%;
+    box-shadow: none;
+  }
+
+  .mobilesearch {
+    display: flex;
+  }
+
+  .largesearch {
+    display: none;
+  }
+
+  .searchdivider {
+    display: block;
+  }
+
+  .heroTitle {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+
+  .searchTabsWrapper {
+    margin-bottom: 18px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    white-space: nowrap;
+    display: block !important;
+    border-bottom: 1px solid #80808033;
+  }
+
+  .searchTabsWrapper :global(.nav-pills) {
+    flex-wrap: nowrap;
+    gap: 0.5rem !important;
+    padding: 0 0.5rem;
+  }
+
+  .mobileTab {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0.75rem 0.5rem !important;
+    min-width: 70px !important;
+    text-align: center !important;
+    gap: 0.25rem !important;
+  }
+
+  .mobileTab svg {
+    font-size: 1.5rem !important;
+    margin: 0 !important;
+  }
+
+  .tabLabel {
+    display: block !important;
+    font-size: 0.75rem !important;
+    margin-top: 0.25rem !important;
+    white-space: nowrap !important;
+  }
+
+  .searchBoxWrapper {
+    padding: 0px;
+    margin: 0px;
+    border-radius: 8px;
+  }
+}
+
+/* Mobile Medium (480px - 575px) */
+@media (max-width: 575px) {
+  .heroContent {
+    padding: 30px 12px 15px;
+  }
+
+  .heroTitle {
+    font-size: 1.75rem;
+    margin-bottom: 8px;
+  }
+
+  .heroSubtitle {
+    font-size: 0.95rem;
+  }
+
+  .searchTabsWrapper {
+    margin-bottom: 15px;
+  }
+
+  .searchTabsWrapper :global(.nav-pills) {
+    gap: 0.25rem !important;
+  }
+
+  .searchTabsWrapper :global(.nav-link) {
+    padding: 0.45rem 0.55rem !important;
+  }
+
+  .searchTabsWrapper :global(.nav-link svg) {
+    font-size: 1.25rem !important;
+  }
+
+
+}
+
+/* Mobile Small (max 479px) */
+@media (max-width: 479px) {
+  .heroContent {
+    padding: 25px 10px 10px;
+  }
+
+  .heroTitle {
+    font-size: 1.6rem;
+    line-height: 1.3;
+  }
+
+  .heroSubtitle {
+    font-size: 0.9rem;
+  }
+
+  .searchTabsWrapper :global(.nav-link) {
+    padding: 0.4rem 0.5rem !important;
+  }
+
+  .searchTabsWrapper :global(.nav-link svg) {
+    font-size: 1.2rem !important;
+  }
+
+  .searchTabsWrapper {
+    margin-bottom: 12px;
+  }
+
+  .searchTabsWrapper :global(.nav-pills) {
+    gap: 0.2rem !important;
+  }
+
+  .searchBoxWrapper {
+    box-shadow: none;
+  }
+}
+
+/* Extra Small Mobile (max 375px) */
+@media (max-width: 375px) {
+  .heroContent {
+    padding: 25px 8px 15px;
+  }
+
+  .searchTabsWrapper :global(.nav-link) {
+    padding: 0.35rem 0.45rem !important;
+  }
+
+  .searchTabsWrapper :global(.nav-link svg) {
+    font-size: 1.1rem !important;
+  }
+
+  .searchTabsWrapper :global(.nav-pills) {
+    gap: 0.15rem !important;
+  }
+
+  .heroTitle {
+    font-size: 1.35rem;
+  }
+
+  .heroSubtitle {
+    font-size: 0.85rem;
+  }
+}
+
+/* ===================================
+   CAROUSEL SPECIFIC RESPONSIVE
+   =================================== */
+@media (max-width: 991px) {
+  .heroCarouselBackground :global(.swiper) {
+    height: 100vh !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .heroCarouselBackground :global(.swiper) {
+    height: 100vh !important;
+  }
+
+  .heroCarouselBackground {
+    display: none !important;
+  }
+
+  .heroOverlay {
+    background-color: rgb(255, 255, 255);
+  }
+
+  .heroCarouselBackground :global(.swiper-pagination) {
+    bottom: 80px !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .heroCarouselBackground :global(.swiper-pagination) {
+    bottom: 60px !important;
+  }
+}

@@ -1,0 +1,761 @@
+/* ── Flight Summary Sidebar ─────────────────────────────────── */
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin: 0 0 14px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #1a7a3c;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    line-height: 1.2;
+}
+
+.backLink:hover {
+    color: #146532;
+    text-decoration: underline;
+}
+
+.summary {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+}
+
+.refundBanner {
+    padding: 12px 16px;
+    background: #fff9e1;
+    border-bottom: 1px solid #f5e6a8;
+    font-size: 0.875rem;
+    color: #333;
+    line-height: 1.45;
+}
+
+.refundBanner strong {
+    color: #d97706;
+    font-weight: 700;
+}
+.refundBannersuccess strong {
+    color: #1a7a3c !important;
+    font-weight: 700 !important;
+}
+
+/* ── Flight Card ─────────────────────────────────────────────── */
+.flightCard,
+.priceCard {
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.routeRow {
+    display: block;
+    width: 100%;
+    padding: 18px 18px 16px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.2s ease;
+}
+
+.routeRow:hover {
+    background: #fbfbfb;
+}
+
+.routeHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.routeInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.routeText {
+    margin: 0 0 4px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.routeMeta {
+    margin: 0;
+    font-size: 0.84rem;
+    color: #8a8a8a;
+    line-height: 1.4;
+}
+
+.routeLegLabel {
+    margin: 0 0 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #1a7a3c;
+}
+
+.routeDivider {
+    height: 0;
+    border-top: 1px dashed #e6e6e6;
+    margin: 0 18px;
+}
+
+.routeChevron {
+    flex-shrink: 0;
+    margin-top: 4px;
+    font-size: 1.15rem;
+    color: #c4c4c4;
+}
+
+.airlineRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    min-width: 0;
+}
+
+.airlineLogoWrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #eef7f1;
+    overflow: hidden;
+}
+
+.airlineLogo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 4px;
+}
+
+.airlineLogoFallback {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #1a7a3c;
+}
+
+.airlineCopy {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.airlineName {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.airlineMeta {
+    font-size: 0.82rem;
+    color: #8a8a8a;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.timeline {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #f3f8f4;
+}
+
+.timelineSide {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.timelineSideEnd {
+    align-items: flex-end;
+    text-align: right;
+}
+
+.timelineTime {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.timelineTime sup {
+    margin-left: 1px;
+    font-size: 0.62rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    top: -0.55em;
+}
+
+.timelineCode {
+    font-size: 0.78rem;
+    color: #8a8a8a;
+    line-height: 1.2;
+}
+
+.timelineMid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+}
+
+.timelineDuration,
+.timelineStops {
+    font-size: 0.75rem;
+    color: #8a8a8a;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.timelineLine {
+    position: relative;
+    width: 100%;
+    height: 8px;
+}
+
+.timelineLine::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    top: 50%;
+    border-top: 2px dotted #e8a317;
+    transform: translateY(-50%);
+}
+
+.timelineLine::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 7px;
+    transform: translateY(-50%);
+    background:
+        radial-gradient(circle, #e8a317 0 3.5px, transparent 3.6px) left center / 7px 7px no-repeat,
+        radial-gradient(circle, #e8a317 0 3.5px, transparent 3.6px) right center / 7px 7px no-repeat;
+}
+
+.cardDividerDashed {
+    height: 0;
+    border-top: 1px dashed #e4e4e4;
+    margin: 0;
+}
+
+.cardDividerSolid {
+    height: 0;
+    border-top: 1px solid #f0f0f0;
+    margin: 0;
+}
+
+.policyLink {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 14px 18px 16px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #1a7a3c;
+    text-align: left;
+    transition: background 0.2s ease;
+}
+
+.policyLink:hover {
+    background: #f6fbf7;
+}
+
+.policyIcon {
+    flex-shrink: 0;
+    font-size: 1.15rem;
+}
+
+/* ── Price Card ──────────────────────────────────────────────── */
+.priceHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+}
+
+.priceHeaderLeft {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.priceLabel {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.priceChevron {
+    font-size: 1rem;
+    color: #6b6b6b;
+}
+
+.priceHeaderRight {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+.priceTotal {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    white-space: nowrap;
+}
+
+.priceVatNote {
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #8a8a8a;
+    text-align: right;
+}
+
+.priceBody {
+    padding: 0 18px 16px;
+}
+
+.priceRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px dashed #ececec;
+}
+
+.priceRowLeft {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.priceRowTitle {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.priceRowSub {
+    font-size: 0.8125rem;
+    color: #707070;
+}
+
+.priceRowAmount {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.taxRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+}
+
+.taxToggle {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.taxChevron {
+    font-size: 0.875rem;
+    color: #666;
+}
+
+.taxNote {
+    margin: -4px 0 8px;
+    padding-left: 0;
+    font-size: 0.75rem;
+    color: #707070;
+    line-height: 1.45;
+}
+
+.travelerGroup {
+    padding: 10px 0;
+    border-bottom: 1px dashed #ececec;
+}
+
+.travelerToggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+}
+
+.travelerToggleRight {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.travelerLabel {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.travelerDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 0 2px 16px;
+}
+
+.travelerDetailRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: #555;
+}
+
+.travelerDetailRowTotal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 4px;
+    padding-top: 6px;
+    border-top: 1px dashed #e2e8f0;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.bookingFeeRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 13px;
+}
+
+.bookingFeeLabel {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.bookingFeeValue {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1a7a3c;
+}
+
+.supportNote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 2px 0 0;
+    color: #9aa0a6;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.supportNote svg {
+    flex-shrink: 0;
+    font-size: 1rem;
+    color: #9aa0a6;
+}
+
+.trustCard {
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 18px;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    padding: 18px 18px 16px;
+}
+
+.trustHeader {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.trustHeaderIcon {
+    color: #e8a317;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.trustTitle {
+    margin: 0;
+    color: #1a1a1a;
+    font-size: 1.05rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.trustList {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 0;
+    padding: 0 0 16px;
+    list-style: none;
+    border-bottom: 1px dashed #e0e0e0;
+}
+
+.trustItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+}
+
+.trustIcon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #eef8f2;
+    color: #1a7a3c;
+    font-size: 1.05rem;
+    flex-shrink: 0;
+}
+
+.trustItemTitle {
+    margin: 0;
+    color: #1a1a1a;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.trustItemText {
+    margin: 3px 0 0;
+    color: #6b7280;
+    font-size: 0.82rem;
+    line-height: 1.4;
+}
+
+.trustHelp {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.trustHelpIcon {
+    margin-top: 2px;
+    color: #e8a317;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.trustHelpTitle {
+    margin: 0;
+    color: #1a1a1a;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.trustHelpText {
+    margin: 3px 0 0;
+    color: #6b7280;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.trustHelpText a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.trustHelpText a:hover {
+    color: #1a7a3c;
+    text-decoration: underline;
+}
+
+/* ── Responsive ──────────────────────────────────────────────── */
+@media (min-width: 768px) {
+    .summarySticky {
+        position: sticky;
+        top: 24px;
+        z-index: 2;
+    }
+}
+
+@media (max-width: 991px) {
+    .routeText {
+        font-size: 1rem;
+    }
+
+    .priceTotal {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .summarySticky {
+        margin-bottom: 24px;
+    }
+
+    .summary {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 575px) {
+    .flightCard,
+    .priceCard,
+    .trustCard {
+        border-radius: 16px;
+    }
+
+    .trustCard {
+        padding: 16px 14px 14px;
+    }
+
+    .trustItemText,
+    .trustHelpText {
+        font-size: 0.8rem;
+    }
+
+    .routeRow,
+    .priceHeader {
+        padding: 16px 14px 14px;
+    }
+
+    .routeDivider {
+        margin: 0 14px;
+    }
+
+    .policyLink,
+    .priceBody {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .routeText {
+        font-size: 0.95rem;
+    }
+
+    .airlineLogoWrap {
+        width: 38px;
+        height: 38px;
+    }
+
+    .timeline {
+        gap: 8px;
+        padding: 10px 12px;
+    }
+
+    .timelineTime {
+        font-size: 0.98rem;
+    }
+
+    .priceTotal {
+        font-size: 1.05rem;
+    }
+
+    .priceVatNote {
+        white-space: normal;
+    }
+}
+
+@media (max-width: 380px) {
+    .timeline {
+        grid-template-columns: 1fr;
+        justify-items: stretch;
+        text-align: left;
+    }
+
+    .timelineSideEnd {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .timelineMid {
+        order: 3;
+    }
+
+    .priceHeader {
+        flex-wrap: wrap;
+    }
+
+    .priceHeaderRight {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .priceVatNote {
+        text-align: left;
+    }
+}

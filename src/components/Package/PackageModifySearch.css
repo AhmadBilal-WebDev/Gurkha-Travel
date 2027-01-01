@@ -1,0 +1,107 @@
+.package-modify-category {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.package-modify-category__control {
+    min-width: 0;
+    flex: 1;
+}
+
+.package-modify-category__select {
+    display: block;
+    width: 100%;
+    margin: 0.12rem 0 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.25;
+    outline: none;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.package-modify-category__select:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.package-modify .hotel-modify-summary__dates {
+    flex: 1.15 1 0;
+}
+
+.package-modify button.hotel-modify-summary__dates-picker {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.package-modify .hotel-modify-summary__btn {
+    min-width: 132px;
+}
+
+@media (max-width: 1199.98px) {
+    .package-modify .hotel-modify-summary__value,
+    .package-modify-category__select {
+        font-size: 0.84rem;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .package-modify .hotel-modify-summary {
+        flex-wrap: wrap;
+        padding: 0.7rem;
+    }
+
+    .package-modify .hotel-modify-summary__fields {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .package-modify .hotel-modify-summary__field,
+    .package-modify .hotel-modify-summary__dates {
+        flex: 1 1 46%;
+        border-left: none !important;
+        padding: 0.45rem 0.4rem;
+    }
+
+    .package-modify .hotel-modify-summary__btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .package-modify .hotel-modify-summary__field,
+    .package-modify .hotel-modify-summary__dates {
+        flex: 1 1 100%;
+    }
+
+    .package-modify-category__select {
+        font-size: 16px;
+    }
+
+    .package-modify .hotel-mobile-compact__value {
+        font-size: 0.95rem;
+    }
+}
+
+.hotel-search-modal .package-modify .hotel-modify-summary,
+.hotel-search-modal .package-modify-category__select {
+    width: 100%;
+}
+
+.hotel-search-modal .package-modify .hotel-modify-summary__field,
+.hotel-search-modal .package-modify .hotel-modify-summary__dates {
+    flex: 1 1 100%;
+    width: 100%;
+}
+
+.hotel-search-modal .package-modify .hotel-modify-summary__btn {
+    width: 100%;
+}

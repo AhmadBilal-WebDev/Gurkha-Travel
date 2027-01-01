@@ -1,0 +1,143 @@
+.header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    margin-bottom: 0.95rem;
+    padding: 0.15rem 0.1rem 0;
+}
+
+.copy {
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.title {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #171717;
+    line-height: 1.25;
+}
+
+.subtitle {
+    margin: 0.22rem 0 0;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: #8b919a;
+    line-height: 1.35;
+}
+
+.sorts {
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-end;
+    gap: 0.15rem;
+    flex: 0 0 auto;
+    border-bottom: 1px solid #e6e8eb;
+}
+
+.sortBtn {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.08rem;
+    min-width: 78px;
+    padding: 0.2rem 0.85rem 0.55rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.sortBtnActive::after {
+    content: "";
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    bottom: -1px;
+    height: 3px;
+    border-radius: 3px 3px 0 0;
+    background: #f0b429;
+}
+
+.sortLabel {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #9aa1aa;
+    line-height: 1.2;
+}
+
+.sortPrice {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #9aa1aa;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.sortBtn:hover .sortLabel,
+.sortBtn:hover .sortPrice {
+    color: #4b5563;
+}
+
+.sortBtnActive .sortLabel,
+.sortBtnActive .sortPrice {
+    color: #1b7a3a;
+}
+
+@media (max-width: 991px) {
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .title {
+        font-size: 1.15rem;
+    }
+
+    .sorts {
+        justify-content: space-between;
+        width: 100%;
+        overflow: hidden;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: auto;
+    }
+
+    .sorts::-webkit-scrollbar {
+        display: none;
+        width: 0;
+        height: 0;
+    }
+
+    .sortBtn {
+        min-width: 0;
+        flex: 1 1 0;
+    }
+}
+
+@media (max-width: 575px) {
+    .title {
+        font-size: 1.02rem;
+    }
+
+    .subtitle {
+        font-size: 0.76rem;
+    }
+
+    .sortBtn {
+        min-width: 0;
+        padding: 0.15rem 0.45rem 0.4rem;
+    }
+
+    .sortLabel {
+        font-size: 0.78rem;
+    }
+
+    .sortPrice {
+        font-size: 0.72rem;
+    }
+}

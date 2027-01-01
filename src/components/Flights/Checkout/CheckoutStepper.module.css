@@ -1,0 +1,151 @@
+.band {
+    width: 100%;
+    background-color: #eef3ee;
+    border-bottom: 1px solid #e4ebe5;
+    padding: 18px 0;
+}
+
+.stepper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.stepper::-webkit-scrollbar {
+    display: none;
+}
+
+.list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: max-content;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+.stepBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.stepBtn:disabled {
+    cursor: default;
+}
+
+.circle {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    background: #eceeef;
+    color: #b4bac0;
+    flex-shrink: 0;
+}
+
+.circle svg {
+    width: 13px;
+    height: 13px;
+}
+
+.completed .circle {
+    background: #1a7a3c;
+    color: #fff;
+}
+
+.active .circle {
+    background: #f0b429;
+    color: #2c2c2c;
+}
+
+.label {
+    font-size: 15px;
+    font-weight: 500;
+    color: #b3b8be;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.completed .label {
+    color: #1a7a3c;
+    font-weight: 600;
+}
+
+.active .label {
+    color: #1f1f1f;
+    font-weight: 700;
+}
+
+.connector {
+    width: 38px;
+    height: 2px;
+    margin: 0 14px;
+    background: #d5dadf;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.connectorDone {
+    background: #1a7a3c;
+}
+
+@media (max-width: 767px) {
+    .band {
+        padding: 12px 0;
+    }
+
+    .circle {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+    }
+
+    .circle svg {
+        width: 11px;
+        height: 11px;
+    }
+
+    .stepBtn {
+        gap: 6px;
+    }
+
+    .label {
+        font-size: 13px;
+    }
+
+    .connector {
+        width: 22px;
+        margin: 0 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .label {
+        font-size: 12px;
+    }
+
+    .connector {
+        width: 16px;
+        margin: 0 6px;
+    }
+}

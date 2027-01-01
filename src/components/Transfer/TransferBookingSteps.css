@@ -1,0 +1,178 @@
+.transfer-booking-steps-band {
+    width: 100%;
+    background-color: #eef3ee;
+    background-image:
+        radial-gradient(circle at 12px 12px, rgba(26, 122, 60, 0.05) 1.4px, transparent 1.6px);
+    background-size: 24px 24px;
+    border-bottom: 1px solid #e3ebe4;
+    padding: 1.45rem 0 1.5rem;
+}
+
+.transfer-booking-steps {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 0;
+    margin: 0.95rem 0 0;
+    padding: 2px 0;
+    list-style: none;
+    pointer-events: none;
+    user-select: none;
+    cursor: default;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.transfer-booking-steps::-webkit-scrollbar {
+    display: none;
+}
+
+.transfer-booking-steps-band .transfer-booking-steps {
+    margin: 0;
+}
+
+.transfer-booking-steps__item {
+    display: inline-flex;
+    align-items: center;
+    flex: 0 0 auto;
+    min-width: 0;
+    color: #9aa3ad;
+}
+
+.transfer-booking-steps__num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: #e6e8eb;
+    color: #8b939c;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.transfer-booking-steps__num svg {
+    width: 13px;
+    height: 13px;
+}
+
+.transfer-booking-steps__label {
+    margin-left: 9px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.transfer-booking-steps__line {
+    width: 40px;
+    height: 2px;
+    margin: 0 16px;
+    background: #d5dbe0;
+    flex-shrink: 0;
+    border-radius: 2px;
+}
+
+.transfer-booking-steps__item.is-done {
+    color: #1a7a3c;
+}
+
+.transfer-booking-steps__item.is-done .transfer-booking-steps__num {
+    background: #1a7a3c;
+    color: #fff;
+}
+
+.transfer-booking-steps__item.is-done .transfer-booking-steps__label {
+    font-weight: 600;
+}
+
+.transfer-booking-steps__line.is-done {
+    background: #1a7a3c;
+}
+
+.transfer-booking-steps__item.is-active {
+    color: #1a1a1a;
+}
+
+.transfer-booking-steps__item.is-active .transfer-booking-steps__num {
+    background: #e0a100;
+    color: #fff;
+}
+
+.transfer-booking-steps__item.is-active .transfer-booking-steps__label {
+    font-weight: 700;
+}
+
+@media (max-width: 1199.98px) {
+    .transfer-booking-steps__line {
+        width: 24px;
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .transfer-booking-steps-band {
+        padding: 1.1rem 0 1.15rem;
+    }
+
+    .transfer-booking-steps {
+        margin-top: 0.75rem;
+    }
+
+    .transfer-booking-steps-band .transfer-booking-steps {
+        margin-top: 0;
+    }
+
+    .transfer-booking-steps__item {
+        position: relative;
+    }
+
+    .transfer-booking-steps__num {
+        width: 24px;
+        height: 24px;
+        font-size: 12px;
+    }
+
+    .transfer-booking-steps__num svg {
+        width: 11px;
+        height: 11px;
+    }
+
+    .transfer-booking-steps__label {
+        margin-left: 7px;
+        font-size: 13px;
+    }
+
+    .transfer-booking-steps__item:not(.is-active) .transfer-booking-steps__label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .transfer-booking-steps__line {
+        width: 18px;
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .transfer-booking-steps__label {
+        font-size: 12px;
+    }
+
+    .transfer-booking-steps__line {
+        width: 16px;
+        margin: 0 6px;
+    }
+}

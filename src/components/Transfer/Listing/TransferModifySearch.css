@@ -1,0 +1,508 @@
+.transfer-modify {
+    width: 100%;
+}
+
+.transfer-mobile-search {
+    padding: 0.85rem 0 0.35rem;
+    background-color: #eef3ee;
+    background-image:
+        radial-gradient(circle at 12px 12px, rgba(26, 122, 60, 0.05) 1.4px, transparent 1.6px);
+    background-size: 24px 24px;
+}
+
+.transfer-modify-summary {
+    display: flex;
+    align-items: stretch;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.55rem 0.55rem 0.55rem 0.35rem;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.transfer-modify-summary__fields {
+    display: flex;
+    align-items: stretch;
+    flex: 1;
+    min-width: 0;
+}
+
+.transfer-modify-summary__field {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-width: 0;
+    flex: 1 1 0;
+    padding: 0.45rem 0.9rem;
+    border: none;
+    background: transparent;
+    text-align: left;
+}
+
+.transfer-modify-summary__field + .transfer-modify-summary__field {
+    border-left: 1px solid #ecefec;
+}
+
+.transfer-modify-summary__icon {
+    flex-shrink: 0;
+    color: #1a7a3c;
+    font-size: 1.1rem;
+}
+
+.transfer-modify-summary__text {
+    min-width: 0;
+}
+
+.transfer-modify-summary__label {
+    display: block;
+    margin: 0;
+    color: #9ca3af;
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.transfer-modify-summary__value {
+    display: block;
+    margin: 0.12rem 0 0;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.transfer-modify-summary__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    flex-shrink: 0;
+    min-width: 156px;
+    padding: 0.7rem 1.05rem;
+    border: none;
+    border-radius: 12px;
+    background: #1a7a3c;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.transfer-modify-summary__btn:hover {
+    background: #156833;
+    color: #fff;
+}
+
+.transfer-modify-summary__btn:disabled {
+    opacity: 0.75;
+}
+
+.transfer-modify-search {
+    width: 100%;
+}
+
+.transfer-modify-toggle {
+    display: inline-flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 999px;
+    padding: 3px;
+    margin-bottom: 12px;
+}
+
+.transfer-modify-toggle__item {
+    padding: 7px 18px;
+    border: none;
+    background: transparent;
+    color: #4b5563;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.transfer-modify-toggle__item:hover:not(.is-active) {
+    color: #1a7a3c;
+}
+
+.transfer-modify-toggle__item.is-active {
+    background: #1a7a3c;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(26, 122, 60, 0.18);
+}
+
+.transfer-modify-summary__field--control,
+.transfer-modify-summary__field--guests,
+.transfer-modify-summary__field--dates {
+    padding: 0.2rem 0.45rem;
+}
+
+.transfer-modify-summary__field--dates {
+    position: relative;
+    cursor: pointer;
+}
+
+.transfer-modify-summary__field--dates .transfer-modify-summary__text {
+    pointer-events: none;
+}
+
+.transfer-modify-summary__dates-picker {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: 0;
+}
+
+.transfer-modify-summary__dates-picker .mantine-DateTimePicker-root,
+.transfer-modify-summary__dates-picker .mantine-Input-wrapper,
+.transfer-modify-summary__dates-picker .mantine-DateTimePicker-input,
+.transfer-modify-summary__dates-picker button {
+    width: 100%;
+    height: 100%;
+    min-height: 52px;
+    cursor: pointer;
+}
+
+.transfer-modify-summary__guest-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    width: 100%;
+    min-width: 0;
+    padding: 0.45rem 0.45rem;
+    border: none;
+    background: transparent;
+    text-align: left;
+}
+
+.transfer-modify-summary__field--guests > div,
+.transfer-modify-summary__field--control > div {
+    width: 100%;
+}
+
+.transfer-modify-location {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    width: 100%;
+    min-width: 0;
+    padding: 0.35rem 0.45rem;
+}
+
+.transfer-modify-location__icon {
+    flex-shrink: 0;
+    color: #1a7a3c;
+    font-size: 1.05rem;
+}
+
+.transfer-modify-location__text {
+    min-width: 0;
+    flex: 1;
+}
+
+.transfer-modify-location__label {
+    display: block;
+    margin: 0;
+    color: #9ca3af;
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.transfer-modify-location__input {
+    display: block;
+    width: 100%;
+    margin: 0.12rem 0 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #111827;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.25;
+    outline: none;
+}
+
+.transfer-modify-location__input::placeholder {
+    color: #9ca3af;
+    font-weight: 600;
+}
+
+.transfer-modify-location__clear {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: #9ca3af;
+    flex-shrink: 0;
+}
+
+.transfer-modify-form {
+    margin-top: 0.85rem;
+    padding: 0.9rem;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.05);
+}
+
+.transfer-mobile-compact {
+    width: 100%;
+    padding: 1rem 1rem 0.95rem;
+    border: 1px solid #e4ece6;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.transfer-mobile-compact__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.95rem;
+}
+
+.transfer-mobile-compact__kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    color: #1a7a3c;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.transfer-mobile-compact__modify {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #eef8f1;
+    color: #1a7a3c;
+    font-size: 1rem;
+}
+
+.transfer-mobile-compact__timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    text-align: left;
+}
+
+.transfer-mobile-compact__timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 12px;
+    bottom: 22px;
+    width: 1.5px;
+    background: #d7e5db;
+}
+
+.transfer-mobile-compact__stop {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    min-width: 0;
+}
+
+.transfer-mobile-compact__dot {
+    width: 12px;
+    height: 12px;
+    margin-top: 0.22rem;
+    border: 2px solid #c5d5cb;
+    border-radius: 50%;
+    background: #fff;
+    flex-shrink: 0;
+    z-index: 1;
+}
+
+.transfer-mobile-compact__dot--filled {
+    border-color: #1a7a3c;
+    background: #1a7a3c;
+}
+
+.transfer-mobile-compact__label {
+    display: block;
+    color: #1a7a3c;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.transfer-mobile-compact__value {
+    display: block;
+    margin-top: 0.18rem;
+    color: #111827;
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.25;
+    word-break: break-word;
+}
+
+.transfer-mobile-compact__pax {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    width: 100%;
+    margin-top: 0.95rem;
+    padding: 0.72rem 0.85rem;
+    border: none;
+    border-radius: 12px;
+    background: #eef8f1;
+    color: #1a7a3c;
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+.transfer-search-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10020;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.transfer-search-modal__mask {
+    position: absolute;
+    inset: 0;
+    border: none;
+    background: rgba(15, 23, 42, 0.45);
+}
+
+.transfer-search-modal__sheet {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-height: min(92vh, 760px);
+    overflow-y: auto;
+    padding: 0.9rem 0.9rem calc(1rem + env(safe-area-inset-bottom));
+    background: #eef3ee;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -12px 32px rgba(15, 23, 42, 0.16);
+}
+
+.transfer-search-modal__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+.transfer-search-modal__header h3 {
+    margin: 0;
+    color: #111827;
+    font-size: 1.02rem;
+    font-weight: 700;
+}
+
+.transfer-search-modal__close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    color: #111827;
+    font-size: 1.35rem;
+    line-height: 1;
+}
+
+.transfer-search-modal__form {
+    width: 100%;
+    padding: 0.7rem 0.55rem 0.85rem;
+    background: #fff;
+    border: 1px solid #e6ebe7;
+    border-radius: 16px;
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .transfer-search-modal {
+        align-items: center;
+        padding: 1rem;
+    }
+
+    .transfer-search-modal__sheet {
+        max-width: 560px;
+        border-radius: 18px;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .transfer-modify-summary__field {
+        padding: 0.4rem 0.65rem;
+    }
+
+    .transfer-modify-summary__value {
+        font-size: 0.84rem;
+    }
+
+    .transfer-modify-summary__btn {
+        min-width: 140px;
+        padding: 0.62rem 0.85rem;
+        font-size: 0.84rem;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .transfer-modify-summary {
+        flex-wrap: wrap;
+        padding: 0.7rem;
+    }
+
+    .transfer-modify-summary__fields {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .transfer-modify-summary__field {
+        flex: 1 1 46%;
+        border-left: none !important;
+        padding: 0.45rem 0.4rem;
+    }
+
+    .transfer-modify-summary__btn {
+        width: 100%;
+    }
+
+    .transfer-modify-location__input,
+    .transfer-modify-summary__value {
+        font-size: 0.84rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .transfer-modify-summary__field {
+        flex: 1 1 100%;
+    }
+}

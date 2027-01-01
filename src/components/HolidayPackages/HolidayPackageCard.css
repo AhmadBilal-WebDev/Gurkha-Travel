@@ -1,0 +1,164 @@
+.holiday-package-ui .hlc-card__intro {
+    flex: 0 1 auto;
+}
+
+.holiday-package-ui .hlc-card__inclusions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0.2rem 0 0;
+}
+
+.holiday-package-ui .hlc-card__chips {
+    margin-top: 0.65rem;
+    padding-top: 0;
+}
+
+.holiday-package-ui .hlc-card__inclusion {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
+    max-width: 100%;
+    padding: 0.42rem 0.82rem;
+    border: none;
+    border-radius: 999px;
+    background: #f8f1de;
+    color: #8a6a1f;
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 700;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+.holiday-package-ui .hlc-card__inclusion svg {
+    flex-shrink: 0;
+    font-size: 0.82rem;
+    color: #8a6a1f;
+}
+
+.holiday-package-ui .hlc-card__inclusion:hover,
+.holiday-package-ui .hlc-card__inclusion:focus-visible {
+    background: #f3e7c8;
+    outline: none;
+}
+
+.holiday-package-ui .hlc-card__cta:disabled,
+.holiday-package-ui .hlc-card__cta--loading {
+    opacity: 0.78;
+    cursor: wait;
+}
+
+.holiday-package-ui .hlc-card__cta .spinner-border {
+    width: 0.95rem;
+    height: 0.95rem;
+}
+
+.holiday-package-ui .hlc-card__services {
+    margin: 0.15rem 0 0;
+    color: #6b7280;
+    font-size: 0.74rem;
+    font-weight: 600;
+    line-height: 1.3;
+    text-align: right;
+}
+
+.holiday-package-results .d-md-none {
+    width: 100%;
+}
+
+@media (max-width: 767.98px) {
+    .holiday-package-results .hotel-results-head__tabs {
+        justify-content: flex-start;
+        gap: 0.9rem;
+        overflow-x: auto;
+        padding-bottom: 0.2rem;
+    }
+
+    .holiday-package-results .hotel-results-head__tab {
+        flex: 0 0 auto;
+        text-align: left;
+    }
+}
+
+.holiday-package-ui .hlc-skel--inclusion {
+    width: 132px;
+    height: 32px;
+    border-radius: 999px;
+}
+
+.holiday-package-ui .hlc-skel--services {
+    width: 92px;
+    height: 11px;
+    margin-left: auto;
+}
+
+.holiday-package-ui .hlc-card--skeleton .hlc-card__intro {
+    flex: 0 1 auto;
+}
+
+.holiday-package-ui .hlc-card--skeleton .hlc-card__chips {
+    margin-top: 0.65rem;
+    padding-top: 0;
+}
+
+@media (max-width: 991.98px) {
+    .holiday-package-ui .hlc-card__inclusions {
+        grid-column: 1 / -1;
+        order: 5;
+        width: 100%;
+        margin: 0.3rem 0 0;
+    }
+
+    .holiday-package-ui .hlc-card__chips,
+    .holiday-package-ui .hlc-card--skeleton .hlc-card__chips {
+        margin-top: 0.5rem;
+        padding-top: 0;
+    }
+
+    .holiday-package-ui .hlc-skel--inclusion {
+        width: 46%;
+        max-width: 148px;
+        height: 32px;
+    }
+
+    .holiday-package-ui .hlc-skel--services {
+        grid-column: 1 / -1;
+        order: 8;
+        margin-left: 0;
+        width: 110px;
+    }
+
+    .holiday-package-ui .hlc-card__inclusion {
+        flex: 0 1 auto;
+    }
+
+    .holiday-package-ui .hlc-card__services {
+        grid-column: 1 / -1;
+        order: 8;
+        width: 100%;
+        text-align: left;
+        margin-top: 0.15rem;
+    }
+
+    .holiday-package-ui .hlc-card__price {
+        order: 7;
+    }
+
+    .holiday-package-ui .hlc-card__cta {
+        order: 9;
+    }
+}
+
+@media (max-width: 419.98px) {
+    .holiday-package-ui .hlc-card__inclusion {
+        font-size: 0.78rem;
+        padding: 0.4rem 0.7rem;
+    }
+
+    .holiday-package-ui .hlc-skel--inclusion {
+        width: 48%;
+        height: 30px;
+    }
+}

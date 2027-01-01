@@ -1,0 +1,369 @@
+.passengerList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 4px 0 2px;
+    margin: 5px;
+}
+
+.passengerCard {
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.passengerCardHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    background: linear-gradient(135deg, #f4faf9 0%, #f8fafc 100%);
+    border-bottom: 1px solid #eef1f4;
+}
+
+.passengerIdentity {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+}
+
+.passengerIndex {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #1a7a3c;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+}
+
+.passengerNameBlock {
+    min-width: 0;
+}
+
+.passengerName {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+.passengerTicket {
+    margin: 4px 0 0;
+    font-size: 0.78rem;
+    color: #64748b;
+    word-break: break-all;
+}
+
+.passengerChipRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 0.4rem;
+}
+
+.passengerChip {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    padding: 0.18rem 0.5rem;
+    border-radius: 4px;
+    background: #eef6f5;
+    border: 1px solid #d5e7e5;
+    color: #1a7a3c;
+    font-size: 0.68rem;
+    font-weight: 600;
+    line-height: 1.3;
+    word-break: break-word;
+}
+
+.flightDetailsHeader {
+    gap: 0.75rem;
+}
+
+.flightTripType {
+    color: #1a7a3c;
+    text-align: right;
+}
+
+.typeBadge {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #e8f3f2;
+    color: #1a7a3c;
+    border: 1px solid #cfe3e1;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+}
+
+.passengerMetaGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+}
+
+.metaItem {
+    padding: 10px 14px;
+    border-right: 1px solid #f0f2f5;
+    border-top: 1px solid #f0f2f5;
+    min-width: 0;
+}
+
+.metaItem:nth-child(3n) {
+    border-right: none;
+}
+
+.metaLabel {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 3px;
+}
+
+.metaValue {
+    display: block;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #334155;
+    word-break: break-word;
+    line-height: 1.35;
+}
+
+.metaValueMuted {
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.passengerExtras {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    padding: 0.65rem 14px 0.85rem;
+    border-top: 1px solid #f0f2f5;
+    background: #fafafa;
+}
+
+.extraChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #1a7a3c;
+    background: #e8f3f2;
+    border: 1px solid #cfe3e1;
+    border-radius: 4px;
+    padding: 0.28rem 0.55rem;
+}
+
+.ancillaryList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 12px 8px 10px;
+}
+
+.ancillaryGroupTitle {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #1a7a3c;
+    margin: 0 0 0.7rem;
+}
+
+.ancillaryGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+.ancillaryCard {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    background: #fafafa;
+    min-width: 0;
+}
+
+.ancillaryCardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.2rem;
+}
+
+.ancillaryName {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    word-break: break-word;
+}
+
+.ancillaryPrice {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #1a7a3c;
+    white-space: nowrap;
+}
+
+.ancillaryDesc {
+    font-size: 0.78rem;
+    color: #444;
+    margin: 0 0 0.15rem;
+}
+
+.ancillaryMeta {
+    font-size: 0.72rem;
+    color: #777;
+    margin: 0;
+    word-break: break-word;
+}
+
+@media screen and (max-width: 700px) {
+    .flightDetailsHeader {
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between;
+        gap: 0.5rem 0.75rem;
+        flex-wrap: wrap;
+    }
+
+    .flightTripType {
+        margin-left: auto;
+        font-size: 0.82rem;
+        white-space: nowrap;
+    }
+
+    .passengerCardHeader {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .typeBadge {
+        align-self: flex-start;
+    }
+
+    .passengerMetaGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .metaItem {
+        padding: 0.7rem 0.75rem;
+        border-right: 1px solid #f0f2f5;
+    }
+
+    .metaItem:nth-child(3n) {
+        border-right: 1px solid #f0f2f5;
+    }
+
+    .metaItem:nth-child(2n) {
+        border-right: none;
+    }
+
+    .metaLabel {
+        font-size: 0.64rem;
+    }
+
+    .metaValue {
+        font-size: 0.8rem;
+    }
+
+    .ancillaryGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .flightDetailsHeader {
+        padding: 8px 12px;
+    }
+
+    .flightTripType {
+        font-size: 0.75rem;
+    }
+
+    .passengerMetaGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .metaItem {
+        padding: 0.6rem 0.65rem;
+    }
+
+    .metaItem:nth-child(odd) {
+        border-right: 1px solid #f0f2f5;
+    }
+
+    .metaItem:nth-child(even) {
+        border-right: none;
+    }
+
+    .passengerChip {
+        font-size: 0.64rem;
+    }
+}
+
+@media print {
+    .passengerCard {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none;
+    }
+
+    .passengerCardHeader {
+        flex-direction: row !important;
+        align-items: flex-start !important;
+        justify-content: space-between !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .passengerMetaGrid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+
+    .metaItem {
+        padding: 10px 14px !important;
+        border-right: 1px solid #f0f2f5 !important;
+    }
+
+    .metaItem:nth-child(3n) {
+        border-right: none !important;
+    }
+
+    .passengerIndex,
+    .typeBadge,
+    .passengerChip {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .flightDetailsHeader {
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+    }
+}

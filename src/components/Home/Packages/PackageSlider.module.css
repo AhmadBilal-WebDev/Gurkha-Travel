@@ -1,0 +1,396 @@
+/* ─── Slider wrapper ─────────────────────────────────────── */
+.sliderWrap {
+    position: relative;
+}
+
+/* ─── Swiper pagination (matches Top Hotels) ─────────────── */
+.packageSwiper {
+    width: 100%;
+    overflow: hidden;
+    padding-bottom: 3.5rem;
+}
+
+.packageSwiper :global(.swiper-slide) {
+    height: auto;
+    box-sizing: border-box;
+    display: flex;
+    align-items: stretch;
+}
+
+.packageSwiper :global(.swiper-wrapper) {
+    align-items: stretch;
+}
+
+.sliderWrap .packageSwiper :global(.swiper-pagination) {
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.packageSwiper :global(.swiper-pagination-bullet) {
+    width: 10px;
+    height: 10px;
+    background-color: #c5d9d7;
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.packageSwiper :global(.swiper-pagination-bullet-active) {
+    background-color: #136a61;
+    width: 28px;
+    border-radius: 6px;
+}
+
+/* ─── Nav Controls ───────────────────────────────────────── */
+.controls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.navBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid #1a7a3c;
+    background: #fff;
+    color: #1a7a3c;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.navBtn:hover:not(:disabled) {
+    background: #1a7a3c;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(0, 76, 76, 0.25);
+}
+
+.navBtn:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    background: #f3f6f6;
+    color: #8aa3a1;
+    border-color: #c5d9d7;
+    box-shadow: none;
+}
+
+/* ─── Card ───────────────────────────────────────────────── */
+.card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(153, 146, 146, 0.541);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.28s ease, transform 0.28s ease;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+    height: 100%;
+}
+
+.card:hover {
+    box-shadow: 0 10px 32px rgba(0, 76, 76, 0.18);
+    transform: translateY(-4px);
+}
+
+/* ─── Image block ────────────────────────────────────────── */
+.imgWrap {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.cardImg {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.card:hover .cardImg {
+    transform: scale(1.05);
+}
+
+/* gradient overlay at the bottom of the image */
+.imgGradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 20, 20, 0.52) 0%, transparent 55%);
+    pointer-events: none;
+}
+
+/* ─── Limited badge ──────────────────────────────────────── */
+.limitedBadge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #d4a017;
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 12px;
+    border-radius: 50px;
+}
+
+/* ─── Nights-city overlay (bottom of image) ─────────────── */
+.imgFooter {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.cityChip {
+    background: rgba(14, 13, 13, 0.486);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 10px;
+    border-radius: 50px;
+}
+
+/* ─── Card body ──────────────────────────────────────────── */
+.body {
+    padding: 1rem 1rem 0.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.55rem;
+    width: 100%;
+    min-width: 0;
+}
+
+/* ─── Stars ──────────────────────────────────────────────── */
+.stars {
+    display: flex;
+    gap: 2px;
+    align-items: center;
+    color: #f5a623;
+    font-size: 0.78rem;
+}
+
+/* ─── Title ──────────────────────────────────────────────── */
+.title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a7a3c;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* ─── Divider ────────────────────────────────────────────── */
+.divider {
+    height: 1px;
+    background: #e8eef0;
+    margin: 0;
+    border: none;
+}
+
+/* ─── Price row ──────────────────────────────────────────── */
+.priceRow {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.priceFrom {
+    font-size: 0.72rem;
+    color: #789;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.priceValue {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #1a7a3c;
+    line-height: 1;
+}
+
+.pricePer {
+    font-size: 0.72rem;
+    color: #789;
+}
+
+/* ─── Date row ───────────────────────────────────────────── */
+.dateRow {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    color: #556;
+}
+
+.dateDot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #1a7a3c;
+    flex-shrink: 0;
+}
+
+.departureRow {
+    font-size: 0.9rem;
+    color: #556;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ─── Room-type pills ────────────────────────────────────── */
+.roomTypes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+}
+
+.roomPill {
+    background: #edf4f4;
+    color: #1a7a3c;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 10px;
+    border: 1px solid #c4d9d9;
+    line-height: 1.4;
+}
+
+.roomPillPrice {
+    font-size: 0.75rem;
+    color: #447;
+    margin-top: 1px;
+    display: block;
+    font-weight: 500;
+}
+
+/* ─── Inclusions row ─────────────────────────────────────── */
+.inclusions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.45rem 0.6rem;
+    background: #f6fafa;
+    border-radius: 10px;
+    gap: 4px;
+}
+
+.inclusion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    font-size: 0.72rem;
+    color: #1a7a3c;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.inclusion svg {
+    font-size: 1rem;
+    color: #1a7a3c;
+}
+
+/* ─── Seats warning ──────────────────────────────────────── */
+.seatsWarn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    color: #b94a00;
+    background: #fff4ee;
+    border: 1px solid #ffd3bb;
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+
+/* ─── Card footer (CTA) ──────────────────────────────────── */
+.footer {
+    display: flex;
+    gap: 8px;
+    padding: 0.85rem 1rem 1rem;
+    margin-top: auto;
+}
+
+.btnWa {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1.5px solid #198340;
+    background: #fff;
+    color: #167739;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btnWa:hover {
+    background: #127536;
+    color: #fff;
+}
+
+.btnView {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1.5px solid #1a7a3c;
+    background: #1a7a3c;
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btnView:hover {
+    background: #003535;
+    border-color: #003535;
+    color: #fff;
+}

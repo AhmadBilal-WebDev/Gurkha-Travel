@@ -1,0 +1,50 @@
+.package-results-head {
+    overflow: visible;
+}
+
+.package-results-head .hotel-results-head__tabs {
+    overflow: visible;
+}
+
+.package-results-head .hotel-results-head__tab.is-active::after {
+    left: 0;
+    right: 0;
+    bottom: -0.72rem;
+    height: 3px;
+    background: #e0a100;
+}
+
+@media (max-width: 767.98px) {
+    .package-results-head {
+        overflow: visible;
+        padding-bottom: 0.85rem;
+        margin-top: 0.15rem;
+    }
+
+    .package-results-head .hotel-results-head__actions,
+    .package-results-head .hotel-results-head__tabs {
+        overflow: visible;
+        width: 100%;
+    }
+
+    .package-results-head .hotel-results-head__tabs {
+        justify-content: space-between;
+        gap: 0.45rem;
+        padding-bottom: 0.15rem;
+    }
+
+    .package-results-head .hotel-results-head__tab {
+        flex: 1 1 0;
+        min-width: 0;
+        text-align: center;
+        white-space: nowrap;
+    }
+
+    .package-results-head .hotel-results-head__tab.is-active::after {
+        left: 8%;
+        right: 8%;
+        bottom: -0.86rem;
+        height: 3px;
+        background: #e0a100;
+    }
+}

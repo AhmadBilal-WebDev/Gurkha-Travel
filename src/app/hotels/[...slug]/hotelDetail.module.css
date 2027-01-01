@@ -1,0 +1,502 @@
+.infoCard,
+.facilitiesCard,
+.mapCard {
+  background: #fff;
+  border: 1px solid #e3ecec;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0, 76, 76, 0.05);
+}
+
+
+.backToResults {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.85rem 0 1.05rem;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #1c3b32;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.backToResults:hover {
+  color: #1f7a3a;
+}
+
+.hotelIntro {
+  margin-top: 18px;
+}
+
+.tabsSentinel {
+  height: 1px;
+  margin: 0;
+  pointer-events: none;
+}
+
+.sectionTabs {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  margin-top: 18px;
+  background: #fff;
+  border-bottom: 0;
+  box-shadow: none;
+}
+
+.sectionTabsStuck {
+  background: #fff;
+  box-shadow: none;
+}
+
+.sectionTabsInner {
+  display: flex;
+  align-items: stretch;
+  gap: 1.6rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.sectionTabsInner::-webkit-scrollbar {
+  display: none;
+}
+
+.sectionTab {
+  flex-shrink: 0;
+  padding: 0.95rem 0 0.75rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: #6b7280;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.sectionTabActive {
+  color: #145c32;
+  border-bottom-color: #e0a100;
+  font-weight: 700;
+}
+
+.locationKicker {
+  margin: 0 0 8px;
+  color: #c9a227;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.hotelName {
+  margin: 0 0 8px;
+  font-size: 1.85rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #111827;
+  letter-spacing: -0.03em;
+}
+
+.address {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.addressIcon {
+  margin-top: 3px;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.headerChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.headerChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 100%;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #eef6f0;
+  color: #1f3d32;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.headerChipIcon {
+  display: inline-flex;
+  color: #1f7a3a;
+  font-size: 0.78rem;
+}
+
+.infoCard {
+  margin-top: 0;
+  margin-bottom: 22px;
+  padding: 22px;
+}
+
+.about,
+.facilitiesCard {
+  scroll-margin-top: calc(var(--hotel-tabs-height, 48px) + 12px);
+}
+
+.about {
+  margin: 22px 0 28px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.aboutHeading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  color: #1a1a1a;
+  font-size: 1.7rem;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.aboutHeadingIcon {
+  flex-shrink: 0;
+  color: #e0a100;
+  font-size: 1.55rem;
+}
+
+.sectionTitle {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  font-weight: 750;
+  color: #1a7a3c;
+}
+
+.descriptionText,
+.descriptionHtml {
+  margin: 0;
+  font-size: 1rem;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.descriptionText p,
+.descriptionHtml p {
+  margin: 0 0 1rem;
+}
+
+.descriptionText p:last-child,
+.descriptionHtml p:last-child {
+  margin-bottom: 0;
+}
+
+.descriptionHtml h5,
+.descriptionHtml strong,
+.descriptionHtml b {
+  color: #1c1c1c;
+  font-weight: 700;
+}
+
+.descriptionHtml h5 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+
+.facilitiesCard {
+  margin-top: 18px;
+  padding: 18px;
+  background: #f7fbfb;
+}
+
+.facilitiesSection {
+  margin: 28px 0 26px;
+  scroll-margin-top: calc(var(--hotel-tabs-height, 48px) + 12px);
+}
+
+.facilitiesHeading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  color: #1a1a1a;
+  font-size: 1.7rem;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.facilitiesHeadingIcon {
+  flex-shrink: 0;
+  color: #e0a100;
+  font-size: 1.45rem;
+}
+
+.facilitiesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 28px;
+}
+
+.facilityItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.facilityItemIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  margin-top: 1px;
+  color: #1f8a4c;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.infoCard > .facilitiesCard:first-child {
+  margin-top: 0;
+}
+
+.facilitiesHeader {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.facilitiesTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 750;
+  color: #1a7a3c;
+}
+
+.facilitiesCount {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #e7f3f3;
+  color: #1a7a3c;
+  font-size: 0.75rem;
+  font-weight: 750;
+}
+
+.facilitiesSubtitle {
+  margin: 0 0 14px;
+  font-size: 0.84rem;
+  color: #5f7272;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #dce8e8;
+  color: #234040;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.chipIcon {
+  display: inline-flex;
+  color: #0f8a62;
+  font-size: 0.74rem;
+}
+
+.viewAllWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.viewAllBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid #1a7a3c;
+  background: #fff;
+  color: #1a7a3c;
+  font-size: 0.86rem;
+  font-weight: 750;
+}
+
+.viewAllBtn:hover {
+  background: #1a7a3c;
+  color: #fff;
+}
+
+.detailPage {
+  --hotel-tabs-height: 48px;
+  overflow-x: visible;
+  padding-top: 0.35rem;
+  padding-bottom: 2.5rem;
+}
+
+.mapCard {
+  width: 100%;
+  max-width: 100%;
+  height: 360px;
+  margin-top: 22px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.mapFrame {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 991.98px) {
+  .facilitiesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 18px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .detailPage {
+    max-width: 100%;
+    padding-bottom: 88px;
+  }
+
+  .facilitiesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 14px;
+  }
+
+  .facilitiesHeading {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+  }
+
+  .facilitiesHeadingIcon {
+    font-size: 1.25rem;
+  }
+
+  .about {
+    margin: 18px 0 22px;
+  }
+
+  .aboutHeading {
+    font-size: 1.4rem;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .aboutHeadingIcon {
+    font-size: 1.3rem;
+  }
+
+  .descriptionText,
+  .descriptionHtml {
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+
+  .mapCard {
+    height: 220px;
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .infoCard,
+  .facilitiesCard {
+    padding: 16px;
+  }
+
+  .hotelIntro {
+    margin-top: 14px;
+  }
+
+  .sectionTabs {
+    margin-top: 14px;
+  }
+
+  .sectionTabsInner {
+    gap: 1.1rem;
+  }
+
+  .facilitiesSection {
+    margin-top: 22px;
+  }
+
+  .facilitiesHeading {
+    font-size: 1.28rem;
+  }
+
+  .facilitiesGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .facilityItem {
+    font-size: 0.9rem;
+  }
+
+  .sectionTab {
+    font-size: 0.84rem;
+    padding: 0.75rem 0 0.6rem;
+  }
+
+  .aboutHeading {
+    font-size: 1.28rem;
+  }
+
+  .descriptionText p,
+  .descriptionHtml p {
+    margin-bottom: 0.85rem;
+  }
+
+  .hotelName {
+    font-size: 1.4rem;
+  }
+
+  .headerChip {
+    font-size: 0.76rem;
+    padding: 6px 10px;
+  }
+}
